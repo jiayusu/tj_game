@@ -1,0 +1,2387 @@
+{
+  "total_doc_bgs": 82,
+  "doc_bgs": [
+    {
+      "index": 1,
+      "file": "11.md",
+      "line": 11,
+      "node": "P_01",
+      "bg_tag": "泉州_旧馆驿巷17号_午后天井",
+      "context": [
+        "`[BGM: 蝉鸣与远处的南音琵琶声，微弱地混在耳机泄露出的日系后摇旋律里]`",
+        "`[立绘: 陈屿_泉州日常_戴耳机低头]`"
+      ]
+    },
+    {
+      "index": 2,
+      "file": "11.md",
+      "line": 47,
+      "node": "P_01",
+      "bg_tag": "泉州湾古渡口_海神庙_黄昏",
+      "context": [
+        "`[BGM: 海浪拍岸声，混着庙堂内沉闷的木鱼声]`",
+        "`[音效: 三支线香插入香炉的沙沙声]`"
+      ]
+    },
+    {
+      "index": 3,
+      "file": "11.md",
+      "line": 118,
+      "node": "P_01",
+      "bg_tag": "黑屏转场_高铁窗外快速掠过的绿树、黄土与茫茫白雪",
+      "context": [
+        "`[音效: 列车铁轨沉闷的“轰隆——轰隆——”声逐渐转为凛冽的东北北风呼啸]`",
+        "`[UI特效: 屏幕四周覆上一层薄薄的白霜]`"
+      ]
+    },
+    {
+      "index": 4,
+      "file": "11.md",
+      "line": 129,
+      "node": "P_02",
+      "bg_tag": "哈尔滨站出站口_暴雪夜",
+      "context": [
+        "`[BGM: 呼啸的风雪白噪音，隐约混入极远的电子合成器轻响]`",
+        "`[立绘: 陈屿_哈尔滨冬装_缩脖子发抖]`"
+      ]
+    },
+    {
+      "index": 5,
+      "file": "11.md",
+      "line": 162,
+      "node": "P_02",
+      "bg_tag": "北方石油大学_历史研究所与旧校门雪夜",
+      "context": [
+        "`[BGM: 稍微缓和下来的冬夜吉他弦乐，带一丝慵懒与荒诞感]`",
+        "`[音效: 车门关上，积雪被踩实的“咯吱”声]`"
+      ]
+    },
+    {
+      "index": 6,
+      "file": "11.md",
+      "line": 247,
+      "node": "P_03",
+      "bg_tag": "哈尔滨方蓝海洋公园重建工地外围_暴雪夜",
+      "context": [
+        "`[BGM: 所有的校园暖意与吉他声戛然而止，只剩死寂的风雪穿过空旷铁皮围挡的呜咽]`",
+        "一行人吵吵闹闹地去校外大排档吃过夜宵后，林宇轩和顾绯抢着去结账，严承洲冷着脸在旁边吐槽店里的铝锅太掉价，顺便继续盯着那块名表。宋知夏和抱着本子的苏听澜跟在我身边半步远的地方，沿着一条横穿旧城区的窄路往"
+      ]
+    },
+    {
+      "index": 7,
+      "file": "12.md",
+      "line": 10,
+      "node": "A1_01",
+      "bg_tag": "漆黑一片的坠落感，随后渐变为幽蓝冷光笼罩的废弃海洋馆长廊",
+      "context": [
+        "`[BGM: 低沉单调的水泵轰鸣，与头顶循环管道里“哗啦、哗啦”的水流声]`",
+        "“方向”两个字在脑海里炸开的下一秒，暴雪忽然卷着一阵诡异的横风刮过窄路。"
+      ]
+    },
+    {
+      "index": 8,
+      "file": "12.md",
+      "line": 28,
+      "node": "A1_01",
+      "bg_tag": "方蓝海洋公园_前海展区（无人、幽蓝水箱冷光）",
+      "context": [
+        "`[立绘: 陈屿_哈尔滨冬装_狼狈爬起]`",
+        "疼倒是不算太疼，就是屁股墩像摔在刚拖过水的冰冷大理石地砖上。"
+      ]
+    },
+    {
+      "index": 9,
+      "file": "12.md",
+      "line": 162,
+      "node": "A1_02",
+      "bg_tag": "两侧亮着绿色安全出口标识的幽暗长廊",
+      "context": [
+        "`[BGM: 压抑的心跳低频声，每一步鞋底落地的“嗒”声都被拉出空旷回音]`",
+        "> *「5. 沿走廊直行：请立即沿着你面前的走廊直行，不要尝试打开任何的门或者进入其他房间。您在走廊中时应当只能听到自己行走的声音，当您开始听到多个脚步声时，请立刻返回您发现该文件的地方，紧闭双眼站立"
+      ]
+    },
+    {
+      "index": 10,
+      "file": "12.md",
+      "line": 217,
+      "node": "A1_02",
+      "bg_tag": "退回前海展区垃圾桶旁_视野骤暗（闭眼黑屏演出）",
+      "context": [
+        "`[音效: 杂乱潮湿的脚步声在耳膜外三寸骤停，死一般的静默压迫着耳膜]`",
+        "背脊撞上冰冷垃圾桶的刹那，我一把按住苏听澜的脑袋，同时对着宋知夏低吼：“闭眼！死都别睁开！”"
+      ]
+    },
+    {
+      "index": 11,
+      "file": "12.md",
+      "line": 243,
+      "node": "A1_02",
+      "bg_tag": "昏暗潮湿的地下楼梯间入口",
+      "context": [
+        "我深吸一口气，搭上冰凉的金属门把手，用力往下一压。",
+        "门开的一瞬间——"
+      ]
+    },
+    {
+      "index": 12,
+      "file": "12.md",
+      "line": 265,
+      "node": "A1_02",
+      "bg_tag": "堆满垃圾袋、扫把与清洁剂的阴暗狭小杂物间",
+      "context": [
+        "`[BGM: 骤然响起的、极其尖锐刺耳的秒表倒计时滴答声]`",
+        "手电般的幽绿安全灯勉强照亮了楼梯底部。"
+      ]
+    },
+    {
+      "index": 13,
+      "file": "12.md",
+      "line": 301,
+      "node": "A1_02",
+      "bg_tag": "空旷幽暗的楼梯底端_水泥地上孤零零躺着一团暗色物体",
+      "context": [
+        "楼梯底部的杂物间消失了。清洁剂、扫把、鼓囊囊的黑垃圾袋全都不见了。",
+        "我们再次一级级挪到台阶尽头。昏绿的安全灯下，那扇通往下一区域的铁门敞开着一条缝。而就在门槛正前方几步远、积着薄薄一层黑水的冰冷水泥地上，孤零零地摆着一件东西——"
+      ]
+    },
+    {
+      "index": 14,
+      "file": "12.md",
+      "line": 326,
+      "node": "A1_02",
+      "bg_tag": "宏大空旷、正中央矗立着巨大黑影的昏暗标本室",
+      "context": [
+        "门后的房间大得像一座废弃的飞机库。四面墙壁空空荡荡，唯有大厅正中央的聚光灯下，悬挂着一具庞大到令人窒息、骨骼和鱼鳍比例却完全违背任何地球生物常识的**畸形虎鲸标本**。",
+        "它那两只漆黑空洞的眼眶，仿佛正隔着百米空间，精准地锁定了刚跨过门槛的我。"
+      ]
+    },
+    {
+      "index": 15,
+      "file": "13.md",
+      "line": 8,
+      "node": "A1_03",
+      "bg_tag": "宏大空旷的标本室_正中央聚光灯下悬吊着畸形巨大的虎鲸标本",
+      "context": [
+        "`[BGM: 几乎听不见的极低频海底嗡鸣，混着空调管道里风刮过的空响]`",
+        "`[立绘: 陈屿_哈尔滨冬装_神经紧绷]`"
+      ]
+    },
+    {
+      "index": 16,
+      "file": "13.md",
+      "line": 122,
+      "node": "A1_03",
+      "bg_tag": "毛坯状态的空水泥房间_尽头是一扇金属安全门",
+      "context": [
+        "眩晕感消失的瞬间，我发现自己已经扶着苏听澜站在一间空荡荡的水泥毛坯房里。眼睛不疼了，虎鲸标本不见了，连一滴多余的冷汗都没出。",
+        "“咦？我们……怎么忽然就过来了？”宋知夏有些茫然地揉了揉眼睛。"
+      ]
+    },
+    {
+      "index": 17,
+      "file": "13.md",
+      "line": 164,
+      "node": "A1_03",
+      "bg_tag": "灯光昏暗却极其安稳的毛坯水泥空房间",
+      "context": [
+        "眼皮前那具庞大的畸形骨架如同信号不良的投影般闪烁了两下，彻底消失在空气里。四周变成了一间狭小、干燥的水泥毛坯空房，正前方墙壁上嵌着一扇厚重的灰色安全门。",
+        "我双腿一软，直接拖着苏听澜跪坐在冰冷的水泥地上，大口大口地喘着粗气，鼻血滴滴答答砸在手背上。可摸到腕上那根依旧鲜红滚烫的妈祖红绳，看着面前颤巍巍拿出纸巾替我擦血、眼眶通红的苏听澜，我扯着破了的嘴皮，居"
+      ]
+    },
+    {
+      "index": 18,
+      "file": "13.md",
+      "line": 178,
+      "node": "A1_04",
+      "bg_tag": "幽暗窄小的过渡走廊，前方一面墙嵌着巨大的玻璃鱼缸",
+      "context": [
+        "`[BGM: 诡异而规律的咕嘟气泡声，仿佛有什么巨物在水底缓缓呼吸]`",
+        "推开毛坯房的安全门，一股比刚才浓烈十倍的潮湿水汽扑面而来。"
+      ]
+    },
+    {
+      "index": 19,
+      "file": "13.md",
+      "line": 244,
+      "node": "A1_04",
+      "bg_tag": "哈尔滨方蓝海洋公园_入口大厅（空无一人，窗外竟是刺眼的正午阳光）",
+      "context": [
+        "`[BGM: 极度的空旷与死寂，唯余阳光晒在灰尘上的轻微嗡鸣]`",
+        "`[立绘: 苏听澜_虚脱靠墙_宋知夏_四下张望]`"
+      ]
+    },
+    {
+      "index": 20,
+      "file": "13.md",
+      "line": 290,
+      "node": "A1_04",
+      "bg_tag": "入口大厅正中央_夕阳与虚假昼夜交替的冷光",
+      "context": [
+        "`[BGM: 温柔而带着淡淡寂寞的钢琴单音独奏]`",
+        "`[立绘: 苏听澜_抱着膝盖坐在羽绒服上_用笔在本子上沙沙写字]`"
+      ]
+    },
+    {
+      "index": 21,
+      "file": "13.md",
+      "line": 350,
+      "node": "A1_04",
+      "bg_tag": "漆黑压抑、头顶与四周布满生锈巨型管道与钢架的海洋馆后台区域",
+      "context": [
+        "`[BGM: 沉重压迫的工业机械噪音]`",
+        "我们正孤零零地站在一条看不到尽头的钢铁检修网格通道中央。"
+      ]
+    },
+    {
+      "index": 22,
+      "file": "14.md",
+      "line": 8,
+      "node": "A1_05",
+      "bg_tag": "漆黑压抑、头顶与四周布满巨型铁管与抽水机组的海洋馆后台空间",
+      "context": [
+        "`[BGM: 轰隆震耳的循环水泵低频咆哮，混杂着铁皮风道里的金属震颤]`",
+        "`[立绘: 陈屿_哈尔滨冬装_右眼微红喘息]`"
+      ]
+    },
+    {
+      "index": 23,
+      "file": "14.md",
+      "line": 128,
+      "node": "A1_05",
+      "bg_tag": "沿着巨大玻璃引水渠延伸的狭窄检修通道_水渠内闪烁着奇异的银蓝色微光",
+      "context": [
+        "`[BGM: 工业轰鸣骤然转为仿佛置身深海般的空灵弦乐，清澈又悲伤]`",
+        "头顶那幅可怕的巨型涂鸦消失了，密密麻麻的管道也退到了两旁。"
+      ]
+    },
+    {
+      "index": 24,
+      "file": "14.md",
+      "line": 159,
+      "node": "A1_05",
+      "bg_tag": "堆放着生锈配电箱的狭窄维修间_正前方是一扇标着临时安全门的铁门",
+      "context": [
+        "顺着银色鲭鱼指出的方向疾走二十步，我们一头钻进了一间不到五平米、狭窄得像电梯井一样的维修间。",
+        "正前方，就立着守则最后一句话里提到的**“临时用安全门”**。"
+      ]
+    },
+    {
+      "index": 25,
+      "file": "14.md",
+      "line": 201,
+      "node": "A1_05",
+      "bg_tag": "暴雪夜_哈尔滨方蓝海洋公园重建工地外围街道_红蓝警灯闪烁",
+      "context": [
+        "`[BGM: 骤然切换为急促高亢、带着劫后余生般震撼感的交响摇滚变奏]`",
+        "刺骨到令人头皮发麻的零下二十六度狂风，像一堵冰墙般迎面拍在脸上！"
+      ]
+    },
+    {
+      "index": 26,
+      "file": "15.md",
+      "line": 11,
+      "node": "A2_01",
+      "bg_tag": "北方石油大学_临时项目安全办公室_暖气过足的红木桌前",
+      "context": [
+        "`[BGM: 墙角老式挂钟沉稳的“滴答”声，混着开水注入茶杯的轻响]`",
+        "`[立绘: 王志鱧_深灰羊绒大衣脱下挂好_银丝眼镜微笑递茶]`"
+      ]
+    },
+    {
+      "index": 27,
+      "file": "15.md",
+      "line": 40,
+      "node": "A2_01",
+      "bg_tag": "顾绯校外租住的复式小阁楼_热气腾腾的铜锅与堆满动漫周边的沙发",
+      "context": [
+        "`[BGM: 轻松俏皮的都市吉他轻摇滚，窗外雪花飘落，室内温暖热闹]`",
+        "`[音效: 电磁炉咕嘟咕嘟翻滚的汤底声，混着塑料包装袋撕开的脆响]`"
+      ]
+    },
+    {
+      "index": 28,
+      "file": "15.md",
+      "line": 98,
+      "node": "A2_01",
+      "bg_tag": "温暖安静的深夜阁楼小厨房与客厅榻榻米_窗外飘着温柔细雪",
+      "context": [
+        "`[BGM: 极轻缓温暖的吉他与八音盒旋律]`",
+        "`[立绘: 陈屿_浅色居家卫衣_苏听澜_抱着热碗盘腿坐在地毯上]`"
+      ]
+    },
+    {
+      "index": 29,
+      "file": "15.md",
+      "line": 156,
+      "node": "A2_01",
+      "bg_tag": "凌晨一点_冰封的松花江江面_探照灯划破茫茫夜雪",
+      "context": [
+        "`[BGM: 骤然炸裂的高燃摇滚电吉他与强劲鼓点]`",
+        "`[音效: 老吉普引擎愤怒的嘶吼，轮胎碾碎江面浮雪的剧烈摩擦声]`"
+      ]
+    },
+    {
+      "index": 30,
+      "file": "15.md",
+      "line": 178,
+      "node": "A2_01",
+      "bg_tag": "北方石油大学后门路边烤冷面摊_冒着白气的煤炉与昏黄路灯",
+      "context": [
+        "`[BGM: 重新沉静下来的夜风与碳火噼啪轻响]`",
+        "`[立绘: 宋知夏_浅黄羽绒服捧着两杯热奶茶_在暖黄灯光下歪头甜笑]`"
+      ]
+    },
+    {
+      "index": 31,
+      "file": "15.md",
+      "line": 248,
+      "node": "A2_01",
+      "bg_tag": "镜头缓缓拉远_路灯下喧闹分食烤冷面的五人背影_雪片静静覆盖街道",
+      "context": [
+        "`[BGM: 温暖吉他旋律逐渐转暗，末尾留下一声低沉的电子通讯提示音]`",
+        "铁板上的烤冷面滋滋作响，孜然和辣椒粉的香气混在零下二十多度的夜风里。顾绯和严承洲还在为了最后一串烤鸡翅吵得不可开交，苏听澜红着鼻尖往我嘴里塞了一颗糖葫芦，林宇轩举着半瓶冰啤酒站在路边大喊新年快乐。"
+      ]
+    },
+    {
+      "index": 32,
+      "file": "16.md",
+      "line": 3,
+      "node": "A2_02",
+      "bg_tag": "北方石油大学_历史研究所地下通道_深夜惨白应急灯",
+      "context": [
+        "`[BGM: 极低沉的电流嗡鸣与老式中央空调的金属震颤，透着一股冷冽的肃杀感]`",
+        "`[立绘: 林宇轩_褪去搞笑伪装_眼镜反光眼神如刀]`"
+      ]
+    },
+    {
+      "index": 33,
+      "file": "16.md",
+      "line": 31,
+      "node": "A2_02",
+      "bg_tag": "北方石油大学_地下绝密档案库_成排高耸的铁皮文件柜与幽暗绿光",
+      "context": [
+        "`[BGM: 极缓慢而压抑的大提琴低音拨弦，伴随纸张翻动的沙沙声]`",
+        "`[音效: 磁卡滴答解锁，沉重的气密铁门缓缓滑开]`"
+      ]
+    },
+    {
+      "index": 34,
+      "file": "16.md",
+      "line": 162,
+      "node": "A2_02",
+      "bg_tag": "哈尔滨方蓝海洋公园重建工地外围_凌晨三点的死寂风雪",
+      "context": [
+        "`[BGM: 呼啸北风中隐约夹杂着极远的警犬吠声与金属脚手架摇晃的“嘎吱”声]`",
+        "逃出校园后，三人分头散开避开搜查。严承洲去东门把追过来的保安队引向自家集团的巡逻车，林宇轩抱着 U 盘钻进老家属区的小巷去毁灭登入痕迹。"
+      ]
+    },
+    {
+      "index": 35,
+      "file": "16.md",
+      "line": 253,
+      "node": "A2_02",
+      "bg_tag": "方蓝重建工地砖垛旁_昏黄碘钨灯与漫天飞雪",
+      "context": [
+        "`[BGM: 极缓慢、温柔而令人心碎的大提琴独奏缓缓流淌]`",
+        "`[立绘: 真实李兆楠_2008工地搬砖体_黄安全帽沾雪_茫然抬头]`"
+      ]
+    },
+    {
+      "index": 36,
+      "file": "16.md",
+      "line": 295,
+      "node": "A2_02",
+      "bg_tag": "北方石油大学宿舍走廊_2026年5月27日清晨_阴沉灰白的窗光",
+      "context": [
+        "`[BGM: 所有温柔的弦乐戛然而止，转为极度压抑的电子滴答声与低频心跳]`",
+        "我以为揭开了 2025 年的真相、记住了师兄的名字，我们至少能喘口气。"
+      ]
+    },
+    {
+      "index": 37,
+      "file": "17.md",
+      "line": 5,
+      "node": "A3_01",
+      "bg_tag": "顾绯校外复式小阁楼_封控第五日深夜_窗帘拉死仅余一盏昏黄台灯",
+      "context": [
+        "`[BGM: 极低沉、仿佛贴着墙壁缓缓爬行的抓挠白噪音，混着老式冰箱压缩机沉闷的嗡鸣]`",
+        "`[立绘: 陈屿_居家卫衣_眼下青黑神色疲惫]`"
+      ]
+    },
+    {
+      "index": 38,
+      "file": "18.md",
+      "line": 3,
+      "node": "A3_04",
+      "bg_tag": "彻底漆黑的复式阁楼客厅_仅靠主角异化的暗视力勾勒出模糊灰白的家具轮廓",
+      "context": [
+        "`[BGM: 绝对的死寂，唯有极低频、如同贴着耳膜震动的次声波嗡鸣]`",
+        "`[UI特效: 屏幕四周蒙上一层幽暗的颗粒感灰雾，模拟黑暗中异常清晰的夜视视野]`"
+      ]
+    },
+    {
+      "index": 39,
+      "file": "18.md",
+      "line": 139,
+      "node": "A3_04",
+      "bg_tag": "灯光骤然大亮的复式阁楼_一片狼藉_空气中弥漫着未散的暗绿烟雾",
+      "context": [
+        "惨白的日光灯管闪烁了两下，重新亮起。",
+        "“小宅男！你没事吧？！”顾绯猛地转过身冲过来扶住我，手里不知何时已经抄起了一根铁质棒球棍。旁边的宋知夏也脸色煞白地回过头，拍着胸口喘气。"
+      ]
+    },
+    {
+      "index": 40,
+      "file": "20.md",
+      "line": 5,
+      "node": "A4_01",
+      "bg_tag": "哈尔滨方蓝海洋公园旧址_凌晨四点_被探照灯照亮的巨大地陷竖井",
+      "context": [
+        "`[BGM: 狂暴的暴雪风声与重型柴油引擎轰鸣，混着远处断断续续的防空警报]`",
+        "`[立绘: 陈屿_哈尔滨冬装_怀揣破旧笔记本_眼神冷冽清醒]`"
+      ]
+    },
+    {
+      "index": 41,
+      "file": "20.md",
+      "line": 37,
+      "node": "A4_01",
+      "bg_tag": "地下负一千零三十七米_破败而诡异的方蓝海洋公园中央广场_头顶是被暗红雾气笼罩的虚假苍穹",
+      "context": [
+        "`[BGM: 极低沉压抑的空间共振声，夹杂着极远的、仿佛从水底传来的儿童乐园八音盒变调声]`",
+        "不知道下坠了多久，安全绳在半空中毫无征兆地化作一缕黑灰断掉了。"
+      ]
+    },
+    {
+      "index": 42,
+      "file": "20.md",
+      "line": 112,
+      "node": "A4_01",
+      "bg_tag": "海洋馆大厅公厕过道_惨白日光灯管疯狂频闪_两侧墙壁贴满扭曲的动物科普海报",
+      "context": [
+        "`[BGM: 诡异扭曲的电子合成音，节奏越来越快，压迫感步步紧逼]`",
+        "踏入过道的瞬间，空气里的氯气味与铁锈味浓得几乎呛肺。"
+      ]
+    },
+    {
+      "index": 43,
+      "file": "20.md",
+      "line": 187,
+      "node": "A4_01",
+      "bg_tag": "恢复死寂的公厕过道尽头_一扇漆皮剥落的蓝白双开门缓缓敞开_门牌上写着“海豚剧场”",
+      "context": [
+        "`[BGM: 压抑的电子噪音褪去，取而代之的是远处水池里极其轻微、规律的拍水声]`",
+        "过道恢复了死寂。"
+      ]
+    },
+    {
+      "index": 44,
+      "file": "21.md",
+      "line": 3,
+      "node": "A4_02",
+      "bg_tag": "幽暗庞大的地下海豚剧场_中央水池泛着死寂的墨绿色微光",
+      "context": [
+        "`[BGM: 低沉的水底回响，混杂着看台上方混凝土细微的崩裂声]`",
+        "`[立绘: 陈屿_哈尔滨冬装_神情冷峻_手握《10.14 逃生守则》]`"
+      ]
+    },
+    {
+      "index": 45,
+      "file": "21.md",
+      "line": 26,
+      "node": "A4_02",
+      "bg_tag": "极地馆 1.6 公里蓝地灯走廊_两侧是漆黑冰冷的金属墙面_脚下延伸着看不到尽头的幽蓝地灯",
+      "context": [
+        "`[BGM: 压抑急促的电子节拍，伴随极有规律的奔跑脚步声]`",
+        "一脚踏入极地馆，温度瞬间暴跌了十几度。"
+      ]
+    },
+    {
+      "index": 46,
+      "file": "21.md",
+      "line": 64,
+      "node": "A4_02",
+      "bg_tag": "极地馆标本室_惨白冷光骤然熄灭_庞大到令人窒息的畸形虎鲸黑影从黑暗穹顶缓缓降临",
+      "context": [
+        "`[BGM: 骤然炸裂的极低频深海鲸鸣，震得耳膜嗡嗡作响]`",
+        "刚跨进标本室，头顶那股令人脊背发凉的熟悉压迫感就轰然砸了下来！"
+      ]
+    },
+    {
+      "index": 47,
+      "file": "21.md",
+      "line": 73,
+      "node": "A4_02",
+      "bg_tag": "极其狭小、漆黑憋闷的金属展柜内部_仅从门缝透进一丝惨白冷光",
+      "context": [
+        "`[UI特效: 屏幕右上角浮现猩红的电子倒计时 —— 【06:24】]`",
+        "展柜里狭小得几乎转不开身，冷硬的铁皮紧贴着我的脊背。"
+      ]
+    },
+    {
+      "index": 48,
+      "file": "21.md",
+      "line": 155,
+      "node": "A4_02",
+      "bg_tag": "37 号门后的海洋馆深层后台_头顶的混凝土天花板仿佛正在变得透明_透出令人眩晕的漆黑宇宙深空",
+      "context": [
+        "`[BGM: 极其诡异、仿佛来自太阳系之外的空灵无线电脉冲声]`",
+        "穿过 37 号门，我踏入了整座地下迷宫的最后一道关卡——深层后台。"
+      ]
+    },
+    {
+      "index": 49,
+      "file": "21.md",
+      "line": 228,
+      "node": "A4_02",
+      "bg_tag": "地下负一千零三十七米_崩塌的最终海豚剧场核心_四重时空剧烈交汇",
+      "context": [
+        "`[BGM: 悲壮宏大的交响乐前奏骤然拉起]`",
+        "门后，就是整座地狱的最底层。"
+      ]
+    },
+    {
+      "index": 50,
+      "file": "22.md",
+      "line": 5,
+      "node": "A5_01",
+      "bg_tag": "地下负一千零三十七米_崩塌的最终海豚剧场_四重时空剧烈交汇",
+      "context": [
+        "`[BGM: 沉闷的水底轰鸣、盖革计数器急促的咔哒声、与远处逐渐变慢走调的2000年代游乐园八音盒]`",
+        "`[UI特效: 屏幕四周浮现微弱的暗红与幽蓝交错噪点，重力参数 【9.25 m/s² → 0.00 m/s²】 剧烈闪烁]`"
+      ]
+    },
+    {
+      "index": 51,
+      "file": "24.md",
+      "line": 9,
+      "node": "END_A_01",
+      "bg_tag": "地下负一千零三十七米_崩塌的海豚剧场走道_2009年幽蓝水雾漫过脚踝",
+      "context": [
+        "`[BGM: 极轻缓、近乎破碎的钢琴单音，混杂着远处水池沸腾的低沉轰鸣]`",
+        "`[立绘: 苏听澜_浑身湿透_旧格子围巾凌乱_手腕戴着蓝色入场手环_露出整部游戏最平静明亮的微笑]`"
+      ]
+    },
+    {
+      "index": 52,
+      "file": "24.md",
+      "line": 58,
+      "node": "END_A_02",
+      "bg_tag": "幽暗水雾弥漫的检票大厅边缘_37号门台阶向上延伸",
+      "context": [
+        "`[BGM: 大提琴悲壮而凄美地拉起主旋律，逐渐压过空间崩塌的巨响]`",
+        "就在水池中央的两头巨兽即将彻底相撞的刹那，一道笔直如松的年轻身影，悄无声息地从检票大厅的阴影里走了出来。"
+      ]
+    },
+    {
+      "index": 53,
+      "file": "24.md",
+      "line": 135,
+      "node": "END_A_03",
+      "bg_tag": "哈尔滨方蓝海洋公园中央广场_2026年6月4日清晨_灰蒙蒙的冰冷细雨",
+      "context": [
+        "`[BGM: 救护车远去的警笛声、消防车引擎声、与细雨打在湿透柏油路上的沙沙声]`",
+        "我是被冰冷的雨水呛醒的。"
+      ]
+    },
+    {
+      "index": 54,
+      "file": "24.md",
+      "line": 183,
+      "node": "END_A_03",
+      "bg_tag": "哈尔滨方蓝海洋公园重建工地外围_雨过天晴的微冷午后",
+      "context": [
+        "登上南下列车的前一天，我最后一次走过重新开工的方蓝工地。",
+        "围挡内的灰色砖垛旁，现实世界的**李兆楠**依然戴着那顶沾灰的黄色安全帽，穿着洗得发白的旧军大衣，正眯着眼睛、极其笨拙地用粗糙的手指去划那台早已黑屏的智能手机。"
+      ]
+    },
+    {
+      "index": 55,
+      "file": "24.md",
+      "line": 202,
+      "node": "END_A_04",
+      "bg_tag": "泉州西街_2026年盛夏傍晚_红砖燕尾脊、老榕树与远处开元寺东西塔",
+      "context": [
+        "`[BGM: 温暖喧嚣的南音琵琶与街巷烟火气，夹杂着蝉鸣与摩托车驶过的声响]`",
+        "`[立绘: 陈屿_泉州日常浅色夏装_微卷碎发_嘴角带着淡淡笑意，眼底却沉淀着挥之不去的秋意]`"
+      ]
+    },
+    {
+      "index": 56,
+      "file": "24.md",
+      "line": 224,
+      "node": "END_A_04",
+      "bg_tag": "泉州湾古渡口_黄昏的海边海神庙_一望无际、波涛滚烫的湛蓝大海",
+      "context": [
+        "`[BGM: 真实、宏大而温暖的海浪拍岸声]`",
+        "傍晚时分，我坐公交车去了海边。"
+      ]
+    },
+    {
+      "index": 57,
+      "file": "24.md",
+      "line": 249,
+      "node": "END_A_05",
+      "bg_tag": "泉州老城区红砖骑楼长廊_突如其来的盛夏暴雨",
+      "context": [
+        "`[BGM: 哗啦啦的滚烫大雨砸在红瓦与石板路上，行人们用闽南语笑着跑进骑楼避雨]`",
+        "回旧馆驿巷的路上，盛夏的阵雨毫无征兆地倾盆而下。"
+      ]
+    },
+    {
+      "index": 58,
+      "file": "25.md",
+      "line": 9,
+      "node": "END_B_01",
+      "bg_tag": "地下负一千零三十七米_崩塌的海豚剧场_漫天黑水倒流与暴雪灌入",
+      "context": [
+        "`[BGM: 压抑的死寂瞬间被激昂宏大的交响摇滚撕裂，电吉他与铜管齐鸣！]`",
+        "`[立绘: 陈屿_满脸血污却眼神炽热_死死攥住苏听澜的手腕]`"
+      ]
+    },
+    {
+      "index": 59,
+      "file": "25.md",
+      "line": 77,
+      "node": "END_B_02",
+      "bg_tag": "沸腾着紫黑色光芒的深渊水池边缘_盖革计数器疯狂报警",
+      "context": [
+        "`[BGM: 激昂的交响乐推向最高潮，鼓点如惊雷般密集！]`",
+        "我红着眼眶咬紧牙关，没有辜负任何人的拼死托举——拉掉金属罐顶部的保险销，用尽全身力气，将那枚**铬离子与液态汞混合罐**狠狠砸进了沸腾的海豚水池正中央！"
+      ]
+    },
+    {
+      "index": 60,
+      "file": "25.md",
+      "line": 123,
+      "node": "END_B_03",
+      "bg_tag": "紫光渐熄的水池边缘_检票大厅尽头敞开一道耀眼的白色光门",
+      "context": [
+        "`[BGM: 狂暴的鼓点转为极其宏大、悲壮而温柔的弦乐大合奏]`",
+        "认知牢笼彻底粉碎，检票大厅的逃生光门轰然洞开！"
+      ]
+    },
+    {
+      "index": 61,
+      "file": "25.md",
+      "line": 166,
+      "node": "END_B_04",
+      "bg_tag": "哈尔滨方蓝海洋公园中央广场_2026年6月4日清晨_湛蓝晴朗的北方天空与闪耀着金光的积雪",
+      "context": [
+        "`[BGM: 清澈温暖的钢琴与大提琴合奏，雪后初霁的微风吹过]`",
+        "我剧烈地咳嗽着睁开眼睛，刺眼却温暖的朝阳正洒在脸上。"
+      ]
+    },
+    {
+      "index": 62,
+      "file": "25.md",
+      "line": 204,
+      "node": "END_B_05",
+      "bg_tag": "泉州西街_金黄色的落日余晖洒在开元寺东西双塔与红砖燕尾脊上",
+      "context": [
+        "`[BGM: 轻快明媚的南音吉他与欢快的街巷人声]`",
+        "`[立绘解锁: 陈屿_泉州夏日亚麻短袖_清爽笑容 / 苏听澜_浅色碎花连衣裙_发间系着一条泉州红丝带]`"
+      ]
+    },
+    {
+      "index": 63,
+      "file": "25.md",
+      "line": 218,
+      "node": "END_B_05",
+      "bg_tag": "崇武海岸_黄昏时分一望无际、波涛滚烫的湛蓝大海",
+      "context": [
+        "`[BGM: 温柔而宏大的真实海浪声与海鸥鸣叫]`",
+        "傍晚时分，我们赤着脚踩在崇武海边温暖细腻的沙滩上。"
+      ]
+    },
+    {
+      "index": 64,
+      "file": "25.md",
+      "line": 232,
+      "node": "END_B_05",
+      "bg_tag": "哈尔滨阳光明媚的重建工地_暖风拂过",
+      "context": [
+        "`[立绘: 真实李兆楠_眼神清澈苏醒_嘴角带着安稳的微笑]`",
+        "两千公里外的哈尔滨。"
+      ]
+    },
+    {
+      "index": 65,
+      "file": "26.md",
+      "line": 9,
+      "node": "END_C_01",
+      "bg_tag": "地下负一千零三十七米_静止的黑白深渊剧场_漫天悬停的黑水与雪片",
+      "context": [
+        "`[BGM: 所有的轰鸣与心跳声彻底消失，只剩一段极其温柔、缓慢得像摇篮曲一样的盖革计数器轻响]`",
+        "`[立绘: 诡谲_复古黑色长呢大衣_与陈屿一模一样的五官_苍白而温柔地微笑]`"
+      ]
+    },
+    {
+      "index": 66,
+      "file": "26.md",
+      "line": 45,
+      "node": "END_C_02",
+      "bg_tag": "崩塌的剧场瞬间停止解体_沸腾的黑水褪去污浊，重新化作清澈湛蓝、波光粼粼的水池",
+      "context": [
+        "`[BGM: 诡异而祥和的水族馆八音盒旋律，每一个音符都精准得令人毛骨悚然]`",
+        "随着我与“诡谲”彻底融为一体，整座正在毁灭的 `-1037` 米深渊骤然安静了下来。"
+      ]
+    },
+    {
+      "index": 67,
+      "file": "26.md",
+      "line": 90,
+      "node": "END_C_03",
+      "bg_tag": "哈尔滨方蓝海洋公园中央广场_2026年6月4日清晨_雨过天晴，阳光照在解封的脚手架上",
+      "context": [
+        "`[BGM: 极度平淡、甚至有些过分正常的清晨城市背景音，却透着一股挥之不去的冰冷空虚]`",
+        "地面上的雨停了。一切显得“太正常”了，正常得令人毛骨悚然。"
+      ]
+    },
+    {
+      "index": 68,
+      "file": "26.md",
+      "line": 109,
+      "node": "END_C_03",
+      "bg_tag": "泉州西街_旧馆驿巷17号_午后红砖骑楼与老式木桌",
+      "context": [
+        "`[BGM: 蝉鸣声戛然而止，只剩老式电话听筒里冰冷的忙音]`",
+        "两千公里外的福建泉州，午后的热风吹过西街的红砖燕尾脊。"
+      ]
+    },
+    {
+      "index": 69,
+      "file": "26.md",
+      "line": 132,
+      "node": "END_C_04",
+      "bg_tag": "永远飘着温柔细雪、没有太阳的“方蓝海洋公园入口大厅”",
+      "context": [
+        "`[BGM: 极低沉的深海共振声，混着头顶天花板外侧游过的银色鲭鱼群微弱水声]`",
+        "`[CG特写 / 新立绘解锁: 陈屿（诡谲形态）]`"
+      ]
+    },
+    {
+      "index": 70,
+      "file": "27.md",
+      "line": 9,
+      "node": "END_D_01",
+      "bg_tag": "地下负一千零三十七米_崩塌的海豚剧场_漫天黑水倒流与探照灯强光",
+      "context": [
+        "`[BGM: 激昂的交响乐骤然悬停，化作一声悠长而深沉的低音大提琴独奏]`",
+        "`[立绘: 陈屿_怀抱银色铬离子与液态汞投掷罐_眼神在剧烈震动中骤然清明]`"
+      ]
+    },
+    {
+      "index": 71,
+      "file": "27.md",
+      "line": 79,
+      "node": "END_D_02",
+      "bg_tag": "剧场西侧濒临坍塌的看台边缘_暗红雾气与混凝土碎石剧烈震颤",
+      "context": [
+        "`[BGM: 温柔而略带悲伤的钢琴与弦乐交织]`",
+        "“轰隆——！！”"
+      ]
+    },
+    {
+      "index": 72,
+      "file": "27.md",
+      "line": 125,
+      "node": "END_D_03",
+      "bg_tag": "剧场中央水池上方_漫天黑雨化作晶莹的悬浮水珠_四周泛起极度宁静的幽蓝光晕",
+      "context": [
+        "`[BGM: 极空灵、仿佛置身深海与宇宙真空之间的电子合成器泛音]`",
+        "风雪静了下来。"
+      ]
+    },
+    {
+      "index": 73,
+      "file": "27.md",
+      "line": 166,
+      "node": "END_D_04",
+      "bg_tag": "地下负一千零三十七米_幽暗水池骤然亮起温暖的金红香火光与漫天银色星辉",
+      "context": [
+        "`[BGM: 宏大到令人热泪盈眶的交响乐全面爆发——古老苍凉的泉州南音洞箫与琵琶领奏，紧接着现代交响乐团与圣咏合唱轰然接棒！]`",
+        "在泉州刺桐港绵延了六百年的海洋信俗里，「送王船」从不是什么封建迷信，更不是拿着刀剑去斩妖除魔。"
+      ]
+    },
+    {
+      "index": 74,
+      "file": "27.md",
+      "line": 257,
+      "node": "END_D_05",
+      "bg_tag": "哈尔滨方蓝海洋公园中央广场_2026年6月4日清晨_雪后初霁，天空澄澈如洗",
+      "context": [
+        "`[BGM: 温暖、清澈而充满希望的钢琴与吉他合奏]`",
+        "朝阳跃出松花江地平线的时候，地底的塌陷已经彻底平复。"
+      ]
+    },
+    {
+      "index": 75,
+      "file": "27.md",
+      "line": 280,
+      "node": "END_D_05",
+      "bg_tag": "泉州崇武海岸_2026年盛夏黄昏_一望无际的湛蓝大海与漫天绯红刺桐花",
+      "context": [
+        "`[立绘: 陈屿_泉州夏日浅色短袖_清爽温柔笑容 / 苏听澜_浅色连衣裙发系红丝带_赤脚踩在金色浪花里]`",
+        "盛夏的泉州，热风滚烫，刺桐花开得满街绯红。"
+      ]
+    },
+    {
+      "index": 76,
+      "file": "28.md",
+      "line": 3,
+      "node": "A4_00",
+      "bg_tag": "凌晨三点四十_破吉普车后座_窗外是飞速倒退的哈尔滨暴雪与惨白路灯",
+      "context": [
+        "`[BGM: 破吉普引擎撕裂风雪的咆哮，混着车载暖风管道里嘎吱作响的震动]`",
+        "`[立绘: 陈屿_哈尔滨冬装_怀抱破旧笔记本_脸色苍白眼眶泛红]`"
+      ]
+    },
+    {
+      "index": 77,
+      "file": "28.md",
+      "line": 27,
+      "node": "A4_00",
+      "bg_tag": "意识流空间_空无一人的老式绿皮火车车厢_夕阳与暴雪并存",
+      "context": [
+        "我睁开眼。",
+        "破吉普不见了。我正坐在一节晃晃悠悠、一眼望不到尽头的绿皮火车车厢里。"
+      ]
+    },
+    {
+      "index": 78,
+      "file": "28.md",
+      "line": 98,
+      "node": "A4_00",
+      "bg_tag": "凌晨四点_哈尔滨方蓝海洋公园废墟外围_探照灯惨白的强光透过车窗照进车内",
+      "context": [
+        "`[BGM: 狂暴的风雪声与重型柴油引擎轰鸣轰然灌回耳膜]`",
+        "“喂！小宅男！到了，醒醒！”"
+      ]
+    },
+    {
+      "index": 79,
+      "file": "28.md",
+      "line": 145,
+      "node": "A4_00",
+      "bg_tag": "凌晨三点四十_破吉普车后座_窗外是飞速倒退的哈尔滨暴雪与惨白路灯",
+      "context": [
+        "`[BGM: 破吉普引擎撕裂风雪的咆哮，混着车载暖风管道里嘎吱作响的震动]`",
+        "`[立绘: 陈屿_哈尔滨冬装_怀抱破旧笔记本_脸色苍白眼眶泛红]`"
+      ]
+    },
+    {
+      "index": 80,
+      "file": "28.md",
+      "line": 163,
+      "node": "A4_00",
+      "bg_tag": "意识流空间_空无一人的老式绿皮火车车厢_左侧窗外是哈尔滨暴雪，右侧窗外是泉州夕阳",
+      "context": [
+        "我睁开眼。",
+        "头顶老旧的日光灯管滋滋地闪着惨白的光。左手边窗外是灰白死寂的哈尔滨暴雪，右手边窗外是滚烫耀眼的泉州黄昏。车厢尽头的电子屏上，滚动着一行永远不会到达终点的红字：**【哈尔滨西 ━━━ 泉州 · 永不靠站"
+      ]
+    },
+    {
+      "index": 81,
+      "file": "28.md",
+      "line": 250,
+      "node": "A4_00",
+      "bg_tag": "凌晨四点_哈尔滨方蓝海洋公园废墟外围_探照灯惨白的强光透过车窗照进车内",
+      "context": [
+        "`[BGM: 狂暴的风雪声与重型柴油引擎轰鸣轰然灌回耳膜]`",
+        "“喂！小宅男！到了！”"
+      ]
+    },
+    {
+      "index": 82,
+      "file": "28.md",
+      "line": 355,
+      "node": "A4_00",
+      "bg_tag": "凌晨四点_哈尔滨方蓝海洋公园废墟外围_探照灯惨白的强光透过车窗照进车内",
+      "context": [
+        "`[BGM: 狂暴的风雪声与重型柴油引擎轰鸣轰然灌回耳膜]`",
+        "“喂！小宅男！到了！”"
+      ]
+    }
+  ],
+  "project_transitions": {
+    "P_01_1": {
+      "label": "泉州西街与海神庙告别 · 后续",
+      "beat_count": 7,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "local:ast_8kkiuf_9lj3",
+          "bgName": "6_0",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "P_01": {
+      "label": "泉州西街与海神庙告别",
+      "beat_count": 38,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "local:ast_qz2jir_10d4",
+          "bgName": "4_0",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 2,
+          "bgAssetId": "local:ast_m10n9m_2wp6",
+          "bgName": "li1_1",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 5,
+          "bgAssetId": "local:ast_qz2jir_10d4",
+          "bgName": "4_0",
+          "speaker": "？？？",
+          "text": ""
+        },
+        {
+          "beat_index": 18,
+          "bgAssetId": "local:ast_aa03gu_83pf",
+          "bgName": "5_0",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 19,
+          "bgAssetId": "local:ast_8kkiuf_9lj3",
+          "bgName": "6_0",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "P_01_2": {
+      "label": "泉州西街与海神庙告别 · 后续",
+      "beat_count": 2,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "local:ast_a6lmz9_cmgf",
+          "bgName": "1_0_0",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "P_02": {
+      "label": "哈尔滨暴雪初夜与全员集结",
+      "beat_count": 56,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "local:ast_ukn7df_gcmw",
+          "bgName": "1_0_1",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 4,
+          "bgAssetId": "local:ast_3uucby_h0o3",
+          "bgName": "1_0_4",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 5,
+          "bgAssetId": "local:ast_ukn7df_gcmw",
+          "bgName": "1_0_1",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 11,
+          "bgAssetId": "local:ast_wku0ri_kopf",
+          "bgName": "1_0_6",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 12,
+          "bgAssetId": "local:ast_1ox5ru_l10a",
+          "bgName": "1_0_7",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 13,
+          "bgAssetId": "local:ast_5782ne_l6sw",
+          "bgName": "1_0_5",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 15,
+          "bgAssetId": "local:ast_ukn7df_gcmw",
+          "bgName": "1_0_1",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "P_03": {
+      "label": "方蓝重建工地外围：第一声“方向”",
+      "beat_count": 32,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_01_3": {
+      "label": "坠入前海展区与污染手册 · 后续",
+      "beat_count": 7,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A1_01": {
+      "label": "坠入前海展区与污染手册",
+      "beat_count": 48,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_01_5": {
+      "label": "坠入前海展区与污染手册 · 后续",
+      "beat_count": 7,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_01_4": {
+      "label": "坠入前海展区与污染手册 · 抉择",
+      "beat_count": 7,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A1_01_6": {
+      "label": "坠入前海展区与污染手册 · 后续",
+      "beat_count": 6,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_02_7": {
+      "label": "长廊脚步声与 3 分 24 秒楼梯间 · 后续",
+      "beat_count": 4,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "宋知夏",
+          "text": ""
+        }
+      ]
+    },
+    "A1_02_8": {
+      "label": "长廊脚步声与 3 分 24 秒楼梯间 · 后续",
+      "beat_count": 2,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A1_02": {
+      "label": "长廊脚步声与 3 分 24 秒楼梯间",
+      "beat_count": 14,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_02_9": {
+      "label": "长廊脚步声与 3 分 24 秒楼梯间 · 后续",
+      "beat_count": 50,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "宋知夏",
+          "text": ""
+        },
+        {
+          "beat_index": 18,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 34,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 46,
+          "bgAssetId": "builtin:bg-orca-hall",
+          "bgName": "builtin:bg-orca-hall",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_03_10": {
+      "label": "虎鲸标本间（11分钟）与“诡谲”初现 · 后续",
+      "beat_count": 11,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-orca-hall",
+          "bgName": "builtin:bg-orca-hall",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 4,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_03_11": {
+      "label": "虎鲸标本间（11分钟）与“诡谲”初现 · 后续",
+      "beat_count": 15,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "宋知夏",
+          "text": ""
+        }
+      ]
+    },
+    "A1_03": {
+      "label": "虎鲸标本间（11分钟）与“诡谲”初现",
+      "beat_count": 45,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-orca-hall",
+          "bgName": "builtin:bg-orca-hall",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_04_12": {
+      "label": "血检鱼缸与入口大厅滞留 · 后续",
+      "beat_count": 4,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A1_04_13": {
+      "label": "血检鱼缸与入口大厅滞留 · 后续",
+      "beat_count": 3,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A1_04": {
+      "label": "血检鱼缸与入口大厅滞留",
+      "beat_count": 17,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_04_15": {
+      "label": "血检鱼缸与入口大厅滞留 · 后续",
+      "beat_count": 3,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_04_14": {
+      "label": "血检鱼缸与入口大厅滞留 · 抉择",
+      "beat_count": 16,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 3,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_04_16": {
+      "label": "血检鱼缸与入口大厅滞留 · 后续",
+      "beat_count": 31,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 27,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_05_17": {
+      "label": "后台广播陷阱与银色鲭鱼引路 · 后续",
+      "beat_count": 6,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_05": {
+      "label": "后台广播陷阱与银色鲭鱼引路",
+      "beat_count": 23,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_05_19": {
+      "label": "后台广播陷阱与银色鲭鱼引路 · 后续",
+      "beat_count": 6,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_05_18": {
+      "label": "后台广播陷阱与银色鲭鱼引路 · 抉择",
+      "beat_count": 41,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "苏听澜",
+          "text": ""
+        },
+        {
+          "beat_index": 23,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A1_05_20": {
+      "label": "后台广播陷阱与银色鲭鱼引路 · 后续",
+      "beat_count": 19,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A2_01_21": {
+      "label": "王志鱧的掩盖与冰城《龙族》群像日常 · 后续",
+      "beat_count": 8,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A2_01": {
+      "label": "王志鱧的掩盖与冰城《龙族》群像日常",
+      "beat_count": 57,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-basement",
+          "bgName": "builtin:bg-basement",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 15,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A2_01_23": {
+      "label": "王志鱧的掩盖与冰城《龙族》群像日常 · 前置",
+      "beat_count": 4,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A2_01_24": {
+      "label": "王志鱧的掩盖与冰城《龙族》群像日常 · 后续",
+      "beat_count": 1,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A2_01_26": {
+      "label": "王志鱧的掩盖与冰城《龙族》群像日常 · 后续",
+      "beat_count": 4,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A2_01_22": {
+      "label": "王志鱧的掩盖与冰城《龙族》群像日常 · 抉择",
+      "beat_count": 31,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A2_01_27": {
+      "label": "王志鱧的掩盖与冰城《龙族》群像日常 · 后续",
+      "beat_count": 5,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A2_02_28": {
+      "label": "黑入档案馆：2025 泄露、猫头与李兆楠真相 · 后续",
+      "beat_count": 3,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-basement",
+          "bgName": "builtin:bg-basement",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A2_02_29": {
+      "label": "黑入档案馆：2025 泄露、猫头与李兆楠真相 · 前置",
+      "beat_count": 4,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-basement",
+          "bgName": "builtin:bg-basement",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A2_02_30": {
+      "label": "黑入档案馆：2025 泄露、猫头与李兆楠真相 · 后续",
+      "beat_count": 1,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-basement",
+          "bgName": "builtin:bg-basement",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A2_02_31": {
+      "label": "黑入档案馆：2025 泄露、猫头与李兆楠真相 · 后续",
+      "beat_count": 1,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-basement",
+          "bgName": "builtin:bg-basement",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A2_02_33": {
+      "label": "黑入档案馆：2025 泄露、猫头与李兆楠真相 · 后续",
+      "beat_count": 2,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-basement",
+          "bgName": "builtin:bg-basement",
+          "speaker": "林宇轩",
+          "text": ""
+        }
+      ]
+    },
+    "A2_02": {
+      "label": "黑入档案馆：2025 泄露、猫头与李兆楠真相",
+      "beat_count": 71,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-basement",
+          "bgName": "builtin:bg-basement",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A2_02_35": {
+      "label": "黑入档案馆：2025 泄露、猫头与李兆楠真相 · 后续",
+      "beat_count": 8,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A2_02_36": {
+      "label": "黑入档案馆：2025 泄露、猫头与李兆楠真相 · 后续",
+      "beat_count": 7,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A2_02_34": {
+      "label": "黑入档案馆：2025 泄露、猫头与李兆楠真相 · 抉择",
+      "beat_count": 22,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A2_02_37": {
+      "label": "黑入档案馆：2025 泄露、猫头与李兆楠真相 · 后续",
+      "beat_count": 33,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 17,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A3_01": {
+      "label": "5.27 住户自查：十五题绝望问卷与红衣呕吐",
+      "beat_count": 33,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A3_01_38": {
+      "label": "5.27 住户自查：十五题绝望问卷与红衣呕吐 · 后续",
+      "beat_count": 3,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A3_01_39": {
+      "label": "5.27 住户自查：十五题绝望问卷与红衣呕吐 · 后续",
+      "beat_count": 2,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A3_01_41": {
+      "label": "5.27 住户自查：十五题绝望问卷与红衣呕吐 · 前置",
+      "beat_count": 6,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A3_01_42": {
+      "label": "5.27 住户自查：十五题绝望问卷与红衣呕吐 · 后续",
+      "beat_count": 7,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A3_01_43": {
+      "label": "5.27 住户自查：十五题绝望问卷与红衣呕吐 · 后续",
+      "beat_count": 3,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A3_01_45": {
+      "label": "5.27 住户自查：十五题绝望问卷与红衣呕吐 · 后续",
+      "beat_count": 62,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A3_04": {
+      "label": "≥46 分黑屋地板对视、烧纸与锚点检验",
+      "beat_count": 33,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A3_04_46": {
+      "label": "≥46 分黑屋地板对视、烧纸与锚点检验 · 后续",
+      "beat_count": 8,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A3_04_48": {
+      "label": "≥46 分黑屋地板对视、烧纸与锚点检验 · 后续",
+      "beat_count": 12,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A3_04_50": {
+      "label": "≥46 分黑屋地板对视、烧纸与锚点检验 · 后续",
+      "beat_count": 34,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-attic-night",
+          "bgName": "builtin:bg-attic-night",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A4_00": {
+      "label": "幕间：永远开不到头的车厢（重写深化版）",
+      "beat_count": 53,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 6,
+          "bgAssetId": "builtin:bg-quanzhou-lane",
+          "bgName": "builtin:bg-quanzhou-lane",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 46,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A4_01_51": {
+      "label": "重返 -1037 米塌陷核心与《10.14 逃生守则》 · 后续",
+      "beat_count": 4,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A4_01_52": {
+      "label": "重返 -1037 米塌陷核心与《10.14 逃生守则》 · 后续",
+      "beat_count": 11,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A4_01": {
+      "label": "重返 -1037 米塌陷核心与《10.14 逃生守则》",
+      "beat_count": 72,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 14,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 53,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A4_01_53": {
+      "label": "重返 -1037 米塌陷核心与《10.14 逃生守则》 · 后续",
+      "beat_count": 9,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A4_02_54": {
+      "label": "极地馆 1.6km 蓝地灯走廊、6 分 24 秒金属展柜与“西瓜”陷阱 · 后续",
+      "beat_count": 5,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "顾绯",
+          "text": ""
+        }
+      ]
+    },
+    "A4_02_55": {
+      "label": "极地馆 1.6km 蓝地灯走廊、6 分 24 秒金属展柜与“西瓜”陷阱 · 后续",
+      "beat_count": 8,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A4_02": {
+      "label": "极地馆 1.6km 蓝地灯走廊、6 分 24 秒金属展柜与“西瓜”陷阱",
+      "beat_count": 46,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 8,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 24,
+          "bgAssetId": "builtin:bg-orca-hall",
+          "bgName": "builtin:bg-orca-hall",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 28,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A4_02_57": {
+      "label": "极地馆 1.6km 蓝地灯走廊、6 分 24 秒金属展柜与“西瓜”陷阱 · 后续",
+      "beat_count": 7,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A4_02_58": {
+      "label": "极地馆 1.6km 蓝地灯走廊、6 分 24 秒金属展柜与“西瓜”陷阱 · 后续",
+      "beat_count": 11,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "苏听澜",
+          "text": ""
+        },
+        {
+          "beat_index": 6,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A4_02_56": {
+      "label": "极地馆 1.6km 蓝地灯走廊、6 分 24 秒金属展柜与“西瓜”陷阱 · 抉择",
+      "beat_count": 19,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-ocean-blue",
+          "bgName": "builtin:bg-ocean-blue",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A5_01": {
+      "label": "失重剧场、王志鱧的判决与终极命运分歧",
+      "beat_count": 31,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A5_01_59": {
+      "label": "失重剧场、王志鱧的判决与终极命运分歧 · 后续",
+      "beat_count": 5,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A5_01_60": {
+      "label": "失重剧场、王志鱧的判决与终极命运分歧 · 后续",
+      "beat_count": 6,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A5_01_63": {
+      "label": "失重剧场、王志鱧的判决与终极命运分歧 · 后续",
+      "beat_count": 2,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A5_01_64": {
+      "label": "失重剧场、王志鱧的判决与终极命运分歧 · 前置",
+      "beat_count": 4,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A5_01_65": {
+      "label": "失重剧场、王志鱧的判决与终极命运分歧 · 后续",
+      "beat_count": 9,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "A5_01_66": {
+      "label": "失重剧场、王志鱧的判决与终极命运分歧 · 后续",
+      "beat_count": 8,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    },
+    "A5_01_62": {
+      "label": "失重剧场、王志鱧的判决与终极命运分歧 · 抉择",
+      "beat_count": 1,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_A_01": {
+      "label": "笔记本的最后一页",
+      "beat_count": 23,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "苏听澜",
+          "text": ""
+        }
+      ]
+    },
+    "END_A_02_68": {
+      "label": "四十五度与第一宇宙速度 · 后续",
+      "beat_count": 3,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_A_02": {
+      "label": "四十五度与第一宇宙速度",
+      "beat_count": 11,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_A_02_69": {
+      "label": "四十五度与第一宇宙速度 · 后续",
+      "beat_count": 11,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_A_03": {
+      "label": "2026 年 6 月 4 日：无人记得的黎明",
+      "beat_count": 27,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_A_04": {
+      "label": "尾声：一路向南，刺桐花开",
+      "beat_count": 16,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-quanzhou-lane",
+          "bgName": "builtin:bg-quanzhou-lane",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 8,
+          "bgAssetId": "builtin:bg-chongwu-coast",
+          "bgName": "builtin:bg-chongwu-coast",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_A_05": {
+      "label": "终幕 CG：酸雨与方向",
+      "beat_count": 25,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-quanzhou-lane",
+          "bgName": "builtin:bg-quanzhou-lane",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_B_01": {
+      "label": "冰城全员反击：失重剧场的交响乐",
+      "beat_count": 31,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_B_02": {
+      "label": "异海掷筊：千年的底层代码",
+      "beat_count": 16,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_B_03": {
+      "label": "师兄的救赎：7.9 千米每秒",
+      "beat_count": 16,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_B_04": {
+      "label": "松花江的黎明：不再刺痛的红",
+      "beat_count": 17,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_B_05": {
+      "label": "尾声：南下列车与刺桐花开",
+      "beat_count": 26,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-quanzhou-lane",
+          "bgName": "builtin:bg-quanzhou-lane",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 6,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_C_01": {
+      "label": "最后一件信物的熄灭：告别泉州",
+      "beat_count": 14,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_C_02": {
+      "label": "我来学说话：虚假的伊甸园与手册重写",
+      "beat_count": 23,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_C_03": {
+      "label": "2026 年 6 月 4 日：无人知晓的缺口",
+      "beat_count": 17,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 10,
+          "bgAssetId": "builtin:bg-quanzhou-lane",
+          "bgName": "builtin:bg-quanzhou-lane",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_C_04": {
+      "label": "终幕 CG：第 114 封文件",
+      "beat_count": 21,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_D_01": {
+      "label": "放下屠刀：交涉总管的真正底牌",
+      "beat_count": 31,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_D_02": {
+      "label": "瓦砾下的麻粩：撕碎 1945 的血腥面具",
+      "beat_count": 19,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "宋知夏",
+          "text": ""
+        }
+      ]
+    },
+    "END_D_03": {
+      "label": "碳-14 与氢-3：诡谲的真相态",
+      "beat_count": 21,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_D_04": {
+      "label": "添载与游天河：鲭鱼极光托起的星海王船",
+      "beat_count": 47,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "END_D_05": {
+      "label": "尾声：守海人与来自奥尔特云的回信",
+      "beat_count": 34,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-harbin-snow",
+          "bgName": "builtin:bg-harbin-snow",
+          "speaker": "",
+          "text": ""
+        },
+        {
+          "beat_index": 11,
+          "bgAssetId": "builtin:bg-chongwu-coast",
+          "bgName": "builtin:bg-chongwu-coast",
+          "speaker": "",
+          "text": ""
+        }
+      ]
+    },
+    "CHOICE_BD_SPLIT": {
+      "label": "终极抉择：铬离子封杀 vs 送王船",
+      "beat_count": 1,
+      "transitions": [
+        {
+          "beat_index": 0,
+          "bgAssetId": "builtin:bg-abyss-theater",
+          "bgName": "builtin:bg-abyss-theater",
+          "speaker": "陈屿",
+          "text": ""
+        }
+      ]
+    }
+  }
+}

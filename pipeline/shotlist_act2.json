@@ -1,0 +1,140 @@
+{
+  "act": "Act II (第二幕：冰层下的旧日与 902 档案)",
+  "description": "按电影导演分镜标准拆分：建立全景(establishing) + 人物主观/反打视角(pov) + 道具特写(insert) + 人物入画分镜(cg_with_char)",
+  "shots": [
+    {
+      "id": "A2_01_01_wide_safety_office",
+      "node": "A2_01",
+      "shot_type": "establishing",
+      "title": "北方石油大学临时安全监督站红木桌办公室",
+      "tmdb_queries": [{"query": "Tinker Tailor Soldier Spy", "year": 2011}, {"query": "Zodiac", "year": 2007}],
+      "color_grading": "冷峻官僚悬疑电影调色：老式红木桌暖棕与压抑暗绿灰墙壁、窗外寒冬灰白冷光形成张力，35mm 胶片质感。",
+      "prompt": "参考电影室内构图与自然窗光，重绘北方大学老办公楼尽头的安全监督站房间：一张老式深红木办公桌，桌上摆着一只黑色金属保温杯与三只热气袅袅的纸杯茶，墙角挂着老式圆挂钟，窗外是白雪覆盖的冬季校园，空气温暖却透出审讯般的压抑，空无人物。"
+    },
+    {
+      "id": "A2_01_02_pov_wangzhili_tea",
+      "node": "A2_01",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/王志鱧_0.png"],
+      "title": "陈屿坐在桌前视角：王志鱧端保温杯微笑注视",
+      "tmdb_queries": [{"query": "Tinker Tailor Soldier Spy", "year": 2011}, {"query": "Oppenheimer", "year": 2023}],
+      "color_grading": "电影实拍暖木暗调室内环境配漫画厚线人物混搭风格，窗外冬日侧逆光照在人物银鬓角与镜片上。",
+      "prompt": "参考电影对话过肩正打构图，采用坐在办公桌前抬头仰视的主观视角：暖气过足的老旧红木办公桌对面，{{char_0}}（脱下大衣只穿深色高领毛衣与西装马甲，戴银丝边眼镜，一手拧着黑色保温杯）正站在阳光与阴影交界处温和微笑注视镜头，桌上放着热茶与保密文件，电影感实拍背景与漫画厚线人物自然融合，无文字。"
+    },
+    {
+      "id": "A2_01_03_wide_gufei_loft_hotpot",
+      "node": "A2_01",
+      "shot_type": "establishing",
+      "title": "顾绯校外复式小阁楼：热气腾腾的铜锅火锅与漫天窗雪",
+      "tmdb_queries": [{"query": "Shoplifters", "year": 2018}, {"query": "Little Forest", "year": 2018}],
+      "color_grading": "日系温暖冬夜居家电影调色：室内琥珀暖黄灯光包裹热气蒸腾，窗外飘落靛蓝细雪，柔和高光晕影（halation）。",
+      "prompt": "参考电影温馨居家室内广角构图：东北高校外一间温暖凌乱的复式小阁楼客厅，木矮桌上咕嘟冒着热气的紫铜炭火火锅与羊肉卷、几罐可乐、堆满动漫手办周边的布艺沙发与书架，斜顶木窗外正飘落着哈尔滨冬夜的蓝色雪花，人间烟火气十足，空无人物。"
+    },
+    {
+      "id": "A2_01_04_cg_watch_sand",
+      "node": "A2_01",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/严承洲_0.png", "A:/10_Projects/tj_game/pic/林宇轩_0.png"],
+      "title": "阁楼搞笑名场面：严承洲百万名表沙化僵硬、林宇轩狂笑",
+      "tmdb_queries": [{"query": "Shoplifters", "year": 2018}, {"query": "Parasite", "year": 2019}],
+      "color_grading": "温暖室内戏剧反差电影光影，实拍电影环境配漫画厚线人物混搭风格。",
+      "prompt": "参考电影室内双人喜剧冲突构图：温暖灯光与火锅蒸汽缭绕的复式小阁楼客厅里，左侧{{char_0}}（驼色大衣搭臂弯，浅亚麻金棕背头，俊脸僵硬惨白如石膏像）震惊地抬起左手死死盯着腕上碎裂蒙灰的机械表，右侧沙发边{{char_1}}（深棕鸡窝头黑框眼镜）捂着肚子笑得前仰后合，电影感背景与漫画厚线人物自然融合，无文字。"
+    },
+    {
+      "id": "A2_01_05_cg_sutinglan_noodles",
+      "node": "A2_01",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/苏听澜_0.png"],
+      "title": "深夜阁楼榻榻米视角：苏听澜捧热面线糊碗与冻梨微笑",
+      "tmdb_queries": [{"query": "Little Forest", "year": 2018}, {"query": "Love Letter", "year": 1995}],
+      "color_grading": "极轻柔暖黄八音盒氛围胶片调色：台灯暖光映在蒸腾面线热气上，窗外靛蓝夜雪安静飘落，温柔治愈。",
+      "prompt": "参考日系电影深夜近景构图，采用陈屿坐在地毯对面的主观视角：深夜安静的阁楼暖气片旁矮桌边，{{char_0}}（乌黑长发、米白毛衣与格子围巾）盘腿坐在柔软地毯上，双手捧着一只冒着白气的泉州热面线糊瓷碗，脸颊被热气熏出淡淡红晕，眼眸弯起露出一抹极罕见的温柔浅笑，桌边放着黑亮解冻梨与笔记本电脑和一分二耳机线，实拍电影感环境与漫画厚线人物融合，无文字。"
+    },
+    {
+      "id": "A2_01_06_cg_gufei_ice_drift",
+      "node": "A2_01",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/顾绯_0.png"],
+      "title": "高燃名场面：凌晨一点松花江冰面，顾绯红衣探出吉普天窗狂笑",
+      "tmdb_queries": [{"query": "Fargo", "year": 1996}, {"query": "The Revenant", "year": 2015}],
+      "color_grading": "高对比极寒冰原夜拍电影调色：深黑星空与纯白冰面雪浪，顾绯正红色羊绒大衣如火焰战旗撕裂冬夜，强烈车灯逆光光晕。",
+      "prompt": "参考电影低角度仰拍飙车动态构图：凌晨一点零下三十度冰封的广阔松花江江面上，老式墨绿越野吉普车打开刺眼远光灯高速漂移，车轮两侧炸起漫天白雪浪花，{{char_0}}（红棕微卷长发、正红色羊绒大衣猎猎翻飞、黑皮手套）半个身子探出吉普车天窗，迎着狂风回头狂笑，电影级实拍冰原夜雪与漫画厚线人物震撼融合，无文字。"
+    },
+    {
+      "id": "A2_01_07_cg_songzhixia_stall",
+      "node": "A2_01",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/宋知夏_0.png"],
+      "title": "雪夜烤冷面摊旁路灯视角：宋知夏仰望星空落寞侧影",
+      "tmdb_queries": [{"query": "Love Letter", "year": 1995}, {"query": "Fallen Angels", "year": 1995}],
+      "color_grading": "东北冬夜街头胶片调色：昏黄路灯暖光圈与远方深蓝冰城雪夜形成温柔冷暖对比，Kodak 500T 颗粒与浪漫宿命感。",
+      "prompt": "参考电影人物近景侧拍构图，采用站在身旁的主观视角：大学后门雪夜路灯铁栏杆旁，背景是冒着白气与暖光的路边烤冷面小推车，前景{{char_0}}（浅黄毛领羽绒服、双麻花辫、双手托着热奶茶纸杯哈气）微微偏头仰望冬夜星空，甜美脸庞上难得流露出一丝隔着千年的落寞与温柔哀伤，电影实拍雪夜背景与漫画厚线人物自然融合，无文字。"
+    },
+    {
+      "id": "A2_02_01_wide_basement_corridor",
+      "node": "A2_02",
+      "shot_type": "establishing",
+      "title": "历史研究所地下通道：深夜惨白应急灯与生锈防盗门",
+      "tmdb_queries": [{"query": "Cure", "year": 1997}, {"query": "Zodiac", "year": 2007}],
+      "color_grading": "冷冽暗绿灰地下通道电影调色：惨白日光灯管微弱冷光，潮湿混凝土与生锈铁门，肃杀解密感。",
+      "prompt": "参考悬疑电影走廊透视构图：深夜极寒的大学历史研究所地下三层通道，头顶惨白应急荧光灯管透出微弱青白光，斑驳混凝土墙壁与粗管道尽头是一扇厚重的生锈气密防盗铁门，旁侧门禁读卡器亮着一点幽红微光，空无一人。"
+    },
+    {
+      "id": "A2_02_02_wide_secret_archive",
+      "node": "A2_02",
+      "shot_type": "establishing",
+      "title": "地下绝密档案库：高耸铁皮文件柜与幽暗绿光",
+      "tmdb_queries": [{"query": "Se7en", "year": 1995}, {"query": "Zodiac", "year": 2007}],
+      "color_grading": "大卫·芬奇式深橄榄绿悬疑电影调色：高密胶片颗粒，手电筒与台灯微弱暖光柱刺破尘埃，阴谋压迫感。",
+      "prompt": "参考悬疑电影档案室构图：阴冷庞大的地下绝密档案库，一排排高耸的灰绿色铁皮密集档案柜延伸向黑暗深处，前台一张积灰老木桌上摊开着泛黄的牛皮纸卷宗与旧蓝图，一盏老式台灯与老电脑显示器散发出幽暗微绿荧光，空无一人。"
+    },
+    {
+      "id": "A2_02_03_insert_sister_photo",
+      "node": "A2_02",
+      "shot_type": "insert",
+      "title": "关键证物特写：塑料袋里2009兄妹褪色合影与加密档案",
+      "tmdb_queries": [{"query": "Memories of Murder", "year": 2003}, {"query": "Zodiac", "year": 2007}],
+      "color_grading": "暗绿档案室微弱手电筒顶光照亮发黄旧纸与老式彩印相片，极高怀旧悲情对比度。",
+      "prompt": "参考电影证物桌面俯拍特写构图：昏暗绿光下的旧木桌面与牛皮纸档案袋上，静静躺着一只透明物证塑封袋，里面装着一张边缘焦黄被水浸泡压平的2009年老式彩色照片——阳光下年轻短发哥哥牵着穿浅蓝连衣裙举蓝色气球小妹妹的模糊合影背影，旁侧压着几页旧工作证与蓝手环，无清晰可读大字。"
+    },
+    {
+      "id": "A2_02_04_cg_902_decrypt",
+      "node": "A2_02",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/林宇轩_0.png", "A:/10_Projects/tj_game/pic/严承洲_0.png"],
+      "title": "红色警报闪烁下的解密瞬间：林宇轩敲终端、严承洲皮鞋卡门",
+      "tmdb_queries": [{"query": "Zodiac", "year": 2007}, {"query": "Se7en", "year": 1995}],
+      "color_grading": "幽绿屏幕荧光与警报红灯频闪强烈冷暖对撞，电影级紧张动作定格，实拍环境与漫画厚线人物融合。",
+      "prompt": "参考悬疑惊悚电影纵深构图：昏暗的地下机房档案库内红灯警示频闪，前景{{char_0}}（鸡窝头黑框眼镜、军绿旧棉袄）神色冷峻如刀蹲在泛着幽绿荧光的老式电脑终端前飞速敲击键盘，后景气密铁门缝隙处{{char_1}}（驼色大衣、金色背头）正用身躯与脚尖死死抵住门栓严阵以待，电影级光影与漫画厚线人物自然融合，无文字。"
+    },
+    {
+      "id": "A2_02_05_cg_guijue_coat_deal",
+      "node": "A2_02",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/诡谲_0.png"],
+      "title": "凌晨三点雪幕时停：诡谲现身工地围挡外，悬停的白色碎钻雪花",
+      "tmdb_queries": [{"query": "Black Coal, Thin Ice", "year": 2014}, {"query": "Prisoners", "year": 2013}],
+      "color_grading": "极端冰冷银蓝黑与悬停雪钻微光调色，时间凝固的死寂美感与精神压迫。",
+      "prompt": "参考电影暴雪夜拍对称构图：凌晨三点寂静的哈尔滨方蓝工地铁皮围挡外，漫天暴雪骤然冻结悬停成无数晶莹剔透的白色颗粒定格半空，生锈脚手架阴影前{{char_0}}（苍白少年微笑着，换上一身剪裁考究的复古纯黑长呢大衣）静立静止雪幕之中缓缓摊开苍白手掌，实拍悬停雪景与漫画厚线少年自然融合，无文字。"
+    },
+    {
+      "id": "A2_02_06_cg_lizhaonan_awakening",
+      "node": "A2_02",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/李兆楠_工地.png"],
+      "title": "工地砖垛催泪分镜：灯光下接过合影、落泪的李兆楠",
+      "tmdb_queries": [{"query": "Black Coal, Thin Ice", "year": 2014}, {"query": "An Elephant Sitting Still", "year": 2018}],
+      "color_grading": "昏黄碘钨灯暖光与凌晨蓝雪夜温柔对比，强烈电影人文悲情质感，实拍环境与漫画厚线人物融合。",
+      "prompt": "参考电影蹲地平视近景构图，采用陈屿蹲在面前的主观视角：凌晨暴雪中的工地砖垛旁，头顶碘钨灯洒下昏黄温暖光圈，{{char_0}}（沾灰黄色安全帽、旧军大衣）停下搓手机的动作缓缓抬起苍桑疲惫的脸庞，视线落在镜头前递出的一张塑封老旧兄妹合影上，浑浊眼眶微微颤动滑落一滴泪水，实拍雪夜工地与漫画厚线人物自然融合，无文字。"
+    },
+    {
+      "id": "A2_02_07_wide_dorm_corridor_527",
+      "node": "A2_02",
+      "shot_type": "establishing",
+      "title": "5月27日清晨宿舍走廊与门缝滑入的红菱形问卷",
+      "tmdb_queries": [{"query": "Burning", "year": 2018}, {"query": "Cure", "year": 1997}],
+      "color_grading": "阴沉灰白清晨窗光，冷青灰水磨石地板，门底一抹极其刺目的白纸与暗红菱形微点，压抑寂静。",
+      "prompt": "参考电影极简写实室内构图：2026年5月27日阴沉清晨的老式大学宿舍走廊/寝室门口，灰白冷清的窗光斜照在水磨石地面上，紧闭的旧木门底部门缝底下正悄无声息地滑进一张雪白对折纸页，纸角隐约印着一枚极小的暗红色菱形几何印记，四周死寂，空无一人，无可读文字。"
+    }
+  ]
+}

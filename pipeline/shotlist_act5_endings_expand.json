@@ -1,0 +1,379 @@
+{
+  "act": "Act V + Endings A/B/C/D Expansion (第五幕与四大终局三层混合标准收官台词切镜)",
+  "description": "3张多角度纯空镜(可叠透明立绘) + 13张史诗融合演出CG(隐藏立绘) + 4张关键伏笔与纪念明信片特写(隐藏立绘)，全部使用 TMDB 1080p 电影剧照构图垫图",
+  "shots": [
+    {
+      "id": "A5_E01_cg_reunion_zero_g_embrace",
+      "node": "A5_01",
+      "beats": "A5_01 [08-13]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A5_01_01_wide_zero_g_theater.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "末日重逢拥抱 CG：倒流黑雨的崩塌蓝瓷砖走道上，陈屿冲来紧紧抱住泪流满面的苏听澜",
+      "tmdb_queries": [
+        {"query": "Children of Men", "year": 2006},
+        {"query": "Interstellar", "year": 2014}
+      ],
+      "color_grading": "史诗末日灾变幽蓝与猩红穹顶交错光影，漫天倒流升空的黑雨珠衬托两人死死相拥的滚烫羁绊。",
+      "prompt": "延续{{char_0}}的崩塌海豚剧场失重倒流黑雨与破碎蓝白瓷砖走道环境，采用电影低机位史诗深情双人中近景构图（严格保持两人自然双臂解剖）：倾斜开裂的蓝色瓷砖水池边缘铁栏杆旁，满身灰尘的深灰羽绒服少年{{char_1}}冲到面前，一把将蜷缩发抖、穿米白毛衣与旧格子围巾的{{char_2}}死死按进怀里并把磨破硬壳笔记本塞回她手里；{{char_2}}热泪盈眶死死抓着少年羽绒服前襟，漫天黑色水珠违背重力缓缓升空悬停，背景幽暗水池巨浪翻涌，实拍灾变电影背景与粗墨线漫画人物震撼融合，无文字。"
+    },
+    {
+      "id": "A5_E02_insert_analog_radio_crimson_ring",
+      "node": "A5_01",
+      "beats": "A5_01 [15-21]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A5_01_01_wide_zero_g_theater.png"
+      ],
+      "title": "倒计时归零特写：老式模拟对讲机与湿透手册背面彻底衰变为血红的同位素色环",
+      "tmdb_queries": [
+        {"query": "Blade Runner 2049", "year": 2017},
+        {"query": "Alien", "year": 1979}
+      ],
+      "color_grading": "深蓝失重水雾冷调中，模拟对讲机微弱绿灯与手册背面死寂鲜红的同位素圆环形成极致紧迫对比。",
+      "prompt": "延续{{char_0}}的地下崩塌剧场幽蓝暗红水雾环境，电影第一人称近景道具特写：一双沾满水渍灰尘的年轻手掌紧握着两样物件——一台2000年代老式笨重的纯模拟黑色应急对讲机（发射灯微弱闪烁），以及翻到背面的湿透旧册子，纸页背面那圈精密的同位素色环此刻已彻底衰变成极其刺目死寂的鲜血红色荧光，几颗失重黑水珠缓缓向上飘过前景，纯35mm科幻电影实拍质感，无文字。"
+    },
+    {
+      "id": "A5_E03_cg_guijue_gentleman_bow",
+      "node": "A5_01_65",
+      "beats": "A5_01_65 [00-06]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A5_01_02_cg_guijue_end_c_mirror.png",
+        "A:/10_Projects/tj_game/pic/诡谲_0.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png"
+      ],
+      "title": "告别孤独投影 CG：黑白时停中陈屿举起震颤折纸，黑大衣诡谲释然浅笑优雅鞠躬化雪消散",
+      "tmdb_queries": [
+        {"query": "Roma", "year": 2018},
+        {"query": "The Lighthouse", "year": 2019}
+      ],
+      "color_grading": "高对比银盐黑白艺术电影静止帧调色，无数悬停半空的雪花与水珠开始化作银白光屑飞散。",
+      "prompt": "延续{{char_0}}的高对比黑白时间静止崩塌剧场水池边缘环境，采用电影优雅告别双人构图：左侧穿深灰羽绒服的少年{{char_2}}目光炽烈坚定地高举一张微微震颤的对折白纸；右侧站在静止水面上的黑长呢大衣苍白男孩{{char_1}}褪去所有戏谑，第一次露出真挚释然又骄傲的温柔浅笑，如老派绅士般一手抚胸、优雅鞠躬告别，他衣摆边缘正化作无数纷飞的银白雪片消散在空气里，黑白电影背景与粗墨线漫画人物完美融合，无文字。"
+    },
+    {
+      "id": "A5_E04_cg_chenyu_toss_blue_wristband",
+      "node": "A5_01_65",
+      "beats": "A5_01_65 [07-08], END_B_01 [00-04]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A5_01_01_wide_zero_g_theater.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "打破死律高燃 CG：陈屿一把攥住苏听澜护在身后，反手将蓝色入场手环狠狠抛向失重黑雨半空",
+      "tmdb_queries": [
+        {"query": "Inception", "year": 2010},
+        {"query": "Interstellar", "year": 2014}
+      ],
+      "color_grading": "时间轰然恢复流淌的炫目动态电影调色：失重黑雨与探照灯强光迸发，半空翻滚的蓝色手环成为打破宿命的视觉焦点。",
+      "prompt": "延续{{char_0}}的崩塌剧场失重黑雨与沸腾水池环境，采用电影极端动感仰拍构图：穿深灰羽绒服的黑发少年{{char_1}}神情嚣张决绝，左手死死攥紧身后穿米白毛衣格子围巾、满眼震撼泪光盈眶的{{char_2}}护在身后，右手潇洒用力挥出——那条象征必死规则的蓝色入场手环正翻滚着飞向失重黑雨的半空，漫天飞溅的水珠与光柱极具热血漫剧场版爆发张力，实拍灾变背景与粗墨线漫画人物震撼融合，无文字。"
+    },
+    {
+      "id": "END_A_E01_cg_airwall_red_string_throw",
+      "node": "END_A_01",
+      "beats": "END_A_01 [00-04], END_A_01 [15-17]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/END_A_01_cg_notebook_farewell.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "END A 撕裂生离 CG：陈屿隔着透明时空空气墙，扯断手腕妈祖红绳用力抛向水雾中微笑的苏听澜",
+      "tmdb_queries": [
+        {"query": "The Shape of Water", "year": 2017},
+        {"query": "In the Mood for Love", "year": 2000}
+      ],
+      "color_grading": "悲壮幽蓝2009水雾与一道划破空气的鲜红妈祖红绳形成极致催泪冷暖刺点。",
+      "prompt": "延续{{char_0}}的2009幽蓝水雾门槛与碎裂飘雪剧场走道环境，采用电影极富戏剧张力的侧面隔绝构图：画面中央一道微微泛光的无形透明时空空气墙将世界一分为二；左侧狼狈满脸泪痕的深灰羽绒服少年{{char_1}}撞在空气墙上，刚扯断右手腕那根鲜红的泉州妈祖红绳奋力穿过水雾抛向右侧；右侧浸在幽蓝水雾中的湿润长发少女{{char_2}}（腕戴蓝手环）含着温柔释然的微笑伸手去接那根飞来的鲜红绳结，实拍幽蓝水雾背景与粗墨线漫画人物极致融合，无文字。"
+    },
+    {
+      "id": "END_A_E02_cg_lizhaonan_umbrella_sutinglan",
+      "node": "END_A_02",
+      "beats": "END_A_02 [00-04]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/END_A_01_cg_notebook_farewell.png",
+        "A:/10_Projects/tj_game/pic/李兆楠_2009.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "END A 守望者并肩 CG：倒流黑雨中李兆楠撑起旧黑伞倾斜在苏听澜头顶，两位被遗忘者沉稳颔首",
+      "tmdb_queries": [
+        {"query": "Blade Runner 2049", "year": 2017},
+        {"query": "The Abyss", "year": 1989}
+      ],
+      "color_grading": "冷峻深蓝水雾与微弱银色鲭鱼流光，孤独而圣洁的史诗人文悲剧感。",
+      "prompt": "延续{{char_0}}的2009幽蓝水雾与倒流黑雨剧场水池边缘环境，采用电影深情致敬双人中景构图：沸腾幽暗的黑水池前，穿2009深蓝短袖员工衬衫、寸头刚毅挺拔的青年{{char_1}}撑着一把旧黑长柄伞静静站在身旁，将半边伞面稳稳倾斜在身侧穿米白毛衣格子围巾、腕系红绳与蓝手环的{{char_2}}头顶，两人并肩望向镜头方向沉稳颔首告别，身后漫天银色鲭鱼正跃出黑水铺起星河光道，实拍电影水雾背景与粗墨线漫画人物震撼融合，无文字。"
+    },
+    {
+      "id": "END_A_E03_empty_quanzhou_noodle_two_bowls",
+      "node": "END_A_04",
+      "beats": "END_A_04 [00-07]",
+      "layer_mode": "empty_bg_with_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "establishing",
+      "title": "END A 纯空镜可叠立绘：盛夏泉州西街骑楼面线糊小摊与对面空凳上放凉的面线糊和四果汤",
+      "tmdb_queries": [
+        {"query": "Our Little Sister", "year": 2015},
+        {"query": "Eat Drink Man Woman", "year": 1994}
+      ],
+      "color_grading": "盛夏泉州西街暖糖浆般炽热阳光胶片调色，越是明媚温暖的烟火气越衬托对面空凳的寂寞余韵。",
+      "prompt": "参考台湾/日系人文电影盛夏街头中景空镜：福建泉州西街红砖骑楼下的老字号路边面线糊小吃摊，炽热温暖的盛夏午后阳光泼在青石板地上，斑驳小木桌近端放着一碗刚吃了一半的热气腾腾加醋肉油条的面线糊，而桌子正对面那张空荡荡的红色塑料凳前，孤零零摆着一碗完好无损、早已微微放凉的面线糊和一杯插着吸管的冰凉四果汤，人声喧闹远景虚化，空无近景人物，方便叠加立绘，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "END_A_E04_insert_half_wristband_relic",
+      "node": "END_A_03",
+      "beats": "END_A_03 [19-20]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "insert",
+      "title": "END A 遗物微距特写：哈尔滨灰白雨天雪地掌心里半截蓝手环与揉皱繁体字笔记本残页",
+      "tmdb_queries": [
+        {"query": "Love Letter", "year": 1995},
+        {"query": "Memories of Murder", "year": 2003}
+      ],
+      "color_grading": "哈尔滨灰白雨雪清晨冷清褪色调色，掌心湿透的半截蓝手环与揉皱纸页孤寂刺心。",
+      "prompt": "参考悲情电影第一人称手部微距特写：哈尔滨阴冷灰白雨天雪地广场背景虚化，一只沾着泥雪、已经空空荡荡不再有红绳的年轻男性左手掌缓缓摊开，掌心里静静躺着仅剩的两件遗物——半截被干脆撕断的褪色蓝色橡胶入场手环，以及一页被雨水打湿揉皱、隐约可见工整繁体黑笔字迹的笔记本残页，细雨落在掌心，纯35mm电影实拍质感。"
+    },
+    {
+      "id": "END_B_E01_cg_yan_lin_surface_assault",
+      "node": "END_B_01",
+      "beats": "END_B_01 [06-11], END_B_01 [17-20]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A4_01_01_wide_sinkhole_shaft.png",
+        "A:/10_Projects/tj_game/pic/严承洲_0.png",
+        "A:/10_Projects/tj_game/pic/林宇轩_0.png"
+      ],
+      "title": "END B 地面全员热血救援 CG：严承洲操纵重型破拆机撑开岩层，林宇轩摘镜推杆启动广播",
+      "tmdb_queries": [
+        {"query": "Mission: Impossible - Fallout", "year": 2018},
+        {"query": "Sicario", "year": 2015}
+      ],
+      "color_grading": "好莱坞灾难大片暴雪探照灯高燃对比调色：黄色重型工程机械火花与防风帐篷幽绿仪表盘光交错。",
+      "prompt": "延续{{char_0}}的暴雪深夜三十米地陷竖井口探照灯环境，采用电影热血群像双视角动态构图（严格保持人物自然双臂解剖）：画面左侧巨大重型破拆机驾驶台边，脱下围巾、俊脸沾满油污却笑得极其张扬不羁的浅金背头贵公子{{char_1}}（驼色大衣敞开）双手紧握操纵杆强行撑开塌陷岩层；画面右侧防风帐篷模拟广播台前，摘下胶带眼镜、眼眶通红神情肃穆如战神的鸡窝头男生{{char_2}}狠狠推下大功率音频推杆，漫天探照灯光柱与飞雪气势磅礴，实拍灾难大片背景与粗墨线漫画人物震撼融合，无文字。"
+    },
+    {
+      "id": "END_B_E02_cg_songzhixia_hold_ceiling",
+      "node": "END_B_01",
+      "beats": "END_B_01 [23-30]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A5_01_01_wide_zero_g_theater.png",
+        "A:/10_Projects/tj_game/pic/宋知夏_0.png"
+      ],
+      "title": "END B 悲壮托举 CG：漫天烟尘碎石中，暗金眼眸燃烧的宋知夏用纤细双臂顶住巨型水泥顶板浅笑告别",
+      "tmdb_queries": [
+        {"query": "Interstellar", "year": 2014},
+        {"query": "Annihilation", "year": 2018}
+      ],
+      "color_grading": "悲壮神性暗金火焰与暗红菱形微尘刺穿漫天灰白混凝土烟尘，震撼又心碎。",
+      "prompt": "延续{{char_0}}的崩塌剧场烟尘废墟环境，采用电影低机位仰拍史诗悲壮特写构图：漫天飞扬的灰白混凝土灰尘与坠落碎石中，穿浅黄色毛领羽绒服、双麻花辫沾满尘土的少女{{char_1}}褪去了无害伪装，周身浮现飘散的暗红色几何菱形微尘，一双燃烧着耀眼暗金色火焰的非人眼眸定定望向镜头下方，纤细却蕴含古老神性力量的双臂正死死撑住头顶坠落的几十吨巨型破碎水泥顶板，她嘴角却挂着一抹既狡黠又哀伤的温柔浅笑，实拍崩塌废墟背景与粗墨线漫画人物震撼融合，无文字。"
+    },
+    {
+      "id": "END_B_E03_cg_dawn_redcoat_wrap",
+      "node": "END_B_04",
+      "beats": "END_B_04 [03-16]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/END_B_04_wide_harbin_dawn_plaza.png",
+        "A:/10_Projects/tj_game/pic/顾绯_0.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "END B 破晓重逢 CG：清晨金光雪地广场上，红眼眶的顾绯将正红大衣披在相拥的陈屿和苏听澜肩上",
+      "tmdb_queries": [
+        {"query": "Love Letter", "year": 1995},
+        {"query": "The Revenant", "year": 2015}
+      ],
+      "color_grading": "雪后初霁湛蓝晴空与温暖金白朝阳，那件正红色羊绒大衣终于彻底化作寒冬最温暖安心的色彩。",
+      "prompt": "延续{{char_0}}的2026年6月4日清晨湛蓝晴空金光雪地广场环境，采用电影温暖治愈三人中景构图（严格保持三人自然双臂解剖）：闪耀金光的纯白积雪地上，满身灰尘却咧嘴傻笑的深灰羽绒服少年{{char_2}}与紧抓他袖子、放下笔记本轻声开口微笑的米白毛衣黑长发少女{{char_3}}并肩坐在一起；身旁穿黑毛衣、红棕色齐肩发沐浴朝阳的御姐{{char_1}}眼眶微红却嘴角上扬，正把那件鲜艳滚烫的正红色羊绒大衣宽大温暖地披罩在两人肩上，晨光通透治愈，实拍雪地朝阳背景与粗墨线漫画人物完美融合，无文字。"
+    },
+    {
+      "id": "END_B_E04_cg_quanzhou_tusundong_laugh",
+      "node": "END_B_05",
+      "beats": "END_B_05 [01-05]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "END B 泉州烟火日常 CG：盛夏西街落日小吃摊，红丝带连衣裙苏听澜咬下土笋冻瞪圆眼鼓脸颊，陈屿大笑",
+      "tmdb_queries": [
+        {"query": "Our Little Sister", "year": 2015},
+        {"query": "Eat Drink Man Woman", "year": 1994}
+      ],
+      "color_grading": "富士 Eterna 盛夏闽南落日暖金胶片调色，开元寺东西双塔远景辉煌，充满鲜活甜蜜人间烟火。",
+      "prompt": "参考日系/台湾电影治愈系盛夏街头双人中近景构图：福建泉州西街落日金辉洒满红砖骑楼与远方开元寺石塔，喧闹温暖的路边小吃摊木桌前，乌黑长发系着鲜艳泉州红丝带、换穿轻盈浅色夏日碎花连衣裙的少女{{char_1}}捏着竹签刚咬下一口碗里晶莹Q弹的土笋冻，瞬间眼睛瞪得溜圆、脸颊鼓鼓囊囊泛红可爱地轻捶身旁；换穿清爽浅色亚麻夏日短袖的少年{{char_0}}笑得眉眼弯弯直拍大腿，治愈感溢出屏幕，实拍盛夏泉州街景与粗墨线漫画人物完美融合，无文字。"
+    },
+    {
+      "id": "END_C_E01_insert_red_string_iron_sand",
+      "node": "END_C_01",
+      "beats": "END_C_01 [03-06]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A5_01_02_cg_guijue_end_c_mirror.png"
+      ],
+      "title": "END C 锚点崩解特写：交握的掌心之间，泉州妈祖红绳发黑风化散作固态硫化铁粉尘随风消散",
+      "tmdb_queries": [
+        {"query": "Blade Runner 2049", "year": 2017},
+        {"query": "The Lighthouse", "year": 2019}
+      ],
+      "color_grading": "冰冷死寂银灰蓝与幽蓝冷雾，曾经滚烫的鲜红妈祖红绳从手腕间彻底发黑碎裂成干燥黑沙，绝望而平静。",
+      "prompt": "延续{{char_0}}的静谧黑白幽蓝水雾深渊环境，电影极端微距手部特写：一双苍白瘦小的手与一只年轻男性的右手缓缓交握在一起，缕缕幽蓝冰冷的细雾顺着掌心蔓延；就在两人交握的腕间，那根原本鲜红的泉州妈祖红绳正从末端瞬间发黑、干燥风化，无声无息地崩解成一撮细密黑灰色的固态硫化铁粉尘在空气中随风飘散，极度冰冷凄美，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "END_C_E02_cg_gufei_holding_grey_parka",
+      "node": "END_C_03",
+      "beats": "END_C_03 [03-07]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/顾绯_0.png"
+      ],
+      "title": "END C 历史抹除 CG：雨停后的哈尔滨广场微风里，顾绯莫名皱眉凝视手里不知为何拎着的深灰男款羽绒服",
+      "tmdb_queries": [
+        {"query": "Black Coal, Thin Ice", "year": 2014},
+        {"query": "Burning", "year": 2018}
+      ],
+      "color_grading": "过于正常平静的阴沉灰白雨后哈尔滨街头冷调，唯独顾绯正红大衣与臂弯里空荡荡的深灰羽绒服刺痛人心。",
+      "prompt": "参考悬疑人文电影雨后街头中景构图：雨停后湿漉漉、过于平静正常的哈尔滨方蓝广场警戒线旁，远处停着复古墨绿老吉普；身穿正红色羊绒大衣、红棕色齐肩发随微风轻拂的{{char_0}}独自停下脚步，罕见地紧紧皱起眉头，低头怔怔凝视自己手里不知为何拎着的一件大一号空荡荡的深灰色男款长羽绒服，眼神透出一丝说不清的恍惚失落与记忆空洞，实拍雨后哈尔滨街景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "END_C_E03_empty_quanzhou_rotary_phone",
+      "node": "END_C_03",
+      "beats": "END_C_03 [10-16]",
+      "layer_mode": "empty_bg_with_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "establishing",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/4_0.png"
+      ],
+      "title": "END C 细思极恐空镜：阳光灿烂的泉州红砖老宅木桌上，一部老式有线电话听筒孤零零搁在一旁",
+      "tmdb_queries": [
+        {"query": "A Brighter Summer Day", "year": 1991},
+        {"query": "Cure", "year": 1997}
+      ],
+      "color_grading": "极度明媚滚烫的泉州午后红砖暖阳与寂静空无一人的老宅形成强烈白日诡异反差（日照恐怖感）。",
+      "prompt": "延续{{char_0}}的泉州旧馆驿巷红砖天井与古榕树荫午后暖阳环境，电影静态诡异中景空镜：红砖廊檐下的斑驳旧木桌上，一部九十年代老式白色按键有线座机电话的话筒被半搁在桌面旁、螺旋电话线垂落，盛夏刺眼的午后阳光照亮飞舞微尘与红砖墙面，院落空无一人，安静得仿佛能听见听筒里传来深海气泡白噪音，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "END_D_E01_cg_put_down_canister_radio",
+      "node": "END_D_01",
+      "beats": "END_D_01 [14-21]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A5_01_01_wide_zero_g_theater.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png"
+      ],
+      "title": "END D 放下屠刀高燃 CG：陈屿将银色金属罐轻放脚边，按下墙面老对讲机仰望竖井怒喊交涉宣言",
+      "tmdb_queries": [
+        {"query": "Arrival", "year": 2016},
+        {"query": "Interstellar", "year": 2014}
+      ],
+      "color_grading": "百米竖井倾泻而下的圣洁惨白探照灯光柱打在少年肩头，脚边银色铬离子罐退入阴影，史诗悲悯与决绝交织。",
+      "prompt": "延续{{char_0}}的地下-1037米崩塌海豚剧场与百米探照灯竖井光柱环境，采用电影低机位仰拍英雄独白构图：满身灰尘的深灰羽绒服少年{{char_1}}毅然松开杀器——那枚银光闪闪的圆柱金属投掷罐被他安稳轻轻放在脚边的湿润蓝瓷砖上；他一手死死按下锈迹斑斑墙面老式应急对讲机通话键，仰头直视头顶倾泻探照灯强光的百米竖井裂口、目光清澈炽烈如守海人般大声宣告，背后漫天悬浮黑雨微光闪耀，实拍史诗剧场背景与粗墨线漫画少年震撼融合，无文字。"
+    },
+    {
+      "id": "END_D_E02_cg_wangzhili_stand_down",
+      "node": "END_D_01",
+      "beats": "END_D_01 [26-30]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A4_01_01_wide_sinkhole_shaft.png",
+        "A:/10_Projects/tj_game/pic/王志鱧_0.png"
+      ],
+      "title": "END D 十七年释怀 CG：暴雪竖井口，王志鱧第一次褪去官僚伪装温和轻笑，挥手解除封井把舞台交给守海人",
+      "tmdb_queries": [
+        {"query": "Tinker Tailor Soldier Spy", "year": 2011},
+        {"query": "Oppenheimer", "year": 2023}
+      ],
+      "color_grading": "零下三十度暴雪深夜探照灯强逆光，银丝眼镜与鬓角沾雪，人物前所未有的温和与如释重负。",
+      "prompt": "延续{{char_0}}的暴雪深夜重型吊车与探照灯巨大竖井口环境，采用电影沉稳人文特写中景构图：零下三十度漫天飞雪的竖井边缘，深灰羊绒大衣、戴银丝眼镜的中年绅士{{char_1}}第一次放下手中黑色保温杯、褪去了一切冷硬体制伪装，望着脚下深不见底的探照灯竖井口轻吐一口白气，露出十七年来最真实温和如释重负的微笑，缓缓抬起一只手向身旁外勤与重型机械示意停手待命，实拍雪夜竖井背景与粗墨线漫画人物完美融合，无文字。"
+    },
+    {
+      "id": "END_D_E03_cg_tianzai_paper_boat",
+      "node": "END_D_04",
+      "beats": "END_D_04 [05-10]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png",
+        "A:/10_Projects/tj_game/pic/宋知夏_0.png"
+      ],
+      "title": "END D 添载温情名场面 CG：深渊池畔陈屿撒香灰、苏听澜放小纸船、宋知夏托起麻粩，井口飘落白雪",
+      "tmdb_queries": [
+        {"query": "Life of Pi", "year": 2012},
+        {"query": "The Abyss", "year": 1989}
+      ],
+      "color_grading": "神圣温暖的银蓝水光与暖金香火微尘交织，所有恐惧彻底消融，唯余人类文明最善意的温度。",
+      "prompt": "参考奇幻人文电影诗意仪式三人中景构图（严格保持三人自然双臂解剖）：逐渐平静并泛起梦幻银蓝辉光的地下剧场水池边缘，头顶竖井飘落晶莹干净的哈尔滨白雪；中间穿深灰羽绒服的少年{{char_0}}正将开元寺香火袋里一撮温热金微光香灰洒向水面；左侧米白毛衣格子围巾的{{char_1}}蹲身温柔地将一只用繁体字笔记纸折成的小纸船轻轻放入发光水波中；右侧浅黄羽绒服的{{char_2}}擦干眼泪微笑着双手托起一包滚烫香甜的芝麻麻粩，水面银蓝星光映照三人温柔面庞，实拍奇幻水光背景与粗墨线漫画人物完美融合，无文字。"
+    },
+    {
+      "id": "END_D_E04_wide_harbin_aurora_sky",
+      "node": "END_D_04",
+      "beats": "END_D_04 [38-45]",
+      "layer_mode": "empty_bg_with_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "establishing",
+      "title": "END D 全城极光奇观空镜：哈尔滨雪夜俄式屋顶上空银金双色巨型极光与福船光迹冲破大气层",
+      "tmdb_queries": [
+        {"query": "Interstellar", "year": 2014},
+        {"query": "The Revenant", "year": 2015}
+      ],
+      "color_grading": "震撼史诗天文奇观调色：哈尔滨俄式洋葱头屋顶与雪夜建筑剪影上空，整片苍穹被银金双色巨型极光与古帆船光迹彻底点亮。",
+      "prompt": "参考史诗科幻电影城市仰拍天文奇观广角空镜：2026年6月4日凌晨的哈尔滨雪夜天际线，前景是覆着积雪的俄式古典洋葱头穹顶与冰城老建筑群，整片辽阔黑夜苍穹被一场史无前例、辉煌壮丽的银蓝与暖金色双色巨型极光彻底点亮，极光核心一道璀璨如古代闽南福船轮廓的金色星光尾迹正劈开暴雪云层扶摇直上冲破大气层驶向璀璨银河深空，空无近景人物，纯35mm史诗电影实拍质感，无文字。"
+    },
+    {
+      "id": "END_D_E05_insert_postcard_167kms",
+      "node": "END_D_05",
+      "beats": "END_D_05 [28-33]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act5_endings_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/END_D_04_cg_wangchuan_aurora.png",
+        "A:/10_Projects/tj_game/pic/宋知夏_0.png"
+      ],
+      "title": "全剧终幕纪念明信片 CG：银河星海王船船头晃双腿的宋知夏与星海巨鲸，右下角小鸭子与繁体寄语",
+      "tmdb_queries": [
+        {"query": "Life of Pi", "year": 2012},
+        {"query": "Interstellar", "year": 2014}
+      ],
+      "color_grading": "如梦似幻的璀璨星海明信片级插画与电影光晕质感：深邃紫蓝银河、暖红福船灯笼、发光银蓝星海巨鲸。",
+      "prompt": "延续{{char_0}}的银河星海与银色鲭鱼极光福船奇观，制作一张全剧隐藏真结局终幕纪念明信片画面：浩瀚璀璨的太阳系外深空银河里，一艘由银色鲭鱼光带织就、挂着温暖红灯笼的古式闽南王船正满帆远航，船头坐着穿浅黄色羽绒服、扎双麻花辫、开心晃着双腿朝镜头挥手大笑的少女{{char_1}}，船侧深空游弋着一头温柔散发星辰蓝光的巨大星海鲸影；画面右下角留白处画着一只手绘丑萌小鸭子，旁边用工整可爱的繁体手写字写着：「太陽系外面，果然比哈爾濱暖和一點點呀！」"
+    }
+  ]
+}

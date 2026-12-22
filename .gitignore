@@ -1,0 +1,30 @@
+# Secrets & environment variables
+.env
+.env.*
+pipeline/.env
+
+# Dependencies & build caches
+node_modules/
+**/node_modules/
+editor/dist/
+editor/tsconfig.tsbuildinfo
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Editor crash-recovery backups
+editor/saves/backups/
+editor/saves/backup-before-v8/
+editor/.workbuddy-ai/
+
+# Large local archives, raw source PNGs, TMDB refs, and rendered MP4 trailers
+# (All optimized in-game WebP visuals & audio are tracked in game/media/ and editor/media/)
+_archive/
+pic/
+trailers/
+trailer_studio/public/video/
+*.mp4
+*.mov
+*.exe
+*.rpa

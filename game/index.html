@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>方蓝：刺桐雨与冰城初雪</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600;700;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="game.css" />
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen" class="screen active">
+    <div class="loading-inner">
+      <div class="loading-title">方蓝：刺桐雨与冰城初雪</div>
+      <div class="loading-sub" id="loading-status">正在载入剧本与视觉素材…</div>
+      <div class="loading-bar"><div class="loading-fill" id="loading-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Title Screen -->
+  <div id="title-screen" class="screen">
+    <div class="title-bg" id="title-bg-a"></div>
+    <div class="title-bg" id="title-bg-b"></div>
+    <canvas id="title-particles"></canvas>
+    <div class="title-vignette"></div>
+
+    <div class="title-layout">
+      <div class="title-brand">
+        <div class="title-kicker">FANGLAN // 7.9 KM/S · 16.7 KM/S</div>
+        <h1 class="title-main">方蓝：刺桐雨与冰城初雪</h1>
+        <p class="title-tagline">从泉州西街的红砖海风，到负一千零三十七米的冰城深渊——<br />当规则开始改写记忆，你能否守住回家的方向？</p>
+        <div class="title-badge" id="title-ending-badge">已解锁结局：0 / 4</div>
+      </div>
+
+      <nav class="title-menu" aria-label="主菜单">
+        <button class="menu-btn primary" id="btn-title-new">
+          <span>开始新游戏</span><small>NEW GAME</small>
+        </button>
+        <button class="menu-btn" id="btn-title-continue" style="display:none">
+          <span>继续旅程</span><small id="continue-sub">CONTINUE</small>
+        </button>
+        <button class="menu-btn" id="btn-title-load">
+          <span>读取存档</span><small>LOAD</small>
+        </button>
+        <button class="menu-btn" id="btn-title-chapters">
+          <span>章节直达</span><small>CHAPTERS</small>
+        </button>
+        <button class="menu-btn" id="btn-title-gallery">
+          <span>结局图鉴</span><small>ENDINGS</small>
+        </button>
+        <button class="menu-btn" id="btn-title-settings">
+          <span>音频与设置</span><small>SETTINGS</small>
+        </button>
+      </nav>
+    </div>
+
+    <div class="title-footer">
+      <span>快捷键：Space/点击 推进 · L 日志 · A 自动 · H 隐藏界面 · F5 快存 · F9 快取 · Esc 菜单</span>
+    </div>
+  </div>
+
+  <!-- Main Game Screen -->
+  <div id="game-screen" class="screen">
+    <div id="stage" class="stage">
+      <!-- Dual-layer Background Crossfade -->
+      <div class="bg-layer" id="bg-layer-a"></div>
+      <div class="bg-layer" id="bg-layer-b"></div>
+
+      <!-- Character Sprites Layer -->
+      <div class="sprites-layer" id="sprites-layer"></div>
+
+      <!-- Contamination & Cinematic FX Overlay -->
+      <div class="fx-contamination" id="fx-contamination">
+        <div class="fx-scanlines"></div>
+        <div class="fx-ghost-word" id="fx-ghost-word">方向</div>
+      </div>
+      <div class="fx-flash" id="fx-flash"></div>
+
+      <!-- Top HUD -->
+      <div class="stage-hud" id="stage-hud">
+        <div class="hud-left">
+          <div class="date-stamp" id="hud-date"></div>
+          <div class="node-chapter" id="hud-chapter"></div>
+        </div>
+        <div class="hud-right" id="hud-stats">
+          <div class="stat-pill" title="闽南锚点：主角的乡愁与自我认知底线">
+            <span class="stat-label">闽南锚点</span>
+            <div class="stat-bar"><div class="stat-fill anchor" id="bar-anchor"></div></div>
+            <span class="stat-val" id="val-anchor">100</span>
+          </div>
+          <div class="stat-pill" id="pill-contam" title="诡谲共鸣/污染度：过高将触发认知异变">
+            <span class="stat-label">污染度</span>
+            <div class="stat-bar"><div class="stat-fill contam" id="bar-contam"></div></div>
+            <span class="stat-val" id="val-contam">0</span>
+          </div>
+          <div class="beat-counter" id="hud-beat">1 / 1</div>
+        </div>
+      </div>
+
+      <!-- Chapter Title Card Overlay -->
+      <div class="title-card-overlay" id="title-card-overlay">
+        <div class="tc-episode" id="tc-episode"></div>
+        <div class="tc-title-wrap">
+          <div class="tc-title" id="tc-title"></div>
+          <div class="tc-title glitch-top" id="tc-title-g1" aria-hidden="true"></div>
+          <div class="tc-title glitch-bot" id="tc-title-g2" aria-hidden="true"></div>
+        </div>
+        <div class="tc-hint">点击任意处或按 Space 继续</div>
+      </div>
+
+      <!-- Choices Overlay -->
+      <div class="choices-overlay" id="choices-overlay"></div>
+
+      <!-- Dialogue Box -->
+      <div class="dialogue-wrap" id="dialogue-wrap">
+        <div class="dialogue-box">
+          <div class="avatar-frame" id="avatar-frame">
+            <img id="avatar-img" alt="" />
+          </div>
+          <div class="dialogue-body">
+            <div class="dialogue-header">
+              <span class="speaker-name" id="speaker-name"></span>
+              <span class="cue-badge" id="cue-badge"></span>
+            </div>
+            <div class="dialogue-text" id="dialogue-text"></div>
+            <span class="next-caret" id="next-caret">▾</span>
+          </div>
+        </div>
+
+        <!-- Bottom Action Bar -->
+        <div class="action-bar" id="action-bar">
+          <button class="act-btn" id="btn-back" title="回退上一句 (Backspace)">回退</button>
+          <button class="act-btn" id="btn-log" title="对话日志 (L)">日志</button>
+          <button class="act-btn" id="btn-auto" title="自动播放 (A)">自动</button>
+          <button class="act-btn" id="btn-skip" title="快进已读/未读 (S)">快进</button>
+          <button class="act-btn" id="btn-hide" title="隐藏界面欣赏画面 (H)">隐藏</button>
+          <span class="act-sep"></span>
+          <button class="act-btn" id="btn-save" title="存档管理">存档</button>
+          <button class="act-btn" id="btn-load" title="读取存档">读档</button>
+          <button class="act-btn" id="btn-qsave" title="快速存档 (F5)">快存</button>
+          <button class="act-btn" id="btn-qload" title="快速读档 (F9)">快取</button>
+          <span class="act-sep"></span>
+          <button class="act-btn" id="btn-mute" title="静音切换 (M)">声音</button>
+          <button class="act-btn" id="btn-settings" title="音频与显示设置">设置</button>
+          <button class="act-btn" id="btn-full" title="全屏切换 (F)">全屏</button>
+          <button class="act-btn" id="btn-home" title="返回标题 (Esc)">标题</button>
+        </div>
+      </div>
+
+      <!-- Ending Overlay -->
+      <div class="ending-overlay" id="ending-overlay">
+        <div class="ending-card">
+          <div class="ending-kicker">FINALE REACHED · 终局达成</div>
+          <div class="ending-code" id="end-code"></div>
+          <div class="ending-title" id="end-title"></div>
+          <p class="ending-summary" id="end-summary"></p>
+          <div class="ending-stats" id="end-stats"></div>
+          <div class="ending-actions">
+            <button class="menu-btn primary" id="btn-end-gallery">查看结局图鉴</button>
+            <button class="menu-btn" id="btn-end-title">返回主标题</button>
+            <button class="menu-btn" id="btn-end-restart">重新开始</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Toast Notification -->
+      <div class="toast" id="toast"></div>
+    </div>
+  </div>
+
+  <!-- Shared Modal Container -->
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div class="modal-panel" id="modal-panel">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modal-title"></h2>
+        <button class="modal-close" id="modal-close">✕ 关闭</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

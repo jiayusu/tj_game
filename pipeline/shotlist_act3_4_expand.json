@@ -1,0 +1,409 @@
+{
+  "act": "Act III + Act IV Expansion (第三至四幕三层混合标准台词切镜扩展)",
+  "description": "5张多角度纯空镜(可叠透明立绘) + 8张人物融合演出CG(隐藏立绘) + 9张关键伏笔特写(隐藏立绘)，全部使用 TMDB 1080p 电影剧照构图垫图",
+  "shots": [
+    {
+      "id": "A3_E01_empty_loft_night_vision",
+      "node": "A3_01",
+      "beats": "A3_01 [06-10]",
+      "layer_mode": "empty_bg_with_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "establishing",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A3_01_01_wide_quarantine_loft.png"
+      ],
+      "title": "纯空镜可叠立绘：凌晨两点无光源却如夜视仪般惨白清晰的阁楼客厅与落地窗残烟",
+      "tmdb_queries": [
+        {"query": "Pulse", "year": 2001},
+        {"query": "Cure", "year": 1997}
+      ],
+      "color_grading": "军用微光夜视仪般的低饱和惨白青灰单色调色，细节锐利得令人不安，粗颗粒胶片质感。",
+      "prompt": "延续{{char_0}}的复式小阁楼客厅格局，切换为凌晨两点彻底关灯无光源状态下的诡异超清晰夜视主观空镜：整个黑暗客厅的茶几水杯、沙发抱枕、落灰电线都呈现出极其清晰锐利的黑白微青轮廓，远处紧闭落地窗前隐约飘散着一缕刚刚消散的淡灰人形轻烟，静谧诡谲，空无人物，方便叠加角色立绘，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "A3_E02_empty_fridge_empty_trays",
+      "node": "A3_01",
+      "beats": "A3_01 [11]",
+      "layer_mode": "empty_bg_with_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "insert",
+      "title": "纯空镜特写：敞开的冰箱内部与干瘪空荡的生鲜塑料托盘",
+      "tmdb_queries": [
+        {"query": "Parasite", "year": 2019},
+        {"query": "The Shining", "year": 1980}
+      ],
+      "color_grading": "冰箱内惨白冷 LED 顶光照亮彻底空荡的白色隔层，冷酷窒息的日常惊悚感。",
+      "prompt": "参考心理悬疑电影室内道具中景构图：清晨昏暗厨房里，一台被猛然拉开的白色家用冰箱内部，惨白冷光灯照亮冰冷玻璃隔板——原本装满食材的保鲜层上只孤零零留着几个未拆封却已干瘪空荡的透明塑料生鲜托盘与空白保鲜膜，干干净净一滴水渍都没留，周围空无一人，纯35mm写实电影质感，无文字。"
+    },
+    {
+      "id": "A3_E03_insert_q11_q13_blank_line",
+      "node": "A3_01",
+      "beats": "A3_01_38 [00-02], A3_01_42 [00-05]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A3_01_02_insert_527_red_diamond.png"
+      ],
+      "title": "问卷异变特写：第11题失控画出的僵硬海豚轮廓与第13题刺眼空白的文段二",
+      "tmdb_queries": [
+        {"query": "Zodiac", "year": 2007},
+        {"query": "Burning", "year": 2018}
+      ],
+      "color_grading": "昏黄台灯冷边缘光照亮雪白纸面纹理，极浅景深聚焦失控笔迹与刺目空白行，毛骨悚然。",
+      "prompt": "延续{{char_0}}的昏暗台灯下白色调查问卷质感，电影桌面俯拍微距特写：白色 A4 问卷的空白方框内，用黑色中性笔歪歪扭扭却精准画着一条僵硬线条的海豚轮廓；下方印着清晰黑字「文段一：我不是你的目标」，再往下一行「文段二：」后面却是一片诡异刺眼、空无一物的纯白空白，旁放一支滚落的黑水笔，纯35mm电影实拍质感。"
+    },
+    {
+      "id": "A3_E04_cg_gufei_remove_redcoat",
+      "node": "A3_01_45",
+      "beats": "A3_01_45 [14-19]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/顾绯_0.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png"
+      ],
+      "title": "第14题动人瞬间 CG：顾绯换下红大衣，身穿黑色长袖毛衣蹲下安抚发抖的陈屿",
+      "tmdb_queries": [
+        {"query": "Lost in Translation", "year": 2003},
+        {"query": "Our Little Sister", "year": 2015}
+      ],
+      "color_grading": "惨白微冷的卫生间瓷砖顶光中，剥离刺目正红后只剩深黑与暖肤色的克制温柔，情绪张力极强。",
+      "prompt": "参考心理剧情片卫生间门口双人中近景构图（严格保持两人自然解剖结构）：封闭阁楼冰冷的白瓷砖卫生间内，穿深灰卫衣的黑发少年{{char_1}}面色惨白满头冷汗蜷缩在洗手池旁瓷砖地上发抖；换下大衣、身穿高领黑色长袖毛衣的红棕发御姐{{char_0}}快步半蹲在他身旁，温柔而用力地轻轻拍着他后背安抚，眼神里藏着罕见的担忧与紧绷，远景门外隐约可见紧闭的储物间门板，实拍室内电影背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "A3_E05_cg_three_girls_facing_south",
+      "node": "A3_04",
+      "beats": "A3_04 [00-03]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A3_01_01_wide_quarantine_loft.png",
+        "A:/10_Projects/tj_game/pic/顾绯_0.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png",
+        "A:/10_Projects/tj_game/pic/宋知夏_0.png"
+      ],
+      "title": "绝对黑暗仪式 CG：电闸拉下夜视轮廓中，顾绯、苏听澜、宋知夏并排背对镜头面朝正南",
+      "tmdb_queries": [
+        {"query": "The Lighthouse", "year": 2019},
+        {"query": "Cure", "year": 1997}
+      ],
+      "color_grading": "极暗黑白微青夜视仪胶片调色，三道纤细笔直的背影在拉严的落地遮光窗帘前宛如雕像，窒息静谧。",
+      "prompt": "延续{{char_0}}的封闭阁楼客厅南侧落地窗环境，采用贴地低机位仰拍夜视黑白微青构图：彻底熄灯陷入绝对黑暗的客厅尽头，厚重遮光窗帘前并排笔直站立着三道完全背对镜头的少女背影——左侧穿黑毛衣微卷齐肩发的{{char_1}}、中间米白高领毛衣长黑发的{{char_2}}、右侧穿浅黄毛衣扎双麻花辫的{{char_3}}，三人一动不动面朝正南绝不回头，前景是冰冷反光的空旷木地板，实拍夜视黑暗背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "A3_E06_insert_paper_fold_red_grid",
+      "node": "A3_04",
+      "beats": "A3_04 [18-24]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A3_04_02_insert_green_flame_paper.png"
+      ],
+      "title": "仪式临界特写：黑暗木地板上对折问卷两排方格正从纸背渗出暗红液体填满格子",
+      "tmdb_queries": [
+        {"query": "Hereditary", "year": 2018},
+        {"query": "Cure", "year": 1997}
+      ],
+      "color_grading": "极暗微光夜视灰黑地板上，纸面两排方格内浸润的暗红液体成为唯一浓烈刺目的危险色块。",
+      "prompt": "延续{{char_0}}的彻底漆黑冰冷木地板环境，电影极端俯拍微距特写：冰冷木地板中央摊放着一张刚被用力对折出折痕的白色 A4 文件，一只腕系红绳的年轻手指按在纸角旁（旁边放着一只廉价塑料打火机），文件中央印刷的两排空白小方格正诡异地从纸张纤维背面渗出湿润的暗红墨水状液体，一格接一格迅速填满整排方格，极度悬疑压迫，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "A3_E07_insert_mazu_glow_smoke",
+      "node": "A3_04_46",
+      "beats": "A3_04_46 [04-07]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A3_04_02_insert_green_flame_paper.png"
+      ],
+      "title": "锚定自我特写：滚滚暗绿浓烟与黑暗中，少年紧握拳头腕间的妈祖红绳泛起微暖微光",
+      "tmdb_queries": [
+        {"query": "The Grandmaster", "year": 2013},
+        {"query": "Blade Runner 2049", "year": 2017}
+      ],
+      "color_grading": "冷酷妖异的暗绿浓烟包裹黑暗画面，唯独紧握的少年手腕上那根鲜红妈祖红绳散发出一缕温暖坚定的红金微光。",
+      "prompt": "延续{{char_0}}的暗绿火焰浓烟弥漫的漆黑地板环境，电影极近微距特写：漫天翻涌的暗绿色浓烟与灰烬中，一只年轻男生的右手死死攥成拳头抵在冰冷木地板上，手腕上那根绕了三圈的褪色泉州妈祖红绳在滚滚绿烟的包围下竟隐隐泛起一缕极其克制而温暖的红金微光，仿佛黑暗中稳固魂魄的唯一灯塔，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "A3_E08_cg_chenyu_reach_rift_sutinglan",
+      "node": "A3_04_50",
+      "beats": "A3_04_50 [13-19]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A3_04_04_wide_rift_notebook.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/顾绯_0.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "第三幕最高潮催泪 CG：陈屿扑向地板幽蓝暗红裂隙拼命伸手，顾绯死拉后腰，深渊中苏听澜坠落",
+      "tmdb_queries": [
+        {"query": "Inception", "year": 2010},
+        {"query": "Children of Men", "year": 2006}
+      ],
+      "color_grading": "惨白日光灯狼藉客厅与地板裂隙中翻涌的2009幽蓝水光、暗红尘雾强烈对撞，极致撕裂绝望电影光影。",
+      "prompt": "延续{{char_0}}的灯光大亮狼藉木地板客厅与南侧开裂深渊缝隙环境，采用电影极端戏剧俯斜角动态构图（严格保持人物正常双臂解剖）：木地板被撕开一道翻涌着幽蓝水光与暗红雾气的深邃裂隙，穿深灰卫衣的少年{{char_1}}撕心裂肺大吼着半身扑在裂隙边缘拼命伸直右手往下抓；身后穿黑毛衣的{{char_2}}咬牙死死抱拉住他的后腰防止他坠落；裂隙下方翻滚的雾气深处，穿米白毛衣格子围巾的{{char_3}}正被吸力拖入深渊、惊恐绝望地朝上方伸出苍白纤细的手指，实拍裂隙电影背景与粗墨线漫画人物震撼融合，无文字。"
+    },
+    {
+      "id": "A3_E09_insert_notebook_dont_leave",
+      "node": "A3_04_50",
+      "beats": "A3_04_50 [23-25]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A3_04_04_wide_rift_notebook.png"
+      ],
+      "title": "心碎道具特写：狼藉地板上摊开的破硬壳笔记本，工整歪斜繁体字「陳嶼，我好冷。別丟下我」",
+      "tmdb_queries": [
+        {"query": "Love Letter", "year": 1995},
+        {"query": "Hereditary", "year": 2018}
+      ],
+      "color_grading": "惨白冷清的顶光与残留薄烟灰烬中，纸面黑笔字迹清晰得刺痛人心，极浅景深。",
+      "prompt": "延续{{char_0}}的狼藉木地板与薄灰烬环境，电影垂直俯拍微距特写：冰冷木地板上孤零零摊开着一本边角磨破的深色硬壳笔记本，旁落一支黑色水笔与细微灰烬，洁白微皱的纸页上用黑水笔写着一行在惊恐中略显歪斜却依然工整清晰的繁体中文：「陳嶼，我好冷。別丟下我」，纯35mm电影实拍质感。"
+    },
+    {
+      "id": "A3_E10_cg_gufei_redcoat_return",
+      "node": "A3_04_50",
+      "beats": "A3_04_50 [27-32]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A3_04_04_wide_rift_notebook.png",
+        "A:/10_Projects/tj_game/pic/顾绯_0.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png"
+      ],
+      "title": "第三幕热血收束 CG：顾绯重披正红大衣拍下车钥匙，陈屿紧抱笔记本直视正红一步不退",
+      "tmdb_queries": [
+        {"query": "Heat", "year": 1995},
+        {"query": "The Grandmaster", "year": 2013}
+      ],
+      "color_grading": "狼藉灰暗客厅中，重新燃起的正红羊绒大衣如战旗般炽烈夺目，低机位英雄集结感。",
+      "prompt": "延续{{char_0}}的灯光大亮狼藉复式阁楼客厅，采用电影低机位双人决心对峙构图：左侧红棕发御姐{{char_1}}重新把炽烈张扬的正红色羊绒大衣披回肩上、眼神燃起不要命的烈火，伸手将一串老吉普金属车钥匙利落拍向右侧；右侧穿深灰卫衣的少年{{char_2}}挺直脊背站起，左手将破旧硬壳笔记本死死按在胸口心脏处，虽然面色微白却目光坚定如铁、迎着那抹刺目正红一步不退，实拍狼藉客厅背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "A3_E11_insert_control_265",
+      "node": "A3_01_45",
+      "beats": "A3_01_45 [35-38]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A3_01_02_insert_527_red_diamond.png"
+      ],
+      "title": "问卷细节特写：调查文件顶端数字显示「265.4 ± 0.25」与「≥46分」",
+      "tmdb_queries": [
+        {"query": "Zodiac", "year": 2007},
+        {"query": "Se7en", "year": 1995}
+      ],
+      "color_grading": "惨白台灯锐利斜光照射白纸，暗红菱形符号下蠕动重组的铅字墨迹透出极端冰冷的科技恐怖感。",
+      "prompt": "延续{{char_0}}的昏暗台灯下白色调查文件质感，电影桌面斜角微距特写：白色 A4 问卷最顶端印着一枚醒目的暗红色空心菱形印记，下方原本工整的印刷体数字仿佛活过来般微微晕墨重组成清晰醒目的粗黑字体「当前控制度：265.4 ± 0.25」，底部加粗印着「≥46分」，台灯暗角拉长阴影，纯35mm电影实拍质感。"
+    },
+    {
+      "id": "A4_E01_cg_train_slap_headphones",
+      "node": "A4_00",
+      "beats": "A4_00 [36-43]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A4_00_02_cg_dream_train_split.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png"
+      ],
+      "title": "全剧灵魂觉醒名场面 CG：绿皮火车厢里，陈屿起身一把拍飞过去自己递来的降噪耳机",
+      "tmdb_queries": [
+        {"query": "Snowpiercer", "year": 2013},
+        {"query": "2046", "year": 2004}
+      ],
+      "color_grading": "震撼冷暖撕裂超现实电影调色：左窗哈尔滨暴雪冷蓝与右窗泉州夕阳金红在车厢中央剧烈交汇，爆发耀眼觉醒白光。",
+      "prompt": "延续{{char_0}}的左侧哈尔滨暴雪、右侧泉州金红夕阳的超现实老式绿皮火车硬座车厢，采用电影高燃动态对峙构图：画面右侧站起身的深灰羽绒服少年{{char_1}}眼神骤然锐利决绝、不再软弱，干脆利落挥手将半空中一副黑色头戴式降噪耳机一把拍飞出去；对面硬座上穿着九月泉州浅色工装短袖的另一个自己怔怔仰望，两人一冷一暖被夕阳与暴雪光芒包围，耳机在半空飞旋定格，实拍超现实车厢背景与粗墨线漫画人物震撼融合，无文字。"
+    },
+    {
+      "id": "A4_E02_cg_gufei_buckle_leap",
+      "node": "A4_01",
+      "beats": "A4_01 [04-13]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A4_01_01_wide_sinkhole_shaft.png",
+        "A:/10_Projects/tj_game/pic/顾绯_0.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png"
+      ],
+      "title": "出征井口名场面 CG：暴雪探照灯竖井边缘，顾绯替陈屿拉紧安全扣，少年平静微笑准备跃入深渊",
+      "tmdb_queries": [
+        {"query": "Sicario", "year": 2015},
+        {"query": "Prometheus", "year": 2012}
+      ],
+      "color_grading": "史诗灾变暴雪夜强探照灯逆光调色：漫天大雪与井底暗红微雾翻涌，顾绯正红大衣猎猎作响。",
+      "prompt": "延续{{char_0}}的凌晨四点暴雪工地三十米漆黑地陷竖井与探照灯光柱环境，采用电影双人史诗出征中景构图：巨大漆黑竖井边缘，探照灯强光刺穿漫天飞雪，穿正红色羊绒大衣、红棕长发在狂风中飞舞的{{char_1}}神情前所未有的凝重，正替身前的{{char_2}}拉紧腰间重型登山安全绳扣；穿深灰羽绒服的少年{{char_2}}一手按住胸口笔记本，迎着井底翻涌的暗红寒雾抬头露出冷静从容的微笑，实拍史诗夜雪竖井背景与粗墨线漫画人物完美融合，无文字。"
+    },
+    {
+      "id": "A4_E03_empty_sinkhole_camp",
+      "node": "A4_01",
+      "beats": "A4_01 [00-03]",
+      "layer_mode": "empty_bg_with_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "establishing",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A4_01_01_wide_sinkhole_shaft.png"
+      ],
+      "title": "纯空镜可叠立绘：凌晨四点暴雪竖井外围重型吊车、防风帐篷波形仪与警戒线营地",
+      "tmdb_queries": [
+        {"query": "The Thing", "year": 1982},
+        {"query": "Sicario", "year": 2015}
+      ],
+      "color_grading": "零下二十八度工业灾难现场冷蓝与探照灯惨白强光、警戒黄黑条带对撞，构图留白适合叠加众人立绘。",
+      "prompt": "延续{{char_0}}的凌晨四点暴雪地陷竖井工地氛围，切换为井口外围临时调度营地中景空镜：漫天暴雪中架着重型黄色工程吊车钢缆、一顶亮着微弱暖光的军绿防风帐篷（隐约可见桌上离线波形仪屏幕）、以及随风狂摆的黄黑警戒线，远方巨大竖井井口正向上翻涌淡淡暗红雾气，空无近景人物，方便叠加角色立绘战前对话，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "A4_E04_insert_headphones_dashboard",
+      "node": "A4_00",
+      "beats": "A4_00 [49-51]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A4_00_01_cg_jeep_backseat.png"
+      ],
+      "title": "告别逃避仪式特写：黑色降噪耳机稳稳留在老吉普仪表台上，敞开车门外漫天暴雪与探照灯",
+      "tmdb_queries": [
+        {"query": "Drive My Car", "year": 2021},
+        {"query": "Fargo", "year": 1996}
+      ],
+      "color_grading": "极富电影象征意义的冷蓝雪夜车厢浅景深：前景复古仪表台上的黑色降噪耳机清晰定格，背景敞开车门外探照灯刺穿暴雪。",
+      "prompt": "延续{{char_0}}的老式墨绿吉普车内部质感，电影象征性道具前景特写：老旧斑驳的越野车仪表台上，一副陪伴主角多年的黑色头戴式降噪耳机被安稳摘下静静放在那里；虚化的背景中吉普车门大敞，零下二十八度狂雪灌进车厢，远处工地探照灯的惨白强光柱刺破黑夜，极具告别过去、直面命运的电影诗意，空无人物，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "A4_E05_insert_four_eras_sleeve",
+      "node": "A4_01",
+      "beats": "A4_01 [21-29]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A4_01_02_wide_1037_plaza.png"
+      ],
+      "title": "四重时空锚定特写：左手腕套上蓝色入场手环紧挨红绳，脚边飘来泛黄「第113封逃生信」",
+      "tmdb_queries": [
+        {"query": "Blade Runner 2049", "year": 2017},
+        {"query": "Stalker", "year": 1979}
+      ],
+      "color_grading": "地下-1037米暗红雾气与惨白路灯交错的废墟色调，蓝色塑料手环与鲜红妈祖红绳并排成为强烈视觉锚点。",
+      "prompt": "延续{{char_0}}的地下负一千零三十七米潮湿水泥广场与暗红薄雾氛围，电影第一人称低头特写：穿深灰羽绒服的年轻男性双手正将一条褪色蓝色塑料入场手环套紧在手腕上，紧挨着另一侧鲜红的泉州妈祖红绳，衣袖边沾着潮湿水汽与少许硝烟灰渍；脚边潮湿水泥地上刚被冷风吹落一张泛黄卷边的钢笔手写信纸（隐约可见编号「113」），纯35mm电影实拍质感。"
+    },
+    {
+      "id": "A4_E06_cg_drag_fiberglass_dolphin",
+      "node": "A4_01",
+      "beats": "A4_01 [34-41]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A4_01_02_wide_1037_plaza.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png"
+      ],
+      "title": "执行守则第一条 CG：暗红雾气广场上，陈屿咬牙抱拖1.6米斑驳玻璃钢蓝海豚雕像至排水口",
+      "tmdb_queries": [
+        {"query": "Stalker", "year": 1979},
+        {"query": "Blade Runner 2049", "year": 2017}
+      ],
+      "color_grading": "苍凉诡谲的地下末日废墟调色：暗红雾气苍穹与忽明忽暗惨白路灯下，斑驳剥落的蓝白卡通笑脸雕像与少年孤勇背影形成荒诞震撼对比。",
+      "prompt": "延续{{char_0}}的地下-1037米暗红雾气水泥广场与西北角生锈铁栅栏排水口环境，采用电影广角侧面动作构图：空旷死寂的潮湿水泥广场上，穿深灰羽绒服的黑发少年{{char_1}}沉下重心、咬牙双臂环抱住一尊高约一米六、漆面斑驳脱落且眼眶空洞的蓝白色玻璃钢微笑海豚吉祥物雕塑，正拼尽全力将其拖拽向生锈铁栅栏排水口正上方，水泥地拖出刺眼划痕，实拍末日废墟广场背景与粗墨线漫画少年自然融合，无文字。"
+    },
+    {
+      "id": "A4_E07_insert_letter113_red_ink",
+      "node": "A4_01",
+      "beats": "A4_01 [62-67]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A4_01_03_pov_restroom_corridor.png"
+      ],
+      "title": "推理识破毒饵特写：频闪灯下《10.14 逃生守则》信纸上「狐狸」暗红晕染、「仓鼠」油墨异常发亮",
+      "tmdb_queries": [
+        {"query": "Zodiac", "year": 2007},
+        {"query": "The Shining", "year": 1980}
+      ],
+      "color_grading": "公厕过道频闪惨白日光灯高反差冷青调色，纸面唯独「狐狸」二字边缘渗出一丝妖异暗红晕染。",
+      "prompt": "延续{{char_0}}的频闪惨白日光灯公厕瓷砖过道背景，电影第一人称手持信纸微距特写：一张潮湿泛黄的《10.14 逃生守则》手写钢笔信纸举在频闪冷光下，纸上清晰列着两行动物名称——「狗、猫、狐狸、老虎、熊猫」与「猴子、牛、仓鼠、猪、青蛙、老鼠」；其中「狐狸」二字的笔画边缘正诡异地洇开一丝极细微的暗红色水渍晕染，「仓鼠」二字油墨反光异常刺眼，背景虚化为频闪瓷砖走廊，纯35mm电影实拍质感。"
+    },
+    {
+      "id": "A4_E08_empty_theater_black_mirror",
+      "node": "A4_02",
+      "beats": "A4_02 [00-03]",
+      "layer_mode": "empty_bg_with_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "establishing",
+      "title": "纯空镜可叠立绘：被活埋地底的巨型海豚剧场与黑曜石镜面般死寂水池",
+      "tmdb_queries": [
+        {"query": "Prometheus", "year": 2012},
+        {"query": "Blade Runner 2049", "year": 2017}
+      ],
+      "color_grading": "宏大死寂的末日建筑奇观调色：漆黑如抛光黑曜石镜面的椭圆形巨池，完美倒映头顶渗出暗红薄雾的残破体育馆穹顶。",
+      "prompt": "参考科幻史诗电影宏大室内广角空镜：被活埋在地底深处的巨型废弃海豚剧场，一排排破旧蓝白瓷砖观众看台隐没在浓稠黑暗里，正中央是一座极其庞大、死寂无波、漆黑如抛光黑曜石镜面般的椭圆形深渊水池，水面清晰倒映着高处缓缓渗出暗红雾气的残破穹顶，西侧阴影里隐约可见一道拱形通道入口，空无一人，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "A4_E09_empty_polar_toolroom",
+      "node": "A4_02",
+      "beats": "A4_02 [12-23]",
+      "layer_mode": "empty_bg_with_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "establishing",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A4_02_01_wide_1600m_corridor.png"
+      ],
+      "title": "纯空镜可叠立绘：极地馆八百米处挂着员工专用的狭小冰冷工具间与报废潜水服",
+      "tmdb_queries": [
+        {"query": "Alien", "year": 1979},
+        {"query": "The Thing", "year": 1982}
+      ],
+      "color_grading": "极寒零下冰蓝与冷白金属质感，墙角凝结薄霜，尽头半开一条缝的铁后门透出幽暗微光。",
+      "prompt": "延续{{char_0}}的极地馆地下冰冷黑金属工业风格，电影狭小室内中景空镜：一间不到六平米、墙面凝结白霜的海洋馆员工工具间，金属货架和角落堆满生锈水桶、破旧拖把和两套僵硬挂在墙上的报废深蓝潜水服，房间尽头一扇通往标本室的灰色金属后门悄然弹开一条细缝，头顶微弱冷白防爆灯照明，空无一人，方便叠加角色立绘，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "A4_E10_cg_mackerel_leap_polar_gate",
+      "node": "A4_02",
+      "beats": "A4_02 [05-07]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/陈屿.png"
+      ],
+      "title": "悲壮奇幻名场面 CG：黑水池边陈屿喊出7.9km/s，成群发光银色鲭鱼跃出黑水指向「极地馆」",
+      "tmdb_queries": [
+        {"query": "Life of Pi", "year": 2012},
+        {"query": "The Abyss", "year": 1989}
+      ],
+      "color_grading": "漆黑如墨的剧场深渊中，数以百计散发璀璨银蓝流光的鲭鱼跃空划出梦幻星河弧线，照亮少年孤勇侧影。",
+      "prompt": "参考奇幻科幻电影史诗广角构图：宏大漆黑的地下海豚剧场椭圆形黑曜石水池边，穿深灰羽绒服的少年{{char_0}}挺拔站立池畔，随着他喊出物理常数，成百上千条散发璀璨银蓝流光的银色鲭鱼从漆黑水面呼啸跃起，在半空中划出一道极其壮丽而悲伤的发光银色弧线，齐刷刷指向剧场西侧阴影里一道幽幽亮起惨白灯牌「极地馆」的拱形通道，实拍奇幻黑水剧场背景与粗墨线漫画少年震撼融合。"
+    },
+    {
+      "id": "A4_E11_insert_watermelon_deep_space",
+      "node": "A4_02_56",
+      "beats": "A4_02_56 [04-17], A4_02_57 [00-03]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act3_4_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A4_02_03_pov_gate37_fruits.png"
+      ],
+      "title": "终极陷阱特写：37号门铁架六块水果灯箱中「第一，西瓜」泛妖异暗红光，头顶银河深空压顶",
+      "tmdb_queries": [
+        {"query": "2001: A Space Odyssey", "year": 1968},
+        {"query": "Interstellar", "year": 2014}
+      ],
+      "color_grading": "极度震撼的宇宙深空蓝黑与生锈铁架上刺目暗红西瓜灯箱形成令人眩晕的心理诱惑压迫感。",
+      "prompt": "延续{{char_0}}的37号门深层工业后台与半透明宇宙星空穹顶环境，电影仰角特写构图：生锈铁架上并排挂着六块发着冷光的旧式水果图案灯箱（西瓜、苹果、西红柿、草莓、桃子、柠檬），最左侧第一块鲜红西瓜灯箱格外刺目、泛着令人眩晕的暗红光晕并印着加粗字样「第一，西瓜」，其余五块偏冷清；而灯箱上方原本的混凝土天花板已彻底消失，化作浩瀚旋转、冰冷壮丽的漆黑银河星云直接压在头顶，空无一人，纯35mm科幻电影实拍质感。"
+    }
+  ]
+}

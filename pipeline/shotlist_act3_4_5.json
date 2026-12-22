@@ -1,0 +1,271 @@
+{
+  "act": "Act III + Act IV + Act V + Endings (第三至五幕与四大终局)",
+  "description": "按电影导演分镜标准拆分：建立全景(establishing) + 人物主观/反打视角(pov) + 道具特写(insert) + 人物入画分镜(cg_with_char)",
+  "shots": [
+    {
+      "id": "A3_01_01_wide_quarantine_loft",
+      "node": "A3_01",
+      "shot_type": "establishing",
+      "title": "封控第五日深夜复式阁楼：窗帘紧闭仅余台灯与茶几白问卷",
+      "tmdb_queries": [{"query": "Long Day's Journey Into Night", "year": 2018}, {"query": "Burning", "year": 2018}],
+      "color_grading": "封闭心理惊悚电影调色：低照度暖灰室内与拉死窗帘外的极寒压迫感，茶几白纸反光刺目。",
+      "prompt": "参考封闭惊悚电影室内广角构图：封控深夜拉死厚重遮光窗帘的复式小阁楼客厅，仅茶几旁亮着一盏昏黄台灯，老旧茶几上摊开着四张雪白的对折问卷与黑水笔，阴影拉得很长，窗帘角落隐约渗出一丝冰冷蓝光，空无人物，压抑孤立感。"
+    },
+    {
+      "id": "A3_01_02_insert_527_red_diamond",
+      "node": "A3_01",
+      "shot_type": "insert",
+      "title": "第13-15题特写：惨白问卷顶端褪色的暗红菱形标记与变形圆",
+      "tmdb_queries": [{"query": "Se7en", "year": 1995}, {"query": "Zodiac", "year": 2007}],
+      "color_grading": "冷惨白台灯光照亮白纸纹理，暗红菱形符号与墨迹构成极度冰冷不安的微距视觉中心。",
+      "prompt": "参考悬疑电影桌面俯拍微距特写构图：昏黄台灯边缘冷光照在一张印着空白方格与黑色圆圈笔迹的白色A4调查问卷上，纸页顶端印着一枚醒目的暗红色空心菱形几何印记，旁侧放着一只黑色中性笔，纸面隐约呈现细微扭曲画歪的弧线，无可读文字，无人物。"
+    },
+    {
+      "id": "A3_01_03_cg_gufei_redcoat_nausea",
+      "node": "A3_01",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/顾绯_0.png"],
+      "title": "第14题眩晕主观视角：台灯下正红色羊绒大衣刺目扭曲的顾绯",
+      "tmdb_queries": [{"query": "In the Mood for Love", "year": 2000}, {"query": "Hereditary", "year": 2018}],
+      "color_grading": "心理撕裂主观镜头：周围昏暗发青且边缘轻微眩晕畸变，唯独人物肩上正红色大衣泛出极其浓烈刺痛的暗红光晕。",
+      "prompt": "参考惊悚电影第一人称眩晕主观镜头：昏暗封闭的客厅茶几对面，{{char_0}}（红棕微卷发、正红色羊绒大衣披在肩上，神情震惊又略带错愕停步）正望向镜头，周围房间墙壁与台灯光晕呈轻微精神眩晕般的边缘抽搐与暗青噪点，实拍惊悚室内背景与漫画厚线人物自然融合，无文字。"
+    },
+    {
+      "id": "A3_04_01_pov_dark_floor_beast",
+      "node": "A3_04",
+      "shot_type": "pov",
+      "title": "≥46分黑屋地板趴伏向左看视角：黑暗尽头蹲伏的惨白动物轮廓",
+      "tmdb_queries": [{"query": "Pulse", "year": 2001}, {"query": "Hereditary", "year": 2018}],
+      "color_grading": "夜视仪般极暗灰白颗粒单色调色：几乎全黑的木地板尽头，微弱反光勾勒出一对大而漆黑浑圆的反光眼眸与佝偻惨白剪影。",
+      "prompt": "参考恐怖电影贴地极低机位第一人称趴伏仰视构图：彻底关灯漆黑的木地板客厅内，镜头紧贴冰冷木地板向左侧黑暗角落望去，靠夜视微光勾勒出沙发与储物间门框的模糊灰白轮廓，角落阴影深处隐约蹲伏着一团佝偻瘦长、唯独一双漆黑浑圆大眼反射着微光的未知动物黑影，无血腥，极度毛骨悚然。"
+    },
+    {
+      "id": "A3_04_02_insert_green_flame_paper",
+      "node": "A3_04",
+      "shot_type": "insert",
+      "title": "地板中央近景特写：浸湿红液方格的问卷燃起幽绿火焰与浓烟",
+      "tmdb_queries": [{"query": "Hereditary", "year": 2018}, {"query": "The Conjuring", "year": 2013}],
+      "color_grading": "漆黑房间内唯一光源：地面纸张燃起的诡异暗绿与幽蓝火苗照亮粗糙木地板纹理与升腾浓烟。",
+      "prompt": "参考恐怖片地板近景微距构图：彻底漆黑的木地板正中央，一只廉价塑料打火机旁，一张对折翻转的白纸正燃起一团诡异而明亮的暗绿色火焰，升腾起细长浓烈的灰绿异香烟雾，火光照亮近处几寸冰冷木地板与一只握紧的年轻男性手腕（系着红绳），无文字。"
+    },
+    {
+      "id": "A3_04_03_cg_guijue_dark_whisper",
+      "node": "A3_04",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/诡谲_0.png"],
+      "title": "记忆空白分支 CG：浓烟黑暗中诡谲覆上陈屿手背贴耳微笑",
+      "tmdb_queries": [{"query": "The Lighthouse", "year": 2019}, {"query": "Pulse", "year": 2001}],
+      "color_grading": "深黑浓烟与冰蓝瞳孔微光极强对比，虚幻惨白雪花噪点环绕。",
+      "prompt": "参考黑暗心理惊悚电影近景构图：浓烟弥漫的漆黑木地板旁，{{char_0}}（苍白稚嫩少年，瞳孔深处泛着极冷的冰蓝微光，挂着温柔又残忍的微笑）悄无声息从黑暗阴影中探身低头，用一只苍白冰凉的小手覆盖在前景地板上一只紧握纸张的手背上，实拍黑暗浓烟与漫画厚线人物融合，无文字。"
+    },
+    {
+      "id": "A3_04_04_wide_rift_notebook",
+      "node": "A3_04",
+      "shot_type": "establishing",
+      "title": "灯光大亮后的狼藉客厅：实木地板裂隙消散与孤零零的硬壳笔记本",
+      "tmdb_queries": [{"query": "Cure", "year": 1997}, {"query": "Hereditary", "year": 2018}],
+      "color_grading": "惨白日光灯与未散尽的暗绿余烟混杂，地面灰烬与跌落的笔记本形成强烈情感落差。",
+      "prompt": "参考惊悚电影惨白灯光室内广角构图：灯光骤然大亮却一片狼藉的复式阁楼客厅，空气中漂浮着未散尽的暗绿色薄烟，南侧落地窗前原本平整的木地板上留下一道焦黑开裂的缝隙痕迹与灰烬，地板中央孤零零遗落着一本边角磨破的深色硬壳笔记本与黑色水笔，空无一人。"
+    },
+    {
+      "id": "A4_00_01_cg_jeep_backseat",
+      "node": "A4_00",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/顾绯_0.png", "A:/10_Projects/tj_game/pic/宋知夏_0.png"],
+      "title": "凌晨三点四十破吉普后座视角：前排握方向盘的顾绯与望雪的宋知夏",
+      "tmdb_queries": [{"query": "Drive My Car", "year": 2021}, {"query": "Fargo", "year": 1996}],
+      "color_grading": "深夜车厢冷蓝低照度电影调色：窗外飞速倒退的哈尔滨暴雪与惨白路灯在车玻璃投下冷光，与前作1_0_6形成命运呼应。",
+      "prompt": "参考深夜公路电影汽车后座主观视角的车内构图：凌晨三点四十颠簸疾驰的老式墨绿越野吉普车内部，前排驾驶座上{{char_0}}（正红色羊绒大衣领口竖高、双手死死紧握方向盘神情凝重）与副驾驶座上{{char_1}}（浅黄羽绒服、安静偏头望着窗外夜雪）的背影与侧颜，前挡风玻璃外是暴雪夜结冰马路与路灯飞速倒退的冷白光影，电影实拍车景与漫画厚线人物自然融合，无文字。"
+    },
+    {
+      "id": "A4_00_02_cg_dream_train_split",
+      "node": "A4_00",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/陈屿.png"],
+      "title": "意识流名场面：绿皮火车车厢（左窗哈尔滨暴雪/右窗泉州夕阳），戴耳机的陈屿",
+      "tmdb_queries": [{"query": "Snowpiercer", "year": 2013}, {"query": "2046", "year": 2004}],
+      "color_grading": "超现实冷暖分裂电影调色：左侧车窗外灰白暴雪冷蓝调，右侧车窗外金红泉州夕阳暖调，老旧荧光灯管微微闪烁。",
+      "prompt": "参考电影对称纵深车厢构图：空无一人的老式绿皮火车硬座车厢内部，左侧车窗外是铺天盖地的哈尔滨暴雪冰原，右侧车窗外却是滚烫金红色的泉州盛夏夕阳与红砖屋檐，对面硬座角落孤零零坐着{{char_0}}（戴着黑色头戴式降噪耳机低垂着头抱紧膝盖），地上掉落着一只滚落的耳机耳罩特写感，实拍超现实车厢与漫画厚线人物融合，无文字。"
+    },
+    {
+      "id": "A4_01_01_wide_sinkhole_shaft",
+      "node": "A4_01",
+      "shot_type": "establishing",
+      "title": "凌晨四点方蓝旧址30米地陷竖井与重型吊车探照灯",
+      "tmdb_queries": [{"query": "Prometheus", "year": 2012}, {"query": "Sicario", "year": 2015}],
+      "color_grading": "宏大科幻灾难夜拍调色：深黑暴雪中多道探照灯光柱直刺巨大漆黑竖井，井底翻涌暗红薄雾，压迫感拉满。",
+      "prompt": "参考科幻惊悚电影宏大夜拍广角构图：凌晨四点零下二十八度暴雪中的废弃建筑工地中央，塌陷出一个直径三十米深不见底的巨大漆黑圆形竖井，井口周围架着重型黄色工程吊车与钻机，数道惨白探照灯强光柱直刺进井底翻涌着暗红微尘的深渊，空无近景人物。"
+    },
+    {
+      "id": "A4_01_02_wide_1037_plaza",
+      "node": "A4_01",
+      "shot_type": "establishing",
+      "title": "地下-1037米中央广场：暗红雾气苍穹与1.6米玻璃钢海豚雕塑",
+      "tmdb_queries": [{"query": "Blade Runner 2049", "year": 2017}, {"query": "Stalker", "year": 1979}],
+      "color_grading": "四重时空重叠末日废墟调色：潮湿灰暗水泥广场，头顶暗红雾气苍穹与忽明忽暗路灯交错，荒凉诡异。",
+      "prompt": "参考末日科幻废墟电影广角构图：地下负一千零三十七米塌陷的破败海洋公园中央广场，潮湿水泥地中央孤零零矗立着一尊1.6米高漆面斑驳脱落的蓝白色玻璃钢海豚吉祥物雕塑，西北角有一块生锈铁栅栏排水口，头顶是被暗红雾气笼罩的虚假苍穹，空无一人。"
+    },
+    {
+      "id": "A4_01_03_pov_restroom_corridor",
+      "node": "A4_01",
+      "shot_type": "pov",
+      "title": "公厕过道：惨白频闪日光灯、动物科普墙与漆皮剥落海豚剧场门",
+      "tmdb_queries": [{"query": "The Shining", "year": 1980}, {"query": "Cure", "year": 1997}],
+      "color_grading": "病态惨白与脏青绿恐怖片频闪调色，旧瓷砖水渍反光，尽头蓝白双开门幽幽敞开。",
+      "prompt": "参考恐怖电影第一人称长廊推进构图：旧海洋馆大厅公厕狭窄瓷砖过道，头顶惨白日光灯管频闪照明，两侧湿冷墙面贴着褪色起翘的海洋动物科普海报，地上留着一摊深色水渍，过道尽头一扇漆皮剥落的蓝白双开门缓缓敞开透出深邃水汽，空无一人。"
+    },
+    {
+      "id": "A4_02_01_wide_1600m_corridor",
+      "node": "A4_02",
+      "shot_type": "establishing",
+      "title": "极地馆1.6公里全黑走廊：脚下无限延伸的幽蓝地灯带",
+      "tmdb_queries": [{"query": "Ex Machina", "year": 2014}, {"query": "Tron: Legacy", "year": 2010}],
+      "color_grading": "极简冷酷科幻对称调色：墨黑金属墙面无顶灯，唯独脚下每隔两米一盏冰蓝色LED地灯带延伸向虚无。",
+      "prompt": "参考极简科幻电影极端对称一点透视构图：极地馆地下绵延1.6公里的全黑笔直走廊，头顶完全漆黑无灯，两侧是凝结薄霜的冷硬黑金属墙面，唯独脚下地面每隔两米镶嵌着一盏幽蓝色LED地灯笔直通向看不见的尽头，右侧有一扇灰色铁门，空无一人。"
+    },
+    {
+      "id": "A4_02_02_pov_metal_cabinet",
+      "node": "A4_02",
+      "shot_type": "pov",
+      "title": "6分24秒金属展柜内部窥视门缝视角：门外寒霜与惨白冷光",
+      "tmdb_queries": [{"query": "10 Cloverfield Lane", "year": 2016}, {"query": "Alien", "year": 1979}],
+      "color_grading": "极端幽闭暗调：几乎纯黑狭小铁皮箱内部，门缝渗出白色冰霜与一道锐利惨白冷光。",
+      "prompt": "参考幽闭惊悚电影第一人称主视角构图：极其狭小憋闷的拉丝不锈钢金属展柜内部，视角贴着紧闭反锁的窄门缝向外窥探，门缝边缘结满白色冰霜，一束惨白冰冷的微光从门缝切入漆黑狭窄的柜内空间，极度压抑窒息，无人物。"
+    },
+    {
+      "id": "A4_02_03_pov_gate37_fruits",
+      "node": "A4_02",
+      "shot_type": "pov",
+      "title": "37号门后深层后台与透明深空穹顶：发亮水果灯箱（西瓜陷阱）",
+      "tmdb_queries": [{"query": "Interstellar", "year": 2014}, {"query": "2001: A Space Odyssey", "year": 1968}],
+      "color_grading": "超现实深空科幻调色：生锈后台铁架上发亮的冷光灯箱与头顶骤然透明化作璀璨漆黑银河星空的穹顶强烈交融。",
+      "prompt": "参考超现实科幻电影仰拍纵深构图：37号门后的海洋馆深层工业后台，生锈铁架上并排挂着几块发着冷光的旧式彩色水果图案灯箱画板（第一块隐约透出诡异红光），而头顶原本厚重的混凝土天花板竟变得半透明，直接浮现出浩瀚旋转的漆黑宇宙深空与无数星辰，空无一人。"
+    },
+    {
+      "id": "A5_01_01_wide_zero_g_theater",
+      "node": "A5_01",
+      "shot_type": "establishing",
+      "title": "地下-1037米失重崩塌剧场：倒流黑雨、四重时空与中央深渊水池",
+      "tmdb_queries": [{"query": "Interstellar", "year": 2014}, {"query": "Prometheus", "year": 2012}],
+      "color_grading": "史诗灾变科幻电影调色：猩红雾气穹顶裂缝倾泻暴雪，漆黑池水化作悬停倒流的黑色雨珠，幽蓝与暗红光影撕裂空间。",
+      "prompt": "参考史诗级科幻灾变电影广角构图：地下负一千零三十七米正在解体的巨型海底剧场，剥落的蓝白瓷砖阶梯看台环绕中央巨大的圆形黑水池，重力归零使池水化作无数黑色雨滴倒流升空悬停，头顶穹顶裂开被猩红雾气与哈尔滨暴雪撕裂的巨口，空无近景人物。"
+    },
+    {
+      "id": "A5_01_02_cg_guijue_end_c_mirror",
+      "node": "A5_01",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/诡谲_0.png", "A:/10_Projects/tj_game/pic/陈屿.png"],
+      "title": "终极黑白时停对峙分镜：悬停黑水珠中看台栏杆前伸手的诡谲",
+      "tmdb_queries": [{"query": "The Lighthouse", "year": 2019}, {"query": "Roma", "year": 2018}],
+      "color_grading": "极高对比度银盐黑白静止帧电影调色：漫天黑水珠像玻璃珠般定格半空，冷峻悲壮。",
+      "prompt": "参考黑白艺术电影对称构图：彻底褪色为极高对比度黑白静止帧的崩塌海豚剧场水池边缘，漫天倒流雨滴如无数发光玻璃珠死死悬停在半空，水面上{{char_0}}（苍白少年挂着悲伤温柔的微笑）安静站在看台栏杆前朝镜头伸出一只苍白的手，实拍黑白悬停雨滴与漫画厚线人物完美融合，无文字。"
+    },
+    {
+      "id": "END_A_01_cg_notebook_farewell",
+      "node": "END_A_01",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/苏听澜_0.png"],
+      "title": "END A 催泪名场面：幽蓝水雾门槛后高举湿透笔记本、手系红绳微笑的苏听澜",
+      "tmdb_queries": [{"query": "The Shape of Water", "year": 2017}, {"query": "Love Letter", "year": 1995}],
+      "color_grading": "悲壮凄美幽蓝海底光影调色：2009幽蓝水雾漫过脚踝，腕间鲜红妈祖红绳紧挨蓝色手环，如同一束微暖烛火。",
+      "prompt": "参考浪漫悲情电影近景构图，采用隔着无形空气墙注视的主观视角：幽蓝水雾弥漫至脚踝的崩塌剧场走道尽头，{{char_0}}（乌黑湿润长发、格子围巾、手腕并排系着蓝色入场手环与一根鲜红妈祖红绳）浑身湿透却露出整部作品最平静明亮的微笑，双手高高举起翻开的硬壳笔记本，头顶碎裂穹顶飘落细雪，电影实拍水雾背景与漫画厚线人物融合，无可读文字。"
+    },
+    {
+      "id": "END_A_05_cg_quanzhou_puddle",
+      "node": "END_A_05",
+      "shot_type": "insert",
+      "title": "END A 终幕 CG：泉州盛夏骑楼雨后青石板水洼倒映幽蓝水池与红绳蓝手环",
+      "tmdb_queries": [{"query": "In the Mood for Love", "year": 2000}, {"query": "A Brighter Summer Day", "year": 1991}],
+      "color_grading": "极致诗意超现实冷暖对撞：岸上温暖闽南红砖骑楼夏雨倒影中，水洼里却呈现出幽蓝海洋馆水池、银色鲭鱼与系红绳/蓝手环的苍白纤细手腕。",
+      "prompt": "参考王家卫电影诗意俯拍水洼倒影构图：泉州老城区湿润青石板地上的一滩盛夏雨水洼，水面正被雨点砸出细碎涟漪，倒影的边缘是温暖古朴的闽南红砖骑楼檐角，可水洼中央深处却超现实地倒映出幽蓝澄澈的海洋馆水池、游过的银色鲭鱼流光，以及一只手腕系着鲜红妈祖红绳与蓝色橡胶手环的苍白纤细少女之手正轻轻挥手，无文字。"
+    },
+    {
+      "id": "END_B_01_cg_gufei_rappel",
+      "node": "END_B_01",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/顾绯_0.png"],
+      "title": "END B 高燃分镜：探照灯竖井中顾绯单手滑降、红衣如战旗抛下银色金属罐",
+      "tmdb_queries": [{"query": "Mission: Impossible - Fallout", "year": 2018}, {"query": "Blade Runner 2049", "year": 2017}],
+      "color_grading": "好莱坞动作史诗电影调色：探照灯强光刺破猩红雾气与暴雪，顾绯正红色羊绒大衣猎猎翻飞如火凤凰战旗。",
+      "prompt": "参考动作大片高空仰拍动态构图：塌陷剧场上空百米竖井裂口处，数道惨白探照灯强光劈开漫天暴雪与猩红雾气，{{char_0}}（红棕卷发飞扬、正红色羊绒大衣在狂风中猎猎翻飞）单手扣着垂降钢缆悬停半空，咧嘴狂笑朝下方抛出一枚银光闪闪的圆柱金属罐，电影实拍动作大片场景与漫画厚线人物震撼融合，无文字。"
+    },
+    {
+      "id": "END_B_02_insert_moon_blocks",
+      "node": "END_B_02",
+      "shot_type": "insert",
+      "title": "END B 圣杯特写：紫光黑水中旋转落定的一平一凸红漆木质筊杯",
+      "tmdb_queries": [{"query": "Life of Pi", "year": 2012}, {"query": "Interstellar", "year": 2014}],
+      "color_grading": "高速慢动作电影特写：漫天紫黑水珠悬停背景下，鲜红漆木质月牙形筊杯一平一凸稳稳落定积水蓝瓷砖，溅起金色微光。",
+      "prompt": "参考电影高速慢镜头低机位地面特写构图：积水的海洋馆破损蓝色瓷砖地面上，一对泉州传统鲜红漆新月形木质筊杯以一平一凸的圣杯姿态稳稳落定在浅水花中，周围飞溅着被紫罗兰电光与金色光屑照亮的半空悬浮水珠，极具神圣震撼感，无文字。"
+    },
+    {
+      "id": "END_B_03_cg_lizhaonan_salute",
+      "node": "END_B_03",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/李兆楠_2009.png"],
+      "title": "END B 师兄救赎分镜：紫光水池中李兆楠手握合影牵着妹妹剪影敬军礼",
+      "tmdb_queries": [{"query": "The Abyss", "year": 1989}, {"query": "Life of Pi", "year": 2012}],
+      "color_grading": "史诗悲壮蓝紫微光调色：漫天银色鲭鱼星河托起白色光门，水中刚毅青年的军礼剪影温柔释然。",
+      "prompt": "参考史诗电影深情远景构图：沸腾紫光渐熄的深渊水池中央，齐腰深的水波里{{char_0}}（2009深蓝员工短袖衬衫、极短寸头、刚毅脸庞露出释然温柔的微笑）一手握着一张老照片与断成两半的蓝色手环，身旁水雾中隐约牵着一个穿浅蓝连衣裙小女孩的半透明温柔剪影，他朝着前景岸边敬出一个标准军礼，身后银色鲭鱼跃起铺就通往耀眼白色光门的星河之路，无文字。"
+    },
+    {
+      "id": "END_B_04_wide_harbin_dawn_plaza",
+      "node": "END_B_04",
+      "shot_type": "establishing",
+      "title": "END B/D 劫后余生：2026年6月4日清晨湛蓝晴空下的哈尔滨金光雪地广场",
+      "tmdb_queries": [{"query": "The Revenant", "year": 2015}, {"query": "Love Letter", "year": 1995}],
+      "color_grading": "雪后初霁清澈破晓电影调色：湛蓝晴朗北方天空与闪耀金色晨光的纯白积雪，干净温暖、重获新生。",
+      "prompt": "参考电影辽阔晨曦广角构图：2026年6月4日雪后初霁的哈尔滨方蓝海洋公园中央广场，湛蓝澄澈的无云天空下，温和金白色的清晨朝阳洒在厚厚纯白积雪与远处平复的广场围挡上，雪地闪烁碎金光芒，空气清新通透，空无近景人物。"
+    },
+    {
+      "id": "END_C_04_cg_chenyu_guijue_lobby",
+      "node": "END_C_04",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/陈屿.png", "A:/10_Projects/tj_game/pic/诡谲_0.png"],
+      "title": "END C 终幕 CG：永恒细雪无日大厅中穿黑呢大衣的陈屿（诡谲态）微笑等待",
+      "tmdb_queries": [{"query": "Solaris", "year": 1972}, {"query": "Blade Runner 2049", "year": 2017}],
+      "color_grading": "温柔虚幻冷银白伊甸园电影调色：永远飘着细雪没有太阳的大厅，玻璃穹顶外游过银色鲭鱼，毛骨悚然的礼貌孤寂。",
+      "prompt": "参考科幻艺术电影对称构图：永远飘落温柔细雪、见不到太阳的宽阔海洋公园入口大厅玻璃大门前，穹顶外侧幽暗深蓝水体中有银色鲭鱼缓缓游过，大厅中央站着{{char_0}}（却换上一身剪裁考究的复古纯黑长呢大衣，单手插兜，领口别着一枚发黑的金属香火袋残骸），正对着镜头微微歪头露出和{{char_1}}如出一辙的礼貌温柔却冰冷的微笑，实拍虚幻雪景大厅与漫画厚线人物融合，无文字。"
+    },
+    {
+      "id": "END_D_02_cg_songzhixia_reconcile",
+      "node": "END_D_02",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/宋知夏_0.png"],
+      "title": "END D 高光分镜：瓦砾烟尘下暗金瞳孔流泪破涕为笑的宋知夏",
+      "tmdb_queries": [{"query": "Annihilation", "year": 2018}, {"query": "Blade Runner 2049", "year": 2017}],
+      "color_grading": "温暖金红希望刺破暗红诅咒尘埃的戏剧光影：消散的暗红菱形微尘化作金色星点，极具治愈与震撼。",
+      "prompt": "参考电影近景仰拍特写构图：剧场坍塌烟尘之中，{{char_0}}（浅黄羽绒服沾满灰尘，双麻花辫散落）原本燃烧暗金色光芒的眼眸滚落清澈泪水、破涕为笑，低头看着掌心里一小包压碎的芝麻麻粩，她周身漂浮的暗红色菱形微尘正化作漫天温暖无害的金色光点消散在半空，实拍废墟微光与漫画厚线人物融合，无文字。"
+    },
+    {
+      "id": "END_D_03_cg_guijue_truth_glow",
+      "node": "END_D_03",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/诡谲_0.png"],
+      "title": "END D 真相态：悬浮水珠间闪烁碳-14与氢-3幽蓝场效应辉光的半透明诡谲",
+      "tmdb_queries": [{"query": "Interstellar", "year": 2014}, {"query": "The Abyss", "year": 1989}],
+      "color_grading": "切伦科夫幽蓝场效应辉光（Cherenkov Blue）与深海静谧真空泛音质感，神圣透明、告别孤独。",
+      "prompt": "参考科幻电影超现实特写构图：绝对宁静的剧场水池上方，无数晶莹水滴悬停在幽蓝光晕中，{{char_0}}站在水面上呈现出琉璃般的半透明虚幻轮廓，体内流淌着梦幻而纯净的碳-14与氢-3幽蓝色荧光星尘辉光，他褪去了一切恶魔伪装，露出一个真正干净解脱的少年微笑挥手告别，实拍星海辉光与漫画人物完美融合，无文字。"
+    },
+    {
+      "id": "END_D_04_cg_wangchuan_aurora",
+      "node": "END_D_04",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/宋知夏_0.png"],
+      "title": "END D 终极奇观 CG：鲭鱼极光巨浪托起泉州星海王船，宋知夏在船头挥手远航 16.7 km/s",
+      "tmdb_queries": [{"query": "Life of Pi", "year": 2012}, {"query": "Interstellar", "year": 2014}],
+      "color_grading": "全作最高规格史诗奇幻调色：深空银金双色巨型极光、璀璨鲭鱼星河巨浪与泉州福船暖红金灯笼交织，震撼催泪。",
+      "prompt": "参考史诗奇幻电影宏大广角构图：漫天银色鲭鱼化作璀璨沸腾的银金极光巨浪，在水池中央高高托起一艘百米长、雕梁画栋挂满温暖红灯笼与星光巨帆的古式闽南福船（王船），乘着极光巨浪垂直冲破上方碎裂的穹顶与哈尔滨暴雪夜空驶向浩瀚银河，远方船头隐约站着挥手大笑的{{char_0}}（浅黄羽绒服微小清晰身影），极具神圣史诗感，无文字。"
+    },
+    {
+      "id": "END_D_05_cg_chongwu_sunrain",
+      "node": "END_D_05",
+      "shot_type": "cg_with_char",
+      "char_refs": ["A:/10_Projects/tj_game/pic/陈屿.png", "A:/10_Projects/tj_game/pic/苏听澜_0.png"],
+      "title": "END D 尾声 CG：崇武海岸盛夏黄昏，绯红刺桐花与太阳雨下牵手看海的两人背影",
+      "tmdb_queries": [{"query": "Our Little Sister", "year": 2015}, {"query": "Portrait of a Lady on Fire", "year": 2019}],
+      "color_grading": "富士 Eterna 温暖清新电影胶片调色：湛蓝大海铺满夕阳碎金，绯红刺桐花与发亮的太阳雨丝，治愈感满分。",
+      "prompt": "参考日系/台湾电影治愈系海边尾声背影构图：福建泉州崇武古城海岸温暖细腻的盛夏金色沙滩上，古石城墙边开满绯红刺桐花，一望无际的湛蓝大海波光粼粼，微暖夕阳下飘着极细发亮的太阳雨，画面前景是{{char_0}}（换穿清爽浅色夏日短袖）与{{char_1}}（穿浅色连衣裙、乌黑长发系红丝带、赤脚踩着浪花，手举一只蓝色小海豚钥匙扣）手牵手望向辽阔大海与璀璨晚霞银河的背影，无文字。"
+    }
+  ]
+}

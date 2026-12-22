@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>《方蓝》小红书 3:4 细节控拆解图 · 陈屿</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --red: #C8102E;
+    --red-dark: #8B0A1F;
+    --ink: #121318;
+    --paper: #F4F1EA;
+    --paper-cool: #ECEFF2;
+    --muted: #5A5E6B;
+    --line: rgba(18, 19, 24, 0.16);
+  }
+  body {
+    background: #18191e;
+    color: #fff;
+    font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    padding: 32px 24px 64px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+  }
+  .toolbar {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    background: #23252d;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+  }
+  .toolbar h1 { font-size: 16px; font-weight: 600; letter-spacing: 0.5px; }
+  .toolbar p { font-size: 12px; color: #9ca3af; margin-top: 3px; }
+  .cards-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+  }
+
+  /* 3:4 Xiaohongshu Card: 1200x1600 logical, scaled for preview if needed */
+  .xhs-card {
+    position: relative;
+    width: 1200px;
+    height: 1600px;
+    background: var(--paper);
+    color: var(--ink);
+    overflow: hidden;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.55);
+    flex-shrink: 0;
+  }
+
+  /* Subtle manga halftone + paper grid texture */
+  .bg-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(18,19,24,0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(18,19,24,0.045) 1px, transparent 1px);
+    background-size: 48px 48px;
+    pointer-events: none;
+  }
+  .bg-halftone {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(18,19,24,0.08) 1.2px, transparent 1.2px);
+    background-size: 14px 14px;
+    mask-image: linear-gradient(160deg, rgba(0,0,0,0.6) 0%, transparent 45%, rgba(0,0,0,0.4) 100%);
+    -webkit-mask-image: linear-gradient(160deg, rgba(0,0,0,0.6) 0%, transparent 45%, rgba(0,0,0,0.4) 100%);
+    pointer-events: none;
+  }
+
+  /* Common top & bottom dossier bars */
+  .top-bar {
+    position: absolute;
+    top: 36px; left: 48px; right: 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 14px;
+    z-index: 20;
+  }
+  .top-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 2px;
+  }
+  .pill-red {
+    background: var(--red);
+    color: #fff;
+    padding: 5px 14px;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 2px;
+  }
+  .top-meta {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 18px;
+    color: var(--muted);
+    letter-spacing: 1px;
+  }
+
+  .bottom-bar {
+    position: absolute;
+    bottom: 34px; left: 48px; right: 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-top: 2px solid var(--ink);
+    padding-top: 16px;
+    z-index: 20;
+  }
+  .bottom-brand {
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 2px;
+  }
+  .bottom-sub {
+    font-size: 16px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+  .page-num {
+    font-family: "Consolas", monospace;
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--red);
+  }
+
+  /* ==================== CARD 1: DETAIL BREAKDOWN ==================== */
+  .c1-title-block {
+    position: absolute;
+    top: 112px; left: 48px;
+    z-index: 15;
+  }
+  .c1-kicker {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--red);
+    letter-spacing: 4px;
+    margin-bottom: 6px;
+  }
+  .c1-name {
+    font-size: 106px;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: 6px;
+    color: var(--ink);
+  }
+  .c1-en {
+    font-family: "Impact", "Arial Black", sans-serif;
+    font-size: 30px;
+    letter-spacing: 6px;
+    color: rgba(18,19,24,0.3);
+    margin-top: 8px;
+  }
+  .c1-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+    max-width: 470px;
+  }
+  .tag-chip {
+    border: 2px solid var(--ink);
+    background: #fff;
+    padding: 6px 14px;
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+  .tag-chip.accent {
+    background: var(--red);
+    color: #fff;
+    border-color: var(--ink);
+  }
+
+  /* Big red vertical accent stripe behind sprite */
+  .c1-red-band {
+    position: absolute;
+    top: 110px;
+    right: 360px;
+    width: 130px;
+    height: 1350px;
+    background: var(--red);
+    opacity: 0.92;
+    z-index: 2;
+  }
+  .c1-red-band-text {
+    writing-mode: vertical-rl;
+    color: rgba(255,255,255,0.22);
+    font-family: "Impact", sans-serif;
+    font-size: 92px;
+    letter-spacing: 14px;
+    padding-top: 24px;
+    margin-left: 10px;
+  }
+
+  /* Main character sprite (multiply removes pure white bg seamlessly!) */
+  .c1-main-sprite {
+    position: absolute;
+    top: 195px;
+    left: 240px;
+    width: 780px;
+    height: auto;
+    mix-blend-mode: multiply;
+    z-index: 8;
+    filter: contrast(1.04);
+  }
+
+  /* Callout boxes */
+  .callout {
+    position: absolute;
+    z-index: 18;
+    background: rgba(255,255,255,0.96);
+    border: 2.5px solid var(--ink);
+    box-shadow: 6px 6px 0 var(--ink);
+    padding: 16px 18px;
+  }
+  .callout-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .callout-num {
+    background: var(--red);
+    color: #fff;
+    font-family: "Consolas", monospace;
+    font-size: 16px;
+    font-weight: 900;
+    padding: 2px 8px;
+  }
+  .callout-title {
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--ink);
+  }
+  .callout-desc {
+    font-size: 17px;
+    line-height: 1.5;
+    color: #2b2e38;
+  }
+  .callout-quote {
+    margin-top: 8px;
+    padding-left: 10px;
+    border-left: 3px solid var(--red);
+    font-size: 16px;
+    color: var(--red-dark);
+    font-weight: 600;
+  }
+
+  /* Zoomed circular/framed crops */
+  .zoom-box {
+    width: 100%;
+    height: 165px;
+    border: 2px solid var(--ink);
+    overflow: hidden;
+    position: relative;
+    background: #fff;
+    margin-bottom: 10px;
+  }
+  .zoom-box img {
+    position: absolute;
+    mix-blend-mode: multiply;
+  }
+
+  .callout-1 { top: 140px; right: 44px; width: 340px; } /* 降噪耳机 */
+  .callout-2 { top: 530px; left: 48px; width: 330px; }  /* 手部特写·镊子贴水贴 */
+  .callout-3 { top: 1015px; left: 48px; width: 345px; } /* 妈祖红绳 */
+  .callout-4 { top: 960px; right: 44px; width: 335px; } /* 档案卡 */
+
+  /* Red leader lines SVG */
+  .leader-svg {
+    position: absolute;
+    inset: 0;
+    width: 1200px;
+    height: 1600px;
+    pointer-events: none;
+    z-index: 16;
+  }
+
+  /* ==================== CARD 2: OUTFIT & CLIMATE CONTRAST ==================== */
+  .c2-header {
+    position: absolute;
+    top: 112px; left: 48px; right: 48px;
+    z-index: 15;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .c2-title {
+    font-size: 62px;
+    font-weight: 900;
+    line-height: 1.1;
+  }
+  .c2-title span { color: var(--red); }
+  .c2-sub {
+    font-size: 20px;
+    color: var(--muted);
+    text-align: right;
+    line-height: 1.5;
+  }
+
+  .split-stage {
+    position: absolute;
+    top: 265px; left: 48px; right: 48px; height: 930px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    z-index: 10;
+  }
+  .outfit-panel {
+    position: relative;
+    border: 3px solid var(--ink);
+    overflow: hidden;
+    box-shadow: 8px 8px 0 var(--ink);
+  }
+  .panel-warm {
+    background: linear-gradient(180deg, #FBF3E8 0%, #F2E2D4 100%);
+  }
+  .panel-cold {
+    background: linear-gradient(180deg, #E8EEF5 0%, #D4DEE9 100%);
+  }
+  .climate-badge {
+    position: absolute;
+    top: 20px; left: 20px;
+    z-index: 10;
+    background: var(--ink);
+    color: #fff;
+    padding: 8px 16px;
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 1px;
+  }
+  .panel-warm .climate-badge { background: var(--red); }
+  .climate-temp {
+    position: absolute;
+    top: 18px; right: 20px;
+    z-index: 10;
+    font-family: "Impact", sans-serif;
+    font-size: 46px;
+    color: var(--ink);
+    opacity: 0.85;
+  }
+  .panel-warm .climate-temp { color: var(--red); }
+  .outfit-sprite {
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 108%;
+    mix-blend-mode: multiply;
+  }
+  .outfit-caption {
+    position: absolute;
+    bottom: 18px; left: 18px; right: 18px;
+    background: rgba(255,255,255,0.94);
+    border: 2px solid var(--ink);
+    padding: 14px 16px;
+    z-index: 12;
+  }
+  .outfit-caption h3 { font-size: 22px; font-weight: 900; margin-bottom: 6px; }
+  .outfit-caption p { font-size: 16px; line-height: 1.45; color: #2b2e38; }
+
+  .c2-bottom-strip {
+    position: absolute;
+    top: 1228px; left: 48px; right: 48px; height: 225px;
+    background: #fff;
+    border: 3px solid var(--ink);
+    box-shadow: 6px 6px 0 var(--ink);
+    display: grid;
+    grid-template-columns: 220px 1fr 220px;
+    align-items: center;
+    padding: 16px 24px;
+    gap: 20px;
+    z-index: 12;
+  }
+  .mini-head-box {
+    height: 185px;
+    border: 2px solid var(--ink);
+    overflow: hidden;
+    position: relative;
+    background: var(--paper-cool);
+  }
+  .mini-head-box img {
+    position: absolute;
+    width: 240%;
+    top: -10px;
+    left: -55%;
+    mix-blend-mode: multiply;
+  }
+  .mini-head-label {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    background: var(--ink);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    padding: 4px 0;
+  }
+  .strip-center {
+    text-align: center;
+  }
+  .strip-center .kicker {
+    display: inline-block;
+    background: var(--red);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 800;
+    padding: 3px 12px;
+    margin-bottom: 10px;
+  }
+  .strip-center h4 { font-size: 26px; font-weight: 900; margin-bottom: 8px; }
+  .strip-center p { font-size: 17px; color: #374151; line-height: 1.5; }
+
+  /* ==================== CARD 3: EXPRESSION ITERATION ==================== */
+  .c3-grid {
+    position: absolute;
+    top: 265px; left: 48px; right: 48px; height: 950px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 22px;
+    z-index: 10;
+  }
+  .expr-card {
+    position: relative;
+    background: #fff;
+    border: 3px solid var(--ink);
+    box-shadow: 7px 7px 0 var(--ink);
+    overflow: hidden;
+  }
+  .expr-card.featured {
+    grid-row: span 2;
+    background: linear-gradient(180deg, #EFF3F8 0%, #DDE5EE 100%);
+  }
+  .expr-card.warm-bg {
+    background: linear-gradient(180deg, #FDF2F2 0%, #F7E0E0 100%);
+  }
+  .expr-badge {
+    position: absolute;
+    top: 16px; left: 16px;
+    z-index: 10;
+    background: var(--red);
+    color: #fff;
+    padding: 5px 14px;
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 1px;
+  }
+  .expr-badge.old {
+    background: var(--ink);
+  }
+  .expr-img {
+    position: absolute;
+    mix-blend-mode: multiply;
+  }
+  .expr-note {
+    position: absolute;
+    bottom: 14px; left: 14px; right: 14px;
+    background: rgba(255,255,255,0.95);
+    border: 2px solid var(--ink);
+    padding: 12px 16px;
+    z-index: 12;
+  }
+  .expr-note h3 { font-size: 21px; font-weight: 900; margin-bottom: 4px; }
+  .expr-note p { font-size: 16px; color: #2b2e38; line-height: 1.45; }
+
+  .c3-cta-box {
+    position: absolute;
+    top: 1246px; left: 48px; right: 48px; height: 205px;
+    background: var(--ink);
+    color: #fff;
+    padding: 24px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 8px 8px 0 var(--red);
+    z-index: 15;
+  }
+  .cta-left h3 { font-size: 32px; font-weight: 900; margin-bottom: 10px; }
+  .cta-left h3 span { color: #ff4d6d; }
+  .cta-left p { font-size: 19px; color: #d1d5db; line-height: 1.5; }
+  .cta-pills {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+  .cta-pill {
+    border: 2px solid #fff;
+    padding: 8px 18px;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+  }
+  .cta-pill.hot {
+    background: var(--red);
+    border-color: var(--red);
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>
+      <h1>《方蓝：刺桐雨与冰城初雪》小红书 3:4 细节控拆解组图 · 陈屿</h1>
+      <p>分辨率 1200×1600（小红书标准 3:4 竖图），已直接引用项目无损立绘与新生成表情差分</p>
+    </div>
+  </div>
+
+  <div class="cards-wrap">
+    <!-- ==================== P1: 细节控拆解主图 ==================== -->
+    <div class="xhs-card" id="card-1">
+      <div class="bg-grid"></div>
+      <div class="bg-halftone"></div>
+
+      <div class="top-bar">
+        <div class="top-tag">
+          <span class="pill-red">立绘细节拆解</span>
+          <span>CHARACTER DETAIL DOSSIER // NO.01</span>
+        </div>
+        <div class="top-meta">CITONG &amp; SNOW · 2025 WINTER</div>
+      </div>
+
+      <div class="c1-red-band">
+        <div class="c1-red-band-text">CHEN YU // 10.14</div>
+      </div>
+
+      <div class="c1-title-block">
+        <div class="c1-kicker">中式民俗 × 冰城怪谈 · 主角档案</div>
+        <div class="c1-name">陈屿</div>
+        <div class="c1-en">CHEN YU · AGE 19</div>
+        <div class="c1-tags">
+          <span class="tag-chip accent">冷白皮厌世男大</span>
+          <span class="tag-chip">社交电量10min</span>
+          <span class="tag-chip">泉州→哈尔滨</span>
+          <span class="tag-chip">八字轻 · 10.14</span>
+        </div>
+      </div>
+
+      <img class="c1-main-sprite" src="../media/mxbf6qnj-rkitx-陈屿_1.png" alt="陈屿主立绘" />
+
+      <!-- SVG Red Callout Leader Lines -->
+      <svg class="leader-svg" viewBox="0 0 1200 1600">
+        <!-- 1. 耳机引线 -->
+        <polyline points="815,310 680,310 640,515" fill="none" stroke="#C8102E" stroke-width="3.5" />
+        <circle cx="640" cy="515" r="8" fill="#C8102E" stroke="#121318" stroke-width="2.5" />
+        <!-- 2. 红绳引线 -->
+        <polyline points="393,1115 435,1115 415,1055" fill="none" stroke="#C8102E" stroke-width="3.5" />
+        <circle cx="415" cy="1055" r="8" fill="#C8102E" stroke="#121318" stroke-width="2.5" />
+        <!-- 3. 衬衫口袋/档案引线 -->
+        <polyline points="820,1035 740,1035 675,785" fill="none" stroke="#C8102E" stroke-width="3.5" />
+        <circle cx="675" cy="785" r="8" fill="#C8102E" stroke="#121318" stroke-width="2.5" />
+      </svg>
+
+      <!-- Callout 1: 降噪耳机 -->
+      <div class="callout callout-1">
+        <div class="callout-head">
+          <span class="callout-num">01</span>
+          <span class="callout-title">降噪耳机 · 社恐结界</span>
+        </div>
+        <div class="zoom-box">
+          <img src="../media/mxbf6qnj-rkitx-陈屿_1.png" style="width:760px; left:-225px; top:-225px;" alt="耳机特写" />
+        </div>
+        <div class="callout-desc">
+          耳罩侧边带暗红菱纹，永远循环日系后摇。和人说话前会习惯性把一只耳罩扒拉到耳后。
+        </div>
+      </div>
+
+      <!-- Callout 2: 手控福利 · 镊子贴水贴 -->
+      <div class="callout callout-2">
+        <div class="callout-head">
+          <span class="callout-num">02</span>
+          <span class="callout-title">手控特写 · 镊子贴水贴</span>
+        </div>
+        <div class="zoom-box" style="height:210px;">
+          <img src="../media/mxaa2wo4-pgqzn-li1_1.png" style="width:118%; left:-8%; top:-18%;" alt="手部特写" />
+        </div>
+        <div class="callout-desc">
+          泉州午后在古榕树下给拼装模型贴水贴。冷白骨感手指 + 金属镊子 + 腕间红绳。
+        </div>
+        <div class="callout-quote">“如果人生也能按说明书卡进凹槽就好了。”</div>
+      </div>
+
+      <!-- Callout 3: 妈祖红绳 -->
+      <div class="callout callout-3">
+        <div class="callout-head">
+          <span class="callout-num">03</span>
+          <span class="callout-title">右手腕 · 妈祖红绳</span>
+        </div>
+        <div class="zoom-box" style="height:155px;">
+          <img src="../media/mxbf6qnj-rkitx-陈屿_1.png" style="width:820px; left:-32px; top:-835px;" alt="红绳特写" />
+        </div>
+        <div class="callout-desc">
+          离家前姑婆亲手绕了三圈死死系紧的褪色红绳，也是他在零下 26°C 冰城里的「闽南锚点」。
+        </div>
+      </div>
+
+      <!-- Callout 4: 人物暗线批注 -->
+      <div class="callout callout-4">
+        <div class="callout-head">
+          <span class="callout-num">04</span>
+          <span class="callout-title">衬衫暗袋 &amp; 隐藏设定</span>
+        </div>
+        <div class="callout-desc">
+          • 胸口暗袋塞着开元寺香火袋<br/>
+          • 背包侧袋装着海神庙「三立之筊」<br/>
+          • 行李箱塞满蒜蓉枝和限定手办<br/>
+          • 高考数学看错一个负号，从泉州直接流放北纬 45° 冰城
+        </div>
+        <div class="callout-quote">“东北那头海都冻成冰坨子了，别冲撞了什么东西。”</div>
+      </div>
+
+      <div class="bottom-bar">
+        <div>
+          <div class="bottom-brand">方蓝：刺桐雨与冰城初雪</div>
+          <div class="bottom-sub">独立开发日志 · 实拍实景分镜 × 高对比漫画立绘 · 持续迭代中</div>
+        </div>
+        <div class="page-num">01 / 03</div>
+      </div>
+    </div>
+
+    <!-- ==================== P2: 穿搭 & 温差对比图 ==================== -->
+    <div class="xhs-card" id="card-2">
+      <div class="bg-grid"></div>
+      <div class="bg-halftone"></div>
+
+      <div class="top-bar">
+        <div class="top-tag">
+          <span class="pill-red">温差穿搭切换</span>
+          <span>OUTFIT &amp; CLIMATE CONTRAST // 28°C → -26°C</span>
+        </div>
+        <div class="top-meta">48 HOURS NORTHBOUND</div>
+      </div>
+
+      <div class="c2-header">
+        <div class="c2-title">48小时温差<span>54°C</span><br/>两套立绘细节对比</div>
+        <div class="c2-sub">
+          从泉州旧馆驿巷的糖浆味午后<br/>
+          到哈尔滨暴雪夜的工业级绝望
+        </div>
+      </div>
+
+      <div class="split-stage">
+        <div class="outfit-panel panel-warm">
+          <div class="climate-badge">泉州西街 · 九月日常</div>
+          <div class="climate-temp">28°C</div>
+          <img class="outfit-sprite" src="../media/mxbf6qnj-rkitx-陈屿_1.png" alt="泉州红衬衫" />
+          <div class="outfit-caption">
+            <h3>正红工装衬衫 · 闽南主场</h3>
+            <p>高饱和正红撞冷白皮，单手插兜的松弛感。口袋里鼓囊囊塞着姑婆硬塞的开元寺香火袋。</p>
+          </div>
+        </div>
+
+        <div class="outfit-panel panel-cold">
+          <div class="climate-badge">哈尔滨站 · 暴雪初夜</div>
+          <div class="climate-temp">-26°C</div>
+          <img class="outfit-sprite" src="../media/mxbffepm-8259k-陈屿.png" alt="哈尔滨羽绒服" />
+          <div class="outfit-caption">
+            <h3>买大一号深灰羽绒服 · 冰城流放</h3>
+            <p>“为了省钱从网上买大了一号，整个人活像一只刚被流放到南极的灰色企鹅。” 唯独手腕红绳一点红。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="c2-bottom-strip">
+        <div class="mini-head-box">
+          <img src="../media/mxaa2ipr-elmho-陈屿_2.png" alt="戴耳机" />
+          <div class="mini-head-label">戴耳机 · 屏蔽世界</div>
+        </div>
+        <div class="strip-center">
+          <div class="kicker">强迫症细节</div>
+          <h4>耳机状态也做了独立差分</h4>
+          <p>独处贴水贴时全戴降噪隔离外界，姑婆推门进天井时才会把耳机摘下来挂在脖子上。</p>
+        </div>
+        <div class="mini-head-box">
+          <img src="../media/mxbf6qnj-rkitx-陈屿_1.png" style="top:-85px; left:-58%;" alt="挂耳机" />
+          <div class="mini-head-label">挂脖上 · 被迫社交</div>
+        </div>
+      </div>
+
+      <div class="bottom-bar">
+        <div>
+          <div class="bottom-brand">方蓝：刺桐雨与冰城初雪</div>
+          <div class="bottom-sub">右滑看本次「听劝迭代」新增的情绪表情差分与细节对比 →</div>
+        </div>
+        <div class="page-num">02 / 03</div>
+      </div>
+    </div>
+
+    <!-- ==================== P3: 听劝迭代 · 新表情差分 ==================== -->
+    <div class="xhs-card" id="card-3">
+      <div class="bg-grid"></div>
+      <div class="bg-halftone"></div>
+
+      <div class="top-bar">
+        <div class="top-tag">
+          <span class="pill-red">听劝迭代中</span>
+          <span>NEW EXPRESSION VARIANTS // VER 0.2</span>
+        </div>
+        <div class="top-meta">DEVLOG UPDATE</div>
+      </div>
+
+      <div class="c2-header">
+        <div class="c2-title">给冷脸男主加了<span>微情绪差分</span></div>
+        <div class="c2-sub">
+          保留冷白皮粗黑漫线画风<br/>
+          补齐脆弱感 &amp; 社恐微怔小表情
+        </div>
+      </div>
+
+      <div class="c3-grid">
+        <!-- Featured Left: 单手拨耳机微红脸颊 -->
+        <div class="expr-card featured warm-bg">
+          <div class="expr-badge">NEW · 单手拨耳机 · 微红脸颊</div>
+          <img class="expr-img" src="./chenyu_earphone_glance.png" style="width:118%; left:-9%; top:34px;" alt="单手拨耳机差分" />
+          <div class="expr-note">
+            <h3>社恐破防名场面 · 抬手露红绳</h3>
+            <p>对应序章「被姑婆拆穿箱子里塞满限定手办」：把一只耳罩扒拉到耳后侧目微怔，冷白皮泛起淡淡红晕。</p>
+          </div>
+        </div>
+
+        <!-- Top Right: 局部面部与红绳放大 -->
+        <div class="expr-card">
+          <div class="expr-badge">DETAIL · 表情微调放大</div>
+          <img class="expr-img" src="./chenyu_earphone_glance.png" style="width:185%; left:-30%; top:-38px;" alt="表情细节放大" />
+          <div class="expr-note">
+            <h3>保留粗黑漫线 · 补足情绪张力</h3>
+            <p>不改原画风，只微调眉眼、淡淡腮红斜线和唇角弧度，冷脸男大的反差感立刻出来。</p>
+          </div>
+        </div>
+
+        <!-- Bottom Right: 原版厌世脸对比 -->
+        <div class="expr-card">
+          <div class="expr-badge old">BASE · 原版默认立绘</div>
+          <img class="expr-img" src="../media/mxbf6qnj-rkitx-陈屿_1.png" style="width:185%; left:-38%; top:-8px;" alt="原版立绘" />
+          <div class="expr-note">
+            <h3>初始版 · 零社交电量厌世脸</h3>
+            <p>对比一下：加上抬手动作和微红血色差分后，代入感是不是强很多？</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="c3-cta-box">
+        <div class="cta-left">
+          <h3>下一版迭代<span>听大家的</span>！</h3>
+          <p>立绘和实机分镜都在持续打磨，你们想看下一张优先画哪一个？<br/>评论区票数最高的我直接画进游戏实机里！</p>
+        </div>
+        <div class="cta-pills">
+          <div class="cta-pill hot">A. -26°C暴雪冻红眼尾</div>
+          <div class="cta-pill">B. 泉州雨夜撑伞战损</div>
+          <div class="cta-pill">C. 顾绯红衣细节拆解</div>
+        </div>
+      </div>
+
+      <div class="bottom-bar">
+        <div>
+          <div class="bottom-brand">方蓝：刺桐雨与冰城初雪</div>
+          <div class="bottom-sub">欢迎在评论区提建议 · 每一条都在看 · 持续更新实机试玩</div>
+        </div>
+        <div class="page-num">03 / 03</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,420 @@
+{
+  "act": "Prologue Expansion (序幕 P_01 + P_01_1 + P_02 高燃番剧级台词切镜扩展)",
+  "description": "每 2-3 句台词切 1 镜，全部以 TMDB 电影级构图剧照为首号垫图 + 现有序幕底图/人物立绘锚定 + 专业 DI 调色",
+  "shots": [
+    {
+      "id": "P01_E01_cg_gupo_courtyard",
+      "node": "P_01",
+      "beats": "P_01 [05-08]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/4_0.png",
+        "A:/10_Projects/tj_game/pic/姑婆_0.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png"
+      ],
+      "title": "旧馆驿巷天井：姑婆拎面线糊红塑料袋倚门数落、陈屿护住手办盒",
+      "tmdb_queries": [
+        {"query": "Our Little Sister", "year": 2015},
+        {"query": "Still Walking", "year": 2008}
+      ],
+      "color_grading": "九月闽南午后糖浆暖阳电影调色：饱和红砖暖橙与古榕树荫翡翠冷绿形成呼吸感，柔和高光晕影（halation），实拍电影感环境与漫画厚线人物自然融合。",
+      "prompt": "保持{{char_0}}的泉州旧馆驿巷红砖燕尾脊天井与古榕树荫环境一致性，采用电影院落门框前景景深构图：画面左侧红砖拱门处站着慈祥精干的闽南老妇{{char_1}}，手里拎着一个冒热气的半透明红塑料袋（装着面线糊与炸醋肉），正叉腰笑骂；右侧树荫小木桌前，戴着半边降噪耳机的黑发少年{{char_2}}微微缩着脖子，双手护紧桌上的模型纸盒，地上敞开塞满蒜蓉枝和零食的行李箱，35mm电影实拍背景与粗墨线半调网点漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "P01_E02_insert_mazu_red_string",
+      "node": "P_01",
+      "beats": "P_01 [09-11]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/4_0.png"
+      ],
+      "title": "动作特写：姑婆在陈屿手腕绕三圈系紧褪色妈祖红绳与开元寺香火袋",
+      "tmdb_queries": [
+        {"query": "Eat Drink Man Woman", "year": 1994},
+        {"query": "Yi Yi", "year": 2000}
+      ],
+      "color_grading": "35mm 微距电影胶片暖光调色：古榕树叶斑驳金色光斑落在粗糙老人手指与少年清瘦手腕上，极浅景深奶油虚化，朱砂红绳与鹅黄香火袋色彩温润浓郁。",
+      "prompt": "沿用{{char_0}}的闽南午后斑驳树影暖阳氛围，电影微距手部特写：一双布满岁月纹路的闽南老人双手正利落地抓着年轻男生清瘦的右手腕，将一根编织极细、微微褪色的暗红妈祖红绳绕了三圈死死系紧打结；画面下方工装衬衫口袋边塞着一个鼓囊囊的传统红黄刺绣香火护身符袋，背景虚化成红砖与绿叶金色散景，纯电影实拍质感，无人物脸部，无文字。"
+    },
+    {
+      "id": "P01_E03_pov_gupo_whisper",
+      "node": "P_01",
+      "beats": "P_01 [12-13]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/4_0.png",
+        "A:/10_Projects/tj_game/pic/姑婆_1.png"
+      ],
+      "title": "反打近景：姑婆压低声音眼角瞄向旧巷口叮嘱去海口小庙拜妈祖",
+      "tmdb_queries": [
+        {"query": "A Brighter Summer Day", "year": 1991},
+        {"query": "In the Mood for Love", "year": 2000}
+      ],
+      "color_grading": "闽南午后明暗大反差悬疑铺垫调色：前景树荫下偏冷青灰，背后旧巷口阳光刺眼过曝呈琥珀金，胶片颗粒细腻。",
+      "prompt": "延续{{char_0}}的红砖天井与巷口环境，采用电影对话反打中近景：树荫暗影里，闽南老妇{{char_1}}微微探身压低声音，神情骤然收起玩笑变得郑重而忌惮，眼角警觉地斜瞄向身后阳光耀眼的幽长红砖旧巷口，古榕气根在风里轻轻垂晃，电影感实拍背景与漫画厚线人物自然融合，无文字。"
+    },
+    {
+      "id": "P01_E04_insert_jiaobei_hands",
+      "node": "P_01",
+      "beats": "P_01 [20-22]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/6_0.png"
+      ],
+      "title": "仪式特写：长明灯暖火下少年双手合十捧起红漆弯月木筊杯",
+      "tmdb_queries": [
+        {"query": "The Assassin", "year": 2015},
+        {"query": "In the Mood for Love", "year": 2000}
+      ],
+      "color_grading": "东亚古庙低照度烛火电影调色：长明灯暖琥珀橘光勾勒指节与红漆木纹光泽，暗部沉入深褐与沉香青灰，香烟如丝缕飘浮。",
+      "prompt": "严格延续{{char_0}}的泉州海口妈祖庙大殿红漆神龛与长明灯氛围，电影手部中近景特写：幽暗古庙大殿中，一双年轻男生的手虔诚合十，掌心捧着两块弯月形、边缘略有包浆磨损的朱红漆木质闽南筊杯（圣杯），右手腕露出一截褪色红绳；背景虚化为神龛暖黄长明灯火与缭绕青烟，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "P01_E05_insert_standing_jiaobei_1",
+      "node": "P_01",
+      "beats": "P_01 [23-26]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/6_0.png"
+      ],
+      "title": "超自然悬疑特写：第一次立筊——红木月牙违背重力斜立青石砖缝，青烟笔直卡帧",
+      "tmdb_queries": [
+        {"query": "Incantation", "year": 2022},
+        {"query": "The Wailing", "year": 2016}
+      ],
+      "color_grading": "中式民俗志怪惊悚电影调色：地面青石砖冷青灰与朱红漆木筊杯形成极强视觉刺点，暖黄长明灯从上方投下诡异长影，高对比暗角。",
+      "prompt": "延续{{char_0}}的古庙大殿青石地面与红灯氛围，贴地低机位微距构图：冰凉古老的青石地砖缝隙上，一块红漆木月牙筊杯平扣着，而另一块红漆木月牙却以完全违背重力的刁钻角度直挺挺斜立在石缝边缘纹丝不动；远景失焦处铜香炉升起的一缕青烟笔直如拉紧的弦，空气仿佛静止卡帧，纯电影实拍镜头，无人物，无文字。"
+    },
+    {
+      "id": "P01_E06_insert_standing_jiaobei_3",
+      "node": "P_01",
+      "beats": "P_01 [29-31]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/6_0.png"
+      ],
+      "title": "低机位压迫特写：第三次立筊——球鞋尖前三寸直挺竖立的暗红木块",
+      "tmdb_queries": [
+        {"query": "The Wailing", "year": 2016},
+        {"query": "Cure", "year": 1997}
+      ],
+      "color_grading": "极度压抑的暗红与幽冷青黑电影调色：长明灯反光在直立红漆木表面泛出暗沉冷光，地面投影拉长如针。",
+      "prompt": "延续{{char_0}}的幽暗古庙大殿青石地面，极低机位前景纵深构图：画面近景是一双普通年轻人的旧帆布运动鞋鞋尖，就在鞋尖前三寸的青石砖上，那块朱红漆木质弯月筊杯第三次直挺挺垂直竖立着，红漆在长明灯幽暗火光下泛着说不出的暗沉光泽，旁边另一块平扣在地，四周沉寂压迫，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "P01_E07_pov_keeper_stare",
+      "node": "P_01",
+      "beats": "P_01 [32-34]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/6_0.png",
+        "A:/10_Projects/tj_game/pic/庙公_1.png"
+      ],
+      "title": "压迫反打：添油声骤停，老庙公干瘦手指骤紧供桌、浑浊双目死盯地面",
+      "tmdb_queries": [
+        {"query": "The Wailing", "year": 2016},
+        {"query": "A Touch of Zen", "year": 1971}
+      ],
+      "color_grading": "高反差明暗伦勃朗式古庙侧逆光：老庙公半张脸浸在暗红神龛阴影里，另一侧被长明灯昏黄火光照亮，氛围肃杀。",
+      "prompt": "保持{{char_0}}的红漆神龛、铜鼎与长明灯背景，采用仰拍压迫感反打构图：背微驼、面容沧桑的闽南老庙公{{char_1}}不知何时无声站在供桌旁，干瘦青筋暴起的手指骤然抓紧深色木供桌边缘，浑浊而锐利的眼睛死死低头盯住地面立筊的方向，背景红漆神龛与香烟弥漫，电影感实拍背景与漫画厚线人物自然融合，无文字。"
+    },
+    {
+      "id": "P01_E08_insert_wangchuan_scroll",
+      "node": "P_01",
+      "beats": "P_01 [36-37]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/6_0.png"
+      ],
+      "title": "伏笔特写：古木桌角落泛黄线装古代帆船手绘图谱与朱砂题字",
+      "tmdb_queries": [
+        {"query": "Master and Commander: The Far Side of the World", "year": 2003},
+        {"query": "The Name of the Rose", "year": 1986}
+      ],
+      "color_grading": "古籍宣纸暖黄赭石与浓烈朱砂红、焦墨黑形成古典沉郁色彩，摇曳暖灯斜照纸面纤维。",
+      "prompt": "延续{{char_0}}的古木桌角落暖光氛围，电影俯拍斜角微距特写：昏暗烛光下，几卷边缘磨损泛黄的闽南古线装航海手绘图谱叠放在老旧木桌边，最上面摊开的一页用精细工笔墨线与朱砂绘着一艘华丽庄严的古代三桅大木帆船，船身饰有彩绘与旌旗，旁边空白处用朱砂毛笔工整题写着「送王」二字，纯35mm电影实拍质感。"
+    },
+    {
+      "id": "P01_E09_insert_handing_book",
+      "node": "P_01_1",
+      "beats": "P_01_1 [01-03]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/6_0.png"
+      ],
+      "title": "交接特写：老庙公将巴掌大朱砂古抄本连同几粒香灰拍进陈屿掌心",
+      "tmdb_queries": [
+        {"query": "The Grandmaster", "year": 2013},
+        {"query": "In the Mood for Love", "year": 2000}
+      ],
+      "color_grading": "深沉暖红与暗褐胶片色调，烛火逆光勾勒飘散的细微香灰尘埃，仪式感极强。",
+      "prompt": "延续{{char_0}}的古庙大殿暗红暖光环境，电影双手交接特写：一双干瘦沧桑的老人大手郑重地将一本巴掌大、泛黄线装带朱砂批注的旧抄本连同几粒灰白香灰，稳稳拍进年轻男生的掌心，少年右手腕上系着那根褪色妈祖红绳，细微香灰在长明灯暖光中缓缓飘落，纯35mm电影实拍质感，无现代杂物，无额外文字。"
+    },
+    {
+      "id": "P01_E10_cg_keeper_ear_whisper",
+      "node": "P_01_1",
+      "beats": "P_01_1 [05-06]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/6_0.png",
+        "A:/10_Projects/tj_game/pic/庙公_2.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png"
+      ],
+      "title": "极近压迫双人镜：老庙公搭肩贴耳低语「北方没有海，只有冰」",
+      "tmdb_queries": [
+        {"query": "The Godfather", "year": 1972},
+        {"query": "In the Mood for Love", "year": 2000}
+      ],
+      "color_grading": "窒息感暗红烛火特写光影：浓重阴影包裹人物轮廓，暖金灯火只照亮耳廓与眼角，宿命感拉满。",
+      "prompt": "保持{{char_0}}的红漆神龛与长明灯深暗背景，采用电影经典贴耳密语双人极近景构图：左侧年轻黑发少年{{char_2}}眼神惊愕僵直、肩膀发凉，右侧背微驼的老庙公{{char_1}}干瘦的手搭在他肩头，身体倾近几乎贴着少年耳廓低声密语，神情凝重深邃，背景长明灯火曳动、檀香青烟缭绕，实拍电影背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "P02_E01_cg_harbin_station_penguin",
+      "node": "P_02",
+      "beats": "P_02 [01-02]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/1_0_1.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png"
+      ],
+      "title": "哈尔滨站暴雪夜：裹在超大深灰羽绒服里冻成企鹅的陈屿拖着行李箱哈白气",
+      "tmdb_queries": [
+        {"query": "Fargo", "year": 1996},
+        {"query": "Black Coal, Thin Ice", "year": 2014}
+      ],
+      "color_grading": "零下二十六度东北暴雪夜冷蓝青调色：漫天风雪泛工业钢蓝，远处俄式车站霓虹灯牌散出零星暖橙眩光，35mm冷冽胶片颗粒。",
+      "prompt": "延续{{char_0}}的哈尔滨暴雪夜冰雪街道与蓝冷氛围，采用电影中景广角人物构图：狂风大雪的哈尔滨火车站出口柱子旁，黑发少年{{char_1}}把自己死死裹进一件大一号的臃肿深灰长款羽绒服里、围巾埋到鼻尖，呼出一大团白雾，冻得缩成一团像南极灰色企鹅，右手死死拖着一只塞得鼓鼓囊囊的行李箱、左手抱着零食纸箱，雪花糊满肩头，实拍电影雪夜背景与漫画厚线人物自然融合，无文字。"
+    },
+    {
+      "id": "P02_E02_wide_jeep_drift_snow",
+      "node": "P_02",
+      "beats": "P_02 [03]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "establishing",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/1_0_1.png"
+      ],
+      "title": "动态入画：掉漆墨绿色老吉普神龙摆尾横刹雪地，车轮卷起漫天雪雾",
+      "tmdb_queries": [
+        {"query": "Drive My Car", "year": 2021},
+        {"query": "Fargo", "year": 1996}
+      ],
+      "color_grading": "电影动作片雪夜车灯强烈眩光调色：暖黄卤素车大灯刺穿深蓝暴雪夜，飞溅的雪雾呈半透明银白丁达尔光束。",
+      "prompt": "延续{{char_0}}的哈尔滨暴雪夜站前街道氛围，低机位动态电影构图：一辆九十年代掉漆严重、满身锈迹泥雪的复古墨绿色老式硬派吉普车在积雪马路上猛地神龙摆尾横刹停在镜头前，刺眼的暖黄圆形车大灯穿透暴雪，后轮甩起一大片剧烈飞溅的雪雾扑面而来，动态模糊感十足，纯35mm电影实拍质感，无人物，无文字。"
+    },
+    {
+      "id": "P02_E03_cg_gufei_red_flare",
+      "node": "P_02",
+      "beats": "P_02 [05-07]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/1_0_1.png",
+        "A:/10_Projects/tj_game/pic/顾绯_0.png"
+      ],
+      "title": "惊艳登场切镜：灰白暴雪夜里正红羊绒大衣的顾绯如炸开的信号弹",
+      "tmdb_queries": [
+        {"query": "The Grandmaster", "year": 2013},
+        {"query": "Black Coal, Thin Ice", "year": 2014}
+      ],
+      "color_grading": "极简黑白灰蓝暴雪中炸裂一抹高饱和正红（Sin City / 王家卫式单色提亮），车灯逆光勾勒飞舞雪片与红棕色发丝。",
+      "prompt": "延续{{char_0}}的哈尔滨灰白暴雪夜与墨绿老吉普车旁环境，采用电影低机位仰拍英雄登场全身至七分身构图：漫天大雪与墨绿老吉普敞开的车门旁，微卷红棕色齐肩发的飒爽御姐{{char_1}}披着极其张扬的正红色羊绒大衣、脚踩厚底黑马丁靴，单手插兜、指间夹着未点燃细烟冲镜头傲然扬起下巴，在灰白风雪夜里那抹正红如黑夜炸开的信号弹般极具攻击性，实拍雪夜背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "P02_E04_cg_gufei_trunk_toss",
+      "node": "P_02",
+      "beats": "P_02 [08-10]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/1_0_1.png",
+        "A:/10_Projects/tj_game/pic/顾绯_0.png"
+      ],
+      "title": "动作反打：顾绯坏笑着单手把行李箱甩进吉普后备箱",
+      "tmdb_queries": [
+        {"query": "Fargo", "year": 1996},
+        {"query": "Prisoners", "year": 2013}
+      ],
+      "color_grading": "冷蓝暴雪夜与吉普猩红尾灯光晕对撞，湿润冰雪反光质感强烈。",
+      "prompt": "延续{{char_0}}的哈尔滨暴雪夜街道，电影侧后方动态中景：敞开的墨绿老吉普后备箱前，身穿正红羊绒大衣、戴黑色露指手套的{{char_1}}嘴角勾起潇洒坏笑，正单手轻松拎起一只沉重的大号行李箱利落甩进后备箱，红色尾灯光晕照亮飘落的雪花与她利落飒爽的侧脸，电影实拍背景与漫画厚线人物自然融合，无文字。"
+    },
+    {
+      "id": "P02_E05_wide_institute_gate_snow",
+      "node": "P_02",
+      "beats": "P_02 [15-16]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "establishing",
+      "title": "历史研究所斑驳红砖楼外景：雪夜昏黄路灯与老榆树",
+      "tmdb_queries": [
+        {"query": "Let the Right One In", "year": 2008},
+        {"query": "Black Coal, Thin Ice", "year": 2014}
+      ],
+      "color_grading": "东北俄式老校园雪夜电影调色：老式钠灯昏黄暖光在厚积雪上拉出幽长冷蓝阴影，斑驳苏联风红砖外墙沉稳厚重，细雪轻飘。",
+      "prompt": "参考电影雪夜建筑建立全景构图：哈尔滨北方石油大学历史研究所外景，一座建于上世纪五十年代的苏式斑驳红砖老教学楼与厚重黑铁大门，门口一棵光秃秃的老榆树覆着积雪，老式路灯洒下昏黄光晕在雪地上拉出长长影子，一辆墨绿老吉普刚停在路边，细雪无声飘落，充满东北冬夜神秘学术氛围，空无人物，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "P02_E06_cg_yanchengzhou_watch",
+      "node": "P_02",
+      "beats": "P_02 [17-19]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/严承洲_0.png"
+      ],
+      "title": "贵公子登场特写：黑色越野旁严承洲戴小羊皮手套摘墨镜、露瑞士机械腕表冷光",
+      "tmdb_queries": [
+        {"query": "American Psycho", "year": 2000},
+        {"query": "Skyfall", "year": 2012}
+      ],
+      "color_grading": "高冷奢华冷蓝银白电影调色：黑色越野车漆反射路灯冷光，驼色羊绒大衣暖棕与精密金属表盘寒芒形成冷峻对比。",
+      "prompt": "参考电影精英反派登场中近景构图：哈尔滨雪夜红砖老楼校门外，一辆擦得锃亮的黑色豪华越野车车门敞开，身材修长一米八五的冷白皮男生{{char_0}}（浅亚麻金棕精密大背头、剪裁考究的驼色羊绒大衣、黑高领毛衣）戴着黑色手工小羊皮手套正优雅缓慢地摘下墨镜，左手腕袖口露出一块泛着冰冷金属光泽的顶级瑞士精密机械腕表，目光居高临下傲慢审视镜头，雪夜路灯勾勒轮廓，实拍电影背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "P02_E07_cg_gufei_vs_yan",
+      "node": "P_02",
+      "beats": "P_02 [20-23]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/顾绯_0.png",
+        "A:/10_Projects/tj_game/pic/严承洲_0.png"
+      ],
+      "title": "雪夜双人对峙：顾绯头也不回锁车回怼、严承洲傲慢挑眉冷笑",
+      "tmdb_queries": [
+        {"query": "Heat", "year": 1995},
+        {"query": "The Grandmaster", "year": 2013}
+      ],
+      "color_grading": "戏剧性红驼撞色雪夜电影调色：左侧顾绯正红大衣热烈如火，右侧严承洲驼色大衣与黑车冷峻如冰，路灯昏黄居中切割画面。",
+      "prompt": "参考电影经典双人针锋相对构图：雪夜昏黄路灯下的红砖研究所校门前，画面左侧身穿正红羊绒大衣的{{char_0}}背身按着车钥匙头也不回地侧头冷笑回怼，画面右侧黑色越野车旁的浅金棕背头贵公子{{char_1}}双手插兜傲慢挑眉回视，两人一红一驼、气场针锋相对，飘雪在路灯光束中飞舞，电影实拍雪夜背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "P02_E08_cg_linyuxuan_door_burst",
+      "node": "P_02",
+      "beats": "P_02 [24-26]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/林宇轩_0.png"
+      ],
+      "title": "破门喜剧切镜：研究所铁门被暴力撞开，鸡窝头胶带眼镜的林宇轩狂喜扑出",
+      "tmdb_queries": [
+        {"query": "Shaun of the Dead", "year": 2004},
+        {"query": "Parasite", "year": 2019}
+      ],
+      "color_grading": "喜剧反差暖冷冲撞：铁门内涌出的昏黄暖光与门外冷蓝雪夜剧烈碰撞，广角镜头夸张透视增强冲出动感。",
+      "prompt": "参考电影喜剧广角动态冲锋构图：红砖研究所厚重的老铁门被从里面猛地暴力撞开，室内暖黄灯光倾泻到雪地上，顶着乱糟糟深棕鸡窝头、架着镜腿缠透明胶带黑框眼镜、穿着洗发白旧棉袄的瘦高男生{{char_0}}张开双臂咧嘴狂喜地迎着寒风扑出铁门，棉袄衣摆被风吹得呼呼乱飞，极具青春搞笑活力，实拍雪夜建筑背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "P02_E09_cg_trio_chaos",
+      "node": "P_02",
+      "beats": "P_02 [27-31]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/林宇轩_0.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/顾绯_0.png"
+      ],
+      "title": "雪地闹剧三人镜：林宇轩勾肩搭背狂摇社恐陈屿，后脖颈被顾绯精准拎住",
+      "tmdb_queries": [
+        {"query": "Little Miss Sunshine", "year": 2006},
+        {"query": "The Grand Budapest Hotel", "year": 2014}
+      ],
+      "color_grading": "轻松明快雪夜路灯暖黄调色：冰雪背景微蓝，人物面庞受暖黄路灯照亮，青春群像氛围拉满。",
+      "prompt": "参考电影三人喜剧群像中景构图：雪夜路灯下的大学校门雪地里，中间穿深灰厚羽绒服的黑发少年{{char_1}}死死抓着零食塑料袋、僵硬社恐满脸晕眩；左侧鸡窝头戴胶带眼镜的{{char_0}}熟稔地一把勾住他肩膀眉飞色舞大喊；右侧身穿正红羊绒大衣的{{char_2}}面无表情伸出一只戴黑手套的手，精准揪住{{char_0}}的棉袄后脖颈往后拎，画面动感诙谐，实拍雪夜背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "P02_E10_cg_sutinglan_elm_tree",
+      "node": "P_02",
+      "beats": "P_02 [32-34]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "静谧视线切镜：雪夜老榆树下抱着破硬壳笔记本的苏听澜安静凝望",
+      "tmdb_queries": [
+        {"query": "Love Letter", "year": 1995},
+        {"query": "Let the Right One In", "year": 2008}
+      ],
+      "color_grading": "岩井俊二式清冷诗意雪夜调色：银白飘雪与幽蓝夜色柔光晕染，米白高领毛衣在孤寂树影下散发脆弱洁净的微光。",
+      "prompt": "参考电影长焦偷拍静谧诗意构图：远景热闹喧嚣的雪夜校门边缘，一棵光秃秃覆雪的老榆树下安静站着瘦弱纤细的长黑发少女{{char_0}}，裹在宽大柔软的米白色高领毛衣与起球旧格子围巾里，怀里死死抱着一本边角磨破的深色硬壳笔记本，像误入人群的雪白小兽般隔着纷飞细雪一眨不眨地安静凝视镜头方向，长焦浅景深散景唯美，实拍雪夜背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "P02_E11_cg_sutinglan_notebook",
+      "node": "P_02",
+      "beats": "P_02 [35-37]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "道具+人物近景：苏听澜高高举起写着工整繁体字的黑笔硬壳笔记本",
+      "tmdb_queries": [
+        {"query": "Love Actually", "year": 2003},
+        {"query": "Love Letter", "year": 1995}
+      ],
+      "color_grading": "冷蓝雪夜与路灯柔和米白微光，纸面洁白清晰突出工整黑笔字迹，浅景深聚焦笔记本与少女苍白清澈的双眸。",
+      "prompt": "参考电影举牌展示经典中近景构图：雪夜老榆树下，乌黑长发披肩、穿米白高领毛衣与旧格子围巾的苍白少女{{char_0}}微微退后半步，双手高高举起一本翻开的磨破硬壳笔记本正对镜头，洁白纸页上用黑色水笔工整如印刷体般写着两行清晰繁体中文：「那個綠頭髮的……我也喜歡看。」「你的行李箱在滴水」，少女从本子上方露出一双安静清澈的黑瞳，飘雪点缀，实拍背景与漫画厚线人物自然融合。"
+    },
+    {
+      "id": "P02_E12_cg_songzhixia_milktea",
+      "node": "P_02",
+      "beats": "P_02 [41-44]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/宋知夏_0.png"
+      ],
+      "title": "暖调登场切镜：浅黄羽绒服双麻花辫宋知夏笑着递来冒白气的珍珠奶茶",
+      "tmdb_queries": [
+        {"query": "Our Little Sister", "year": 2015},
+        {"query": "First Love", "year": 2022}
+      ],
+      "color_grading": "冬夜融雪般治愈暖黄电影调色：浅黄羽绒服与昏黄路灯融为一体，奶茶热气在冷空气中升腾出柔和金白光晕，与冷蓝雪夜形成温暖反差。",
+      "prompt": "参考电影第一人称主观近景互动构图：哈尔滨飘雪的昏黄路灯下，扎着两条俏皮低麻花辫、穿着毛茸茸浅黄色羽绒服的甜美少女{{char_0}}笑眯眯地侧身凑近镜头，脸颊被寒风吹得微红、嘴角扬起可爱梨涡，双手捧着两杯冒着滚烫白气的温热珍珠奶茶，自然亲昵地将其中一杯递向镜头前方（陈屿视角），眼神亮晶晶充满烟火气，实拍雪夜背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "P02_E13_insert_dry_snow_boots",
+      "node": "P_02",
+      "beats": "P_02 [49-52]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "insert",
+      "title": "核心伏笔特写：众人鞋印融雪脏水 vs 宋知夏白雪地靴周围干燥无一滴水渍",
+      "tmdb_queries": [
+        {"query": "The Thing", "year": 1982},
+        {"query": "Let the Right One In", "year": 2008}
+      ],
+      "color_grading": "骤然转冷的悬疑寒意电影调色：雪夜路灯在地面投出冷白与青灰反光，泥泞融雪脏水与一尘不染的干燥白雪形成令人背脊发凉的视觉反差。",
+      "prompt": "参考悬疑电影低角度主观俯拍地面细节特写：雪夜路灯照亮厚厚积雪的校门地面，画面上方与左侧可见旁人的黑马丁靴踩碎了冰壳、黑皮鞋与旧球鞋周围都洇开一圈圈泥泞湿漉漉的融雪暗痕与脏水；而画面焦点中央，一双踩在积雪上的浅黄色裤脚配纯白色毛绒雪地靴鞋底周围却诡异地干干净净、雪粒松散干燥，竟没有哪怕一滴融化后的水渍，极致写实35mm电影实拍质感，无人物脸部，无文字。"
+    },
+    {
+      "id": "P02_E14_cg_songzhixia_glance",
+      "node": "P_02",
+      "beats": "P_02 [53-55]",
+      "output_subdir": "prologue_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/宋知夏_0.png"
+      ],
+      "title": "微妙反打近景：宋知夏歪头俏皮眨眼调侃，眼底一闪而过难以捉摸的微光",
+      "tmdb_queries": [
+        {"query": "Gone Girl", "year": 2014},
+        {"query": "Parasite", "year": 2019}
+      ],
+      "color_grading": "甜美暖黄中暗藏一丝冷冽悬疑的微妙电影光影：路灯背光照亮毛领边缘，瞳孔深处泛起极其克制的一缕暗金微光，让人似觉错觉。",
+      "prompt": "参考心理悬疑电影主角微妙微笑特写构图：雪夜校门台阶前，穿浅黄色羽绒服、扎低双麻花辫的少女{{char_0}}微微歪头靠近镜头，眨巴大眼睛露出俏皮无害的甜美调侃笑容，手里捧着热奶茶，但在路灯逆光阴影下她的眼眸深处极克制地掠过一丝难以捉摸的幽微金芒，既像冬夜温暖少女又隐约令人心头一颤，实拍雪夜背景与粗墨线漫画人物自然融合，无文字。"
+    }
+  ]
+}

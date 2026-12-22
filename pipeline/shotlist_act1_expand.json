@@ -1,0 +1,467 @@
+{
+  "act": "Act I Expansion (第一幕 P_03 + A1_01~A1_05 三层混合标准台词切镜扩展)",
+  "description": "4张多角度纯空镜(可叠透明立绘) + 12张人物融合演出CG(隐藏立绘) + 8张关键伏笔特写(隐藏立绘)，全部使用 TMDB 1080p 电影剧照构图垫图",
+  "shots": [
+    {
+      "id": "A1_E01_cg_notebook_wind_chase",
+      "node": "A1_01",
+      "beats": "A1_01 [00-03]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/P03_01_wide_site.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png",
+        "A:/10_Projects/tj_game/pic/宋知夏_0.png"
+      ],
+      "title": "暴雪横风突发：笔记本滑入围挡缺口、陈屿冲上前一把拉住苏听澜袖口",
+      "tmdb_queries": [
+        {"query": "Fargo", "year": 1996},
+        {"query": "Prisoners", "year": 2013}
+      ],
+      "color_grading": "Kodak 500T 哈尔滨暴雪深夜动感冷蓝调色：狂风卷雪横扫路灯光束，高感胶片颗粒与轻微动态模糊增强突发紧迫感。",
+      "prompt": "延续{{char_0}}的哈尔滨暴雪深夜与蓝白铁皮工地围挡环境，采用电影低机位倾斜动态抓拍构图：狂风大雪横扫窄路，一本翻开的破旧硬壳笔记本正顺着铁皮围挡底部松动缺口滑进黑暗；穿米白毛衣与旧格子围巾的黑发少女{{char_2}}不顾一切往前扑去，穿深灰大羽绒服的少年{{char_1}}猛跨一步伸手死死抓住她起球的袖口，后方穿浅黄羽绒服的{{char_3}}惊呼着伸手去拉陈屿帽檐，雪花狂舞，电影实拍雪夜背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "A1_E02_insert_manual_2001_stamp",
+      "node": "A1_01",
+      "beats": "A1_01 [32-36], A1_01_3 [00-06]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_01_qianhai.png"
+      ],
+      "title": "关键线索特写：幽蓝水箱光下的训练手册、红章、2001年日期与微黄荧光色环",
+      "tmdb_queries": [
+        {"query": "Zodiac", "year": 2007},
+        {"query": "Blade Runner 2049", "year": 2017}
+      ],
+      "color_grading": "深海幽蓝水波焦散冷光与刺目朱红印章、幽微昏黄荧光圆环形成冰冷科幻悬疑对比，35mm 微距胶片质感。",
+      "prompt": "延续{{char_0}}的深海幽蓝水箱冷光氛围，电影第一人称手持文件微距特写：一双微微发抖的年轻男生手捧着两份潮湿的旧文件——黑色胶装《海豚剧场交互性训练手册》封面盖着一枚醒目鲜红方形警示印章，底部印刷着清晰的「2001年12月12日」字样；旁边塑封守则背面印着一圈正幽幽散发昏黄荧光的同位素色环，背景虚化为幽蓝深海巨型水箱光影，纯35mm电影实拍质感。"
+    },
+    {
+      "id": "A1_E03_cg_sutinglan_garlic_snack",
+      "node": "A1_01_5",
+      "beats": "A1_01_5 [01-06]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_01_qianhai.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "幽暗水箱下的温柔喘息：陈屿递出泉州蒜蓉枝，苏听澜在本子角画丑萌鸭子写謝謝",
+      "tmdb_queries": [
+        {"query": "The Shape of Water", "year": 2017},
+        {"query": "Love Letter", "year": 1995}
+      ],
+      "color_grading": "深海冷蓝水波光影中透出一丝克制温暖的人性微光，浅景深聚焦两人指尖与笔记本涂鸦。",
+      "prompt": "延续{{char_0}}的深蓝幽暗海底水箱通道环境，采用电影温暖低机位双人中近景构图：幽蓝水波焦散光斑映照下，穿深灰羽绒服的少年{{char_1}}蹲身替少女轻轻拍灰并把半包透明袋装的闽南零食（蒜蓉枝）塞进她手心；对面米白高领毛衣与格子围巾的{{char_2}}紧张绷紧的肩膀缓缓放松，大眼睛微微眨动，正低头用黑水笔在破旧笔记本空白角画了一只呆萌小鸭子并写着清晰的繁体字「謝謝」，实拍水箱电影背景与粗墨线漫画人物自然融合。"
+    },
+    {
+      "id": "A1_E04_empty_qianhai_glass_side",
+      "node": "A1_01_6",
+      "beats": "A1_01_6 [00-05]",
+      "layer_mode": "empty_bg_with_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "establishing",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_01_qianhai.png"
+      ],
+      "title": "纯空镜可叠立绘：前海巨型亚克力水箱侧面长廊反打视角",
+      "tmdb_queries": [
+        {"query": "The Abyss", "year": 1989},
+        {"query": "Blade Runner 2049", "year": 2017}
+      ],
+      "color_grading": "沉静压抑的深青蓝海底水箱冷调，大理石湿滑地面倒映一明一灭的蓝色射灯，画面中景留白方便叠加前台立绘。",
+      "prompt": "严格延续{{char_0}}的废弃海洋馆前海展区建筑风格，切换为侧面纵深反打广角空镜：右侧是一整面高达数层楼的厚重亚克力巨型水箱，浑浊蓝绿色深水中漂浮着模糊如海藻般的暗影，左侧是潮湿反光的深灰墙壁与不锈钢护栏，头顶蓝色射灯微弱闪烁，地面留白清晰适合叠加角色立绘，空无一人，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "A1_E05_insert_manual_scratched_plea",
+      "node": "A1_01",
+      "beats": "A1_01 [40-44]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_01_qianhai.png"
+      ],
+      "title": "细节特写：训练手册内页密密麻麻凌乱重叠的刻痕与晕开墨迹",
+      "tmdb_queries": [
+        {"query": "Zodiac", "year": 2007},
+        {"query": "The Shining", "year": 1980}
+      ],
+      "color_grading": "幽冷青蓝侧光照出纸张纤维被尖锐笔尖刮出的凹凸立体阴影，极浅景深营造悬疑感。",
+      "prompt": "延续{{char_0}}的幽蓝海底微光环境，电影极端微距俯拍特写：翻开的潮湿发皱纸质旧手册内页上，原本工整印刷的黑色段落之间，布满密密麻麻、狂乱重复的尖锐刻痕与刮毛的纸纤维，几处手写涂改的暗色笔记「不要摸」叠加在浸水晕开的墨痕上，冷蓝侧光照出立体纸痕，纯35mm电影实拍质感。"
+    },
+    {
+      "id": "A1_E06_cg_shout_79kms",
+      "node": "A1_02_9",
+      "beats": "A1_02_9 [00-04]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_02_01_wide_green_corridor.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png",
+        "A:/10_Projects/tj_game/pic/宋知夏_0.png"
+      ],
+      "title": "高燃生死瞬间：背抵垃圾桶紧闭双眼，陈屿捂眼仰头嘶吼「七点九千米每秒！」",
+      "tmdb_queries": [
+        {"query": "Cure", "year": 1997},
+        {"query": "The Shining", "year": 1980}
+      ],
+      "color_grading": "病态幽绿安全出口灯强逆光与深黑走廊暗角形成窒息压迫，强烈戏剧张力与粗胶片颗粒。",
+      "prompt": "延续{{char_0}}的幽绿安全出口笔直走廊环境，采用电影低机位仰拍三人同框构图（画面严格只有三名人物，绝不重复）：幽暗反光瓷砖走廊左侧不锈钢垃圾桶前，正中央唯一一名穿深灰羽绒服的黑发少年{{char_1}}（腕系红绳）双手捂眼仰头张口嘶声呐喊；画面左侧紧挨着闭眼捂耳的米白毛衣少女{{char_2}}，画面右侧紧挨着闭眼缩肩的浅黄羽绒服少女{{char_3}}，三人清晰排成一排，前景漂浮一缕冰冷湿雾，实拍电影背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "A1_E07_cg_stairwell_deaf_panic",
+      "node": "A1_02_9",
+      "beats": "A1_02_9 [11-15]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_02_03_wide_stairwell.png",
+        "A:/10_Projects/tj_game/pic/宋知夏_0.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "听觉骤失瞬间：推开防火门世界静音，宋知夏捂耳惊恐无声呐喊、苏听澜死摇手臂",
+      "tmdb_queries": [
+        {"query": "Cure", "year": 1997},
+        {"query": "Children of Men", "year": 2006}
+      ],
+      "color_grading": "惨白发青应急灯高反差失声主观感，画面边缘轻微径向虚焦与冷清褪色，仿佛鼓膜被抽空静音。",
+      "prompt": "延续{{char_0}}的昏暗潮湿地下水泥楼梯间入口，采用电影第一人称手持失重感近景构图：沉重防火门刚被推开，惨白发青的应急灯光照下，穿浅黄羽绒服双麻花辫的{{char_1}}脸色煞白、双手死死捂住双耳、惊恐地张大嘴巴仿佛在无声呐喊；一旁米白毛衣的{{char_2}}惊慌地双手抓着镜头前方手臂拼命摇晃，空气仿佛彻底真空静音，实拍水泥楼梯间背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "A1_E08_cg_stairwell_retreat_324",
+      "node": "A1_02_9",
+      "beats": "A1_02_9 [21-28]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_02_03_wide_stairwell.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png",
+        "A:/10_Projects/tj_game/pic/宋知夏_0.png"
+      ],
+      "title": "3分24秒极限逃亡：陈屿一手护苏听澜、一手拖宋知夏拼命冲上湿滑水泥楼梯",
+      "tmdb_queries": [
+        {"query": "28 Days Later", "year": 2002},
+        {"query": "Prisoners", "year": 2013}
+      ],
+      "color_grading": "高压冷青绿应急灯俯冲动感调色，阶梯下方幽暗深渊散发窒息黑影，强动态模糊与粗胶片颗粒。",
+      "prompt": "延续{{char_0}}的地下潮湿水泥楼梯间，采用电影从上方楼梯转角向下俯拍的极端紧迫逃亡构图：深灰羽绒服少年{{char_1}}满头冷汗、神色决绝不回头，右臂死死揽起快吓软腿的米白毛衣{{char_2}}护在胸前往上猛推，左手死拽着发抖的浅黄羽绒服{{char_3}}拼命向上攀逃；下方漆黑楼梯底端隐约堆着模糊的黑色大垃圾袋阴影，实拍楼梯间电影背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "A1_E09_empty_corridor_door_ahead",
+      "node": "A1_02",
+      "beats": "A1_02 [02-08]",
+      "layer_mode": "empty_bg_with_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "establishing",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_02_01_wide_green_corridor.png"
+      ],
+      "title": "纯空镜可叠立绘：绿灯长廊中段向前逼近泛白防火门视角",
+      "tmdb_queries": [
+        {"query": "The Shining", "year": 1980},
+        {"query": "Alien", "year": 1979}
+      ],
+      "color_grading": "冷峻病态青绿与前方防火门惨白反光对比，对称压迫中景留白，方便叠加角色立绘。",
+      "prompt": "延续{{char_0}}的废弃海洋馆绿色安全出口长廊，推进至走廊中段向前推进的稳定空镜：两侧紧闭的斑驳铁门与幽绿指示灯掠过视野，前方不远处那扇泛着惨白冷光的厚重金属防火门与向下楼梯箭头标志清晰可见，潮湿瓷砖地面反射幽绿微光，空无一人，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "A1_E10_cg_step_over_dolphin",
+      "node": "A1_02_9",
+      "beats": "A1_02_9 [41-44]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_02_05_pov_stair_bottom.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "勇气与守护：陈屿将苏听澜的脸按进肩窝遮住视线，紧捏香火袋稳步跨过门槛",
+      "tmdb_queries": [
+        {"query": "Children of Men", "year": 2006},
+        {"query": "The Road", "year": 2009}
+      ],
+      "color_grading": "惨绿幽暗楼梯底端冷调中，少年手中开元寺香火袋一抹暗红微暖成为唯一精神支柱，压抑又温柔。",
+      "prompt": "延续{{char_0}}的昏绿地下楼梯底层与半开铁门环境，采用电影中近景侧面构图：深灰羽绒服少年{{char_1}}咬紧牙关眼神坚定直视前方半开铁门，左手紧攥着一只红黄传统香火袋，右手温柔而坚定地把发抖的黑发少女{{char_2}}的脸轻轻按进自己厚实的羽绒服肩窝里帮她遮挡视线，两人相依着迈步跨向门外微光（画面底部不展示血腥细节，只留模糊暗影），实拍电影背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "A1_E11_insert_orca_eye_twitch",
+      "node": "A1_03",
+      "beats": "A1_03 [00-01], A1_03 [09-10]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_03_01_pov_orca_upward.png"
+      ],
+      "title": "惊悚极近特写：聚光灯下巨型虎鲸展品漆黑冰冷的玻璃眼眶微微转动",
+      "tmdb_queries": [
+        {"query": "Arrival", "year": 2016},
+        {"query": "The Abyss", "year": 1989}
+      ],
+      "color_grading": "极低饱和深海冷黑与单一锐利冷白聚光灯高光，玻璃眼珠深处倒映惨白微尘，巨物恐惧压迫感拉满。",
+      "prompt": "延续{{char_0}}的漆黑虎鲸标本展厅与冷白聚光灯氛围，电影极端特写镜头：占满大半画面的庞大黑白虎鲸展品头部局部，粗糙干涩的暗黑表皮纹理与斑驳白色斑块下，那只深陷在巨大眼眶里的漆黑浑圆玻璃眼珠仿佛充满生命般在冷白聚光灯下泛出湿冷反光、死死凝视镜头，四周漆黑空旷飘浮细微尘埃，纯35mm科幻惊悚电影实拍质感，无血腥，无文字。"
+    },
+    {
+      "id": "A1_E12_cg_guijue_wipe_tear",
+      "node": "A1_03",
+      "beats": "A1_03 [34-40]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_03_02_cg_guijue_timestop.png",
+        "A:/10_Projects/tj_game/pic/诡谲_0.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png"
+      ],
+      "title": "时间静止名场面：黑白定格世界里，8岁碎花小褂诡谲伸手替陈屿擦去悬停泪珠",
+      "tmdb_queries": [
+        {"query": "Roma", "year": 2018},
+        {"query": "The Lighthouse", "year": 2019}
+      ],
+      "color_grading": "高对比度银盐黑白艺术电影定格调色，无数悬停半空的发亮微尘与水滴，仅少年腕间妈祖红绳保留一缕极微弱暗红点缀。",
+      "prompt": "延续{{char_0}}的高对比黑白时间静止虎鲸展厅氛围，采用电影双人特写构图：半空定格悬停着银色灰尘与水珠的黑白空间里，右侧穿着发白碎花短袖小褂的八岁苍白瘦削男孩{{char_1}}露出温柔又令人心颤的月牙微笑，蹲身凑近，伸出白皙冰凉的小手轻轻触碰左侧惊愕僵直的少年{{char_2}}眼角悬停的泪珠，背景黑白虚化出庞大虎鲸暗影，黑白实拍背景与粗墨线漫画人物完美融合，无文字。"
+    },
+    {
+      "id": "A1_E13_cg_resist_nosebleed",
+      "node": "A1_03_11",
+      "beats": "A1_03_11 [05-10]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_03_01_pov_orca_upward.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "拒绝交易高燃分镜：色彩轰然回归，陈屿强撑眼皮紧揽苏听澜嘶吼泉州祖屋地址",
+      "tmdb_queries": [
+        {"query": "Whiplash", "year": 2014},
+        {"query": "Black Swan", "year": 2010}
+      ],
+      "color_grading": "冷白聚光灯骤然爆裂回归的高反差电影光影，腕间鲜红妈祖红绳在暗蓝冷调中炽烈醒目，汗水与泪光极具燃感。",
+      "prompt": "延续{{char_0}}的巨大昏暗虎鲸展厅聚光灯环境，采用电影低机位仰拍极限热血构图：色彩轰然恢复，冷白聚光灯自上而下打在二人身上，穿深灰羽绒服的少年{{char_1}}满脸冷汗泪痕、眼神炽烈倔强不移开视线，左臂死死架住几近虚脱下跪的米白毛衣少女{{char_2}}，右手紧握系着鲜红妈祖红绳的手腕仰头嘶吼出自己名字与家乡地址，背后光影剧烈闪烁如信号崩坏，实拍电影背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "A1_E14_insert_blood_tank_glow",
+      "node": "A1_04_14",
+      "beats": "A1_04 [10-16], A1_04_14 [00-01]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_04_01_pov_blood_tank.png"
+      ],
+      "title": "科幻异变特写：观察鱼缸绿水骤然沸腾，银白水银流光与青白荧光在钢化玻璃后炸开",
+      "tmdb_queries": [
+        {"query": "Annihilation", "year": 2018},
+        {"query": "The Abyss", "year": 1989}
+      ],
+      "color_grading": "高对比科幻生化荧光电影调色：深碧绿混浊水体骤然翻涌出耀眼液态银白汞流光与青白化学辉光，厚重玻璃映出细微水纹折射。",
+      "prompt": "延续{{char_0}}的走廊厚重玻璃观察鱼缸环境，电影正面近景动态特写：厚重钢化玻璃水箱内原本沉寂的混浊绿水骤然如沸腾般剧烈翻涌，数道耀眼的液态银白色金属流光与青白生物荧光在水草和翻腾气泡间疯狂交织炸开，玻璃内壁浮现出如裂纹般的光影折射，强光将整条幽暗走廊照得通亮，纯35mm科幻电影实拍质感，无血腥，无文字。"
+    },
+    {
+      "id": "A1_E15_empty_lobby_ticket_bins",
+      "node": "A1_04_14",
+      "beats": "A1_04_14 [08-11]",
+      "layer_mode": "empty_bg_with_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "establishing",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_04_02_wide_noon_lobby.png"
+      ],
+      "title": "纯空镜可叠立绘：刺眼正午大厅左侧荒废售票台与三个不锈钢垃圾桶",
+      "tmdb_queries": [
+        {"query": "28 Days Later", "year": 2002},
+        {"query": "Stalker", "year": 1979}
+      ],
+      "color_grading": "梦核（Liminal Space）过曝惨白正午日光与冷青大理石阴影，画面简洁留白方便叠加立绘对话。",
+      "prompt": "延续{{char_0}}的方蓝海洋公园2009年空旷入口大厅环境，切换为大厅左侧售票区中景空镜：荒废无人的蓝白色玻璃售票窗口墙根下，整齐并排立着三个老旧不锈钢垃圾桶，其中一个桶盖微敞隐约露出一只氧化发暗的铜黑色圆柱金属补给筒，窗外惨白刺眼的虚假正午阳光斜铺在冰冷大理石地砖上，空无一人，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "A1_E16_empty_lobby_restroom_sink",
+      "node": "A1_04_14",
+      "beats": "A1_04_14 [12-15]",
+      "layer_mode": "empty_bg_with_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "establishing",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_04_02_wide_noon_lobby.png"
+      ],
+      "title": "纯空镜可叠立绘：大厅北侧卡通海豚瓷砖墙与流出反常乳白水流的洗手池",
+      "tmdb_queries": [
+        {"query": "The Shining", "year": 1980},
+        {"query": "Cure", "year": 1997}
+      ],
+      "color_grading": "过于洁白冷峻的医院/梦核白瓷砖调色，正午强光与冰冷青灰阴影交错，水龙头下泛死白的水流令人不安。",
+      "prompt": "延续{{char_0}}的荒废旧海洋公园正午梦核质感，电影对称中景空镜：空旷大厅北侧的公共卫生间开放洗手区，洁白发旧的方形瓷砖墙上画着一只咧嘴大笑的褪色蓝白卡通海豚吉祥物，下方两排老旧不锈钢洗手池安静排列，其中一个没拧紧的水龙头正淌出一股不透明、泛着奇异死白色的细长水流，四周寂静无声，空无一人，适合叠加角色立绘，纯35mm电影实拍质感，无文字。"
+    },
+    {
+      "id": "A1_E17_cg_lobby_midnight_biscuit",
+      "node": "A1_04_16",
+      "beats": "A1_04_16 [03-12]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_04_02_wide_noon_lobby.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png",
+        "A:/10_Projects/tj_game/pic/宋知夏_0.png"
+      ],
+      "title": "绝境温柔名场面：大厅中央披半边羽绒服分食压缩饼干，苏听澜画海浪小鸭子约定去泉州看海",
+      "tmdb_queries": [
+        {"query": "Lost in Translation", "year": 2003},
+        {"query": "Love Letter", "year": 1995}
+      ],
+      "color_grading": "孤独宏大梦核大厅中一隅细腻温柔的电影胶片色调：窗外永恒凝固的苍白日光斜照三人，浅景深聚焦两人共享半边羽绒服与手绘笔记本的微暖瞬间。",
+      "prompt": "延续{{char_0}}的空旷高挑入口大厅中央大理石地面，采用电影静谧唯美中近景构图：外套铺在冷白地砖上，远侧浅黄羽绒服的{{char_3}}抱着膝盖唇角带笑安稳沉睡；前景中央，穿深灰大羽绒服的少年{{char_1}}拉开拉链把半边羽绒服盖在身旁米白毛衣少女{{char_2}}瘦削的肩头，两人之间放着掰成两半的军用压缩饼干、见底矿泉水瓶和翻开的硬壳笔记本（纸上画着波浪线和小鸭子），{{char_2}}乌黑眼眸静静凝望少年侧脸、极浅地弯起嘴角，实拍大厅电影背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "A1_E18_insert_right_eye_blind",
+      "node": "A1_04_16",
+      "beats": "A1_04_16 [17-24]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "pov",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_04_02_wide_noon_lobby.png"
+      ],
+      "title": "感官崩塌主观镜：右半边视野骤然坠入纯黑，左半边大厅玻璃与吊灯如蜡像融化扭曲",
+      "tmdb_queries": [
+        {"query": "Inception", "year": 2010},
+        {"query": "Enter the Void", "year": 2009}
+      ],
+      "color_grading": "强烈视觉撕裂感：画面右侧一半被彻底漆黑吞噬如拔掉电源，左侧惨白刺眼的大厅空间发生剧烈融化拉伸畸变与色散。",
+      "prompt": "延续{{char_0}}的海洋公园正午大厅，表现右眼骤然失明与空间跃迁的第一人称超现实主观视野：画面右半边彻底陷入深不见底的死寂纯黑暗影，左半边仅存的视野中，高挑落地玻璃大门、刺眼白昼阳光与天花板吊灯正像融化的蜡像般剧烈扭曲、向下坍塌拉长并伴随强烈色散重影，空无一人，极具眩晕失重冲击力的35mm实验电影画面，无文字。"
+    },
+    {
+      "id": "A1_E19_cg_sutinglan_slap_notebook",
+      "node": "A1_05_17",
+      "beats": "A1_05_17 [01-04]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_05_01_wide_backstage_pipes.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png"
+      ],
+      "title": "后台生死急拉：苏听澜用破硬壳本猛抽陈屿手背、拼死拽衣领指向头顶写「是假的！看上面！！」",
+      "tmdb_queries": [
+        {"query": "Alien", "year": 1979},
+        {"query": "Children of Men", "year": 2006}
+      ],
+      "color_grading": "压抑钢蓝工业后台管道与远处诱人绿光形成危险对照，快速抓拍动感强、胶片高感颗粒。",
+      "prompt": "延续{{char_0}}的漆黑工业管道与铁网格地板后台空间，采用电影紧张抓拍双人中近景构图：深灰羽绒服少年{{char_2}}刚往前方泛绿光通道迈出半步，身旁米白毛衣格子围巾的瘦弱少女{{char_1}}爆发惊人力量，左手死死揪住少年衣领往回猛拉、乌黑瞳孔满是拼死阻止的惊惶，右手举起磨破硬壳笔记本露出粗黑繁体字「是假的！看上面！！」并颤抖指向黑暗头顶，实拍工业电影背景与粗墨线漫画人物自然融合。"
+    },
+    {
+      "id": "A1_E20_insert_paper_self_writing",
+      "node": "A1_05",
+      "beats": "A1_05 [13-17]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_05_01_wide_backstage_pipes.png"
+      ],
+      "title": "超自然道具特写：逃生指南空白纸面凭空渗出黑字诱导与信号崩坏乱码",
+      "tmdb_queries": [
+        {"query": "The Shining", "year": 1980},
+        {"query": "Blade Runner 2049", "year": 2017}
+      ],
+      "color_grading": "暗蓝工业冷凝水环境与一缕幽绿出口光斜打在发皱白纸上，湿润墨迹如活物般从纸纤维里渗出。",
+      "prompt": "延续{{char_0}}的昏暗地下机械后台与幽绿微光氛围，电影第一人称微距特写：一双手捧着皱巴巴的《逃生指南》纸页，在原本空白的纸张下半部分，黑色墨水正如同自己从纸背长出来般湿润渗出，排成工整却带着诡异扭曲感的一行行黑字「左转出口就在那里，与你的家人团聚吧」，最末一行墨迹发生信号干扰般的重影畸变，背景虚化为生锈管道与铁网格，纯35mm电影实拍质感。"
+    },
+    {
+      "id": "A1_E21_cg_migraine_embrace",
+      "node": "A1_05_18",
+      "beats": "A1_05_18 [16-19]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_05_01_wide_backstage_pipes.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "偏头痛绝境相拥：陈屿单膝跪倒铁网格地板，苏听澜含泪抱住他按进米白毛衣肩窝",
+      "tmdb_queries": [
+        {"query": "Children of Men", "year": 2006},
+        {"query": "Lost in Translation", "year": 2003}
+      ],
+      "color_grading": "冷酷钢铁蓝工业暗景中一束柔和微光照亮米白毛衣与交叠的身影，脆弱、痛楚与深沉羁绊感交织。",
+      "prompt": "延续{{char_0}}的潮湿铁网格地板与巨型工业管道后台环境，采用电影低机位深情中近景构图：穿深灰羽绒服的少年{{char_1}}因剧烈偏头痛单膝跪倒在冰冷铁网格上、双手死死抱住头浑身发抖；穿米白高领毛衣与格子围巾的少女{{char_2}}不顾一切跪坐下来，双臂笨拙却用力地紧紧抱住少年发抖的肩膀，把他发烫的额头护在自己柔软肩窝里，自己眼眶通红泪珠滑落，实拍电影工业背景与粗墨线漫画人物自然融合，无文字。"
+    },
+    {
+      "id": "A1_E22_insert_2009_calendar_mackerel",
+      "node": "A1_05_18",
+      "beats": "A1_05_18 [26-30]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_05_03_pov_mackerel_channel.png"
+      ],
+      "title": "奇幻悲伤特写：发光银色鲭鱼群拂过玻璃引水渠，照亮泡胀焦黑的「2009年10月」日历残页",
+      "tmdb_queries": [
+        {"query": "Life of Pi", "year": 2012},
+        {"query": "The Abyss", "year": 1989}
+      ],
+      "color_grading": "深邃漆黑水体与璀璨流光银蓝鲭鱼群交相辉映，褪色红字「2009年10月」在银蓝波光中显得空灵又哀伤。",
+      "prompt": "延续{{char_0}}的玻璃引水渠与发光银色鲭鱼群氛围，电影贴近玻璃壁的微距特写：冰冷透明厚玻璃引水渠内壁上，贴着一页被水泡胀、边角焦黑的旧纸质撕历残页，上面印着清晰褪色的红色字样「2009年10月」；玻璃另一侧深黑水体中，成群散发璀璨银蓝流光的巴掌大银色鲭鱼正优雅摆尾游过，银蓝星河般的鱼群微光将那页死去年代的日历照得梦幻而悲伤，纯35mm电影实拍质感。"
+    },
+    {
+      "id": "A1_E23_insert_note_114_chromium",
+      "node": "A1_05_19",
+      "beats": "A1_05_19 [00-05]",
+      "layer_mode": "insert_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "insert",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_05_05_wide_repair_room.png"
+      ],
+      "title": "旧档案特写：生锈配电箱缝隙抽出的油污【114号残页】与冷峻钢笔批注",
+      "tmdb_queries": [
+        {"query": "Zodiac", "year": 2007},
+        {"query": "Tinker Tailor Soldier Spy", "year": 2011}
+      ],
+      "color_grading": "冷青工业暗室与门缝微弱指示灯暖白斜光，油污褶皱打印纸与凌厉蓝黑钢笔字迹质感极强。",
+      "prompt": "延续{{char_0}}的狭窄维修间生锈配电箱环境，电影微距手部特写：一只沾着灰尘的年轻手掌刚从斑驳生锈的金属配电箱缝隙中抽出两张沾染机油与海水渍的撕裂打印纸页，纸头可见清晰印刷字样「114号残页」，纸张空白角落有一行极为冷峻凌厉的蓝黑钢笔手写批注小字，微弱应急灯斜照纸面褶皱，背景虚化为旧工作服与金属门栓，纯35mm电影实拍质感。"
+    },
+    {
+      "id": "A1_E24_cg_gufei_snow_reunion",
+      "node": "A1_05_20",
+      "beats": "A1_05_20 [09-15]",
+      "layer_mode": "fused_cg_hide_sprites",
+      "output_subdir": "act1_expand",
+      "shot_type": "cg_with_char",
+      "char_refs": [
+        "A:/10_Projects/tj_game/pic/scenes/A1_05_06_wide_escape_police.png",
+        "A:/10_Projects/tj_game/pic/顾绯_0.png",
+        "A:/10_Projects/tj_game/pic/陈屿.png",
+        "A:/10_Projects/tj_game/pic/苏听澜_0.png"
+      ],
+      "title": "第一幕落幕高光 CG：暴雪夜红蓝警灯下，顾绯红着眼眶劈雪冲来薅起陈屿，苏听澜无声哭泣",
+      "tmdb_queries": [
+        {"query": "Black Coal, Thin Ice", "year": 2014},
+        {"query": "Prisoners", "year": 2013}
+      ],
+      "color_grading": "Kodak 500T 震撼劫后余生雪夜调色：红蓝警灯霓虹穿透漫天大雪，顾绯炽烈正红羊绒大衣成为寒夜最滚烫的救赎色块。",
+      "prompt": "延续{{char_0}}的哈尔滨暴雪深夜街道、铁皮围挡与闪烁红蓝警灯环境，采用电影清晰三人中景构图（严格保持每人正常双臂自然解剖结构）：厚厚积雪堆里，中间浑身沾雪的深灰羽绒服少年{{char_2}}刚站稳脚步，左侧穿正红色羊绒大衣、红棕色齐肩发沾雪的御姐{{char_1}}眼眶微红、单手用力抓着陈屿肩头急切大喊；右侧米白毛衣格子围巾的{{char_3}}轻靠在陈屿另一侧手臂旁低头拭泪，背景马路对面雪雾路灯下立着一道撑黑伞的远景绅士剪影，实拍雪夜警灯背景与粗墨线漫画人物完美融合，无文字。"
+    }
+  ]
+}
